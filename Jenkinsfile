@@ -12,6 +12,13 @@ pipeline {
         checkout scm
         script {
           env.BRANCH = env.GIT_BRANCH?.replaceFirst('origin/', '') ?: env.BRANCH_NAME ?: 'unknown'
+
+          // Traduce el path interno de Jenkins al path real en el host Docker
+          def volumeSource = sh(
+            script: '''docker inspect $(cat /etc/hostname) --format '{{range .Mounts}}{{if eq .Destination "/var/jenkins_home"}}{{.Source}}{{end}}{{end}}' ''',
+            returnStdout: true
+          ).trim()
+          env.HOST_WS = env.WORKSPACE.replace('/var/jenkins_home', volumeSource)
         }
       }
     }
@@ -19,7 +26,8 @@ pipeline {
     stage('Convertir MD a PDF') {
       steps {
         script {
-          def ws = env.WORKSPACE
+          def ws     = env.WORKSPACE
+          def hostWS = env.HOST_WS
 
           def found = sh(
             script: "find '${ws}' -name '*.md' ! -path '*/.git/*' ! -name 'README.md'",
@@ -39,7 +47,7 @@ pipeline {
             sh """
               mkdir -p '${ws}/output/${dirName}'
               docker run --rm \\
-                -v '${ws}:/data' \\
+                -v '${hostWS}:/data' \\
                 -w /data \\
                 pandoc/extra \\
                 '${rel}' \\
@@ -57,10 +65,11 @@ pipeline {
       when { expression { env.BRANCH == 'master' || env.BRANCH == 'main' } }
       steps {
         script {
-          def ws = env.WORKSPACE
+          def ws     = env.WORKSPACE
+          def hostWS = env.HOST_WS
           sh """
             docker run --rm \\
-              -v '${ws}/output:/src' \\
+              -v '${hostWS}/output:/src' \\
               -v '/home/deploy/documentos/public:/dst' \\
               alpine sh -c 'cp -r /src/. /dst/ && echo Publicado OK'
           """
@@ -72,10 +81,11 @@ pipeline {
       when { expression { env.BRANCH == 'develop' } }
       steps {
         script {
-          def ws = env.WORKSPACE
+          def ws     = env.WORKSPACE
+          def hostWS = env.HOST_WS
           sh """
             docker run --rm \\
-              -v '${ws}/output:/src' \\
+              -v '${hostWS}/output:/src' \\
               -v '/home/deploy/documentos/backup:/dst' \\
               alpine sh -c 'cp -r /src/. /dst/ && echo Backup OK'
           """
@@ -86,10 +96,7 @@ pipeline {
 
   post {
     always {
-      script {
-        def ws = env.WORKSPACE
-        sh "rm -rf '${ws}/output' || true"
-      }
+      sh "rm -rf '${env.WORKSPACE}/output' || true"
     }
   }
 }

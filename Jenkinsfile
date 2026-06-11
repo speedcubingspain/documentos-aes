@@ -18,48 +18,57 @@ pipeline {
 
     stage('Convertir MD a PDF') {
       steps {
-        sh """
-          mkdir -p "\${WORKSPACE}/output"
-          find "\${WORKSPACE}" -name "*.md" ! -path "*/.git/*" ! -name "README.md" | while IFS= read -r f; do
-            rel="\${f#\${WORKSPACE}/}"
-            dir="\${WORKSPACE}/output/\$(dirname "\$rel")"
-            base="\$(basename "\$rel" .md)"
-            mkdir -p "\$dir"
-            docker run --rm \\
-              -v "\${WORKSPACE}:/data" \\
-              -w /data \\
-              pandoc/extra \\
-              "\$rel" \\
-              -o "output/\$(dirname "\$rel")/\$base.pdf" \\
-              --pdf-engine=xelatex \\
-              -V geometry:margin=2.5cm \\
-              -V fontsize=11pt
-          done
-        """
+        script {
+          def ws = env.WORKSPACE
+          sh """
+            mkdir -p "${ws}/output"
+            find "${ws}" -name "*.md" ! -path "*/.git/*" ! -name "README.md" | while IFS= read -r f; do
+              rel="\${f#${ws}/}"
+              dir="${ws}/output/\$(dirname "\$rel")"
+              base="\$(basename "\$rel" .md)"
+              mkdir -p "\$dir"
+              docker run --rm \\
+                -v "${ws}:/data" \\
+                -w /data \\
+                pandoc/extra \\
+                "\$rel" \\
+                -o "output/\$(dirname "\$rel")/\$base.pdf" \\
+                --pdf-engine=xelatex \\
+                -V geometry:margin=2.5cm \\
+                -V fontsize=11pt
+            done
+          """
+        }
       }
     }
 
     stage('Publicar — master') {
       when { expression { env.BRANCH == 'master' || env.BRANCH == 'main' } }
       steps {
-        sh """
-          docker run --rm \\
-            -v "\${WORKSPACE}/output:/src" \\
-            -v "/home/deploy/documentos/public:/dst" \\
-            alpine sh -c "cp -r /src/. /dst/ && echo 'Publicado OK'"
-        """
+        script {
+          def ws = env.WORKSPACE
+          sh """
+            docker run --rm \\
+              -v "${ws}/output:/src" \\
+              -v "/home/deploy/documentos/public:/dst" \\
+              alpine sh -c "cp -r /src/. /dst/ && echo 'Publicado OK'"
+          """
+        }
       }
     }
 
     stage('Backup — develop') {
       when { expression { env.BRANCH == 'develop' } }
       steps {
-        sh """
-          docker run --rm \\
-            -v "\${WORKSPACE}/output:/src" \\
-            -v "/home/deploy/documentos/backup:/dst" \\
-            alpine sh -c "cp -r /src/. /dst/ && echo 'Backup OK'"
-        """
+        script {
+          def ws = env.WORKSPACE
+          sh """
+            docker run --rm \\
+              -v "${ws}/output:/src" \\
+              -v "/home/deploy/documentos/backup:/dst" \\
+              alpine sh -c "cp -r /src/. /dst/ && echo 'Backup OK'"
+          """
+        }
       }
     }
   }

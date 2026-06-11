@@ -20,24 +20,35 @@ pipeline {
       steps {
         script {
           def ws = env.WORKSPACE
-          sh """
-            mkdir -p "${ws}/output"
-            find "${ws}" -name "*.md" ! -path "*/.git/*" ! -name "README.md" | while IFS= read -r f; do
-              rel="\${f#${ws}/}"
-              dir="${ws}/output/\$(dirname "\$rel")"
-              base="\$(basename "\$rel" .md)"
-              mkdir -p "\$dir"
+
+          def found = sh(
+            script: "find '${ws}' -name '*.md' ! -path '*/.git/*' ! -name 'README.md'",
+            returnStdout: true
+          ).trim()
+
+          if (!found) {
+            echo 'No hay archivos .md que convertir.'
+            return
+          }
+
+          found.split('\n').each { filePath ->
+            def rel     = filePath.substring(ws.length() + 1)
+            def dirName = rel.contains('/') ? rel.substring(0, rel.lastIndexOf('/')) : '.'
+            def base    = rel.replaceAll('\\.md$', '')
+
+            sh """
+              mkdir -p '${ws}/output/${dirName}'
               docker run --rm \\
-                -v "${ws}:/data" \\
+                -v '${ws}:/data' \\
                 -w /data \\
                 pandoc/extra \\
-                "\$rel" \\
-                -o "output/\$(dirname "\$rel")/\$base.pdf" \\
+                '${rel}' \\
+                -o 'output/${dirName}/${base}.pdf' \\
                 --pdf-engine=xelatex \\
                 -V geometry:margin=2.5cm \\
                 -V fontsize=11pt
-            done
-          """
+            """
+          }
         }
       }
     }
@@ -49,9 +60,9 @@ pipeline {
           def ws = env.WORKSPACE
           sh """
             docker run --rm \\
-              -v "${ws}/output:/src" \\
-              -v "/home/deploy/documentos/public:/dst" \\
-              alpine sh -c "cp -r /src/. /dst/ && echo 'Publicado OK'"
+              -v '${ws}/output:/src' \\
+              -v '/home/deploy/documentos/public:/dst' \\
+              alpine sh -c 'cp -r /src/. /dst/ && echo Publicado OK'
           """
         }
       }
@@ -64,9 +75,9 @@ pipeline {
           def ws = env.WORKSPACE
           sh """
             docker run --rm \\
-              -v "${ws}/output:/src" \\
-              -v "/home/deploy/documentos/backup:/dst" \\
-              alpine sh -c "cp -r /src/. /dst/ && echo 'Backup OK'"
+              -v '${ws}/output:/src' \\
+              -v '/home/deploy/documentos/backup:/dst' \\
+              alpine sh -c 'cp -r /src/. /dst/ && echo Backup OK'
           """
         }
       }
@@ -75,7 +86,10 @@ pipeline {
 
   post {
     always {
-      sh 'rm -rf output || true'
+      script {
+        def ws = env.WORKSPACE
+        sh "rm -rf '${ws}/output' || true"
+      }
     }
   }
 }

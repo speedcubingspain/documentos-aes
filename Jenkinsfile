@@ -61,8 +61,8 @@ pipeline {
       }
     }
 
-    stage('Publicar — master') {
-      when { expression { env.BRANCH == 'master' || env.BRANCH == 'main' } }
+    stage('Publicar — main') {
+      when { expression { env.BRANCH == 'main' } }
       steps {
         script {
           def ws     = env.WORKSPACE

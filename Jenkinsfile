@@ -15,7 +15,7 @@ pipeline {
 
           // Traduce el path interno de Jenkins al path real en el host Docker
           def volumeSource = sh(
-            script: '''docker inspect $(cat /etc/hostname) --format '{{range .Mounts}}{{if eq .Destination "/var/jenkins_home"}}{{.Source}}{{end}}{{end}}' ''',
+            script: '''docker inspect jenkins --format '{{range .Mounts}}{{if eq .Destination "/var/jenkins_home"}}{{.Source}}{{end}}{{end}}' ''',
             returnStdout: true
           ).trim()
           env.HOST_WS = env.WORKSPACE.replace('/var/jenkins_home', volumeSource)

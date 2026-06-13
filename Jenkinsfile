@@ -30,7 +30,7 @@ pipeline {
           def hostWS = env.HOST_WS
 
           def found = sh(
-            script: "find '${ws}' -name '*.md' ! -path '*/.git/*' ! -name 'README.md'",
+            script: "find '${ws}' -name '*.md' ! -path '*/.git/*' ! -path '*/docs/*' ! -name 'README.md'",
             returnStdout: true
           ).trim()
 

@@ -71,7 +71,7 @@ pipeline {
             docker run --rm \\
               -v '${hostWS}/output:/src' \\
               -v '/home/deploy/documentos/public:/dst' \\
-              alpine sh -c 'cp -r /src/. /dst/ && echo Publicado OK'
+              alpine sh -c 'rm -rf /dst/* && cp -r /src/. /dst/ && echo Publicado OK'
           """
         }
       }
@@ -87,7 +87,7 @@ pipeline {
             docker run --rm \\
               -v '${hostWS}/output:/src' \\
               -v '/home/deploy/documentos/backup:/dst' \\
-              alpine sh -c 'cp -r /src/. /dst/ && echo Backup OK'
+              alpine sh -c 'rm -rf /dst/* && cp -r /src/. /dst/ && echo Backup OK'
           """
         }
       }

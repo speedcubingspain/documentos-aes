@@ -23,10 +23,10 @@ Jenkins (AES-Documentos)
 
 ## Ramas
 
-| Rama      | Destino en VPS                        | URL pública                            |
-|-----------|---------------------------------------|----------------------------------------|
-| `develop` | `/home/deploy/documentos/backup/`     | No accesible                           |
-| `main`    | `/home/deploy/documentos/public/`     | `documentos.speedcubingspain.org`      |
+| Rama      | Destino en VPS                        | URL pública                                      | Acceso          |
+|-----------|---------------------------------------|--------------------------------------------------|-----------------|
+| `develop` | `/home/deploy/documentos/backup/`     | `backup.documentos.speedcubingspain.org`         | Usuario+contraseña |
+| `main`    | `/home/deploy/documentos/public/`     | `documentos.speedcubingspain.org`                | Público         |
 
 ---
 
@@ -64,11 +64,15 @@ Los PDFs se generan respetando la estructura de carpetas del repositorio.
 
 ### Kubernetes (namespace docs)
 
-| Recurso    | Nombre  | Detalles                                      |
-|------------|---------|-----------------------------------------------|
-| Deployment | `docs`  | `nginx:alpine` con `hostPath` a `public/`     |
-| Service    | `docs`  | Puerto 80                                     |
-| Ingress    | `docs`  | `documentos.speedcubingspain.org` — TLS prod  |
+| Recurso    | Nombre         | Detalles                                              |
+|------------|----------------|-------------------------------------------------------|
+| Deployment | `docs`         | `nginx:alpine` con `hostPath` a `public/`             |
+| Service    | `docs`         | Puerto 80                                             |
+| Ingress    | `docs`         | `documentos.speedcubingspain.org` — TLS prod          |
+| Secret     | `docs-backup-auth` | `.htpasswd` para autenticación básica             |
+| Deployment | `docs-backup`  | `nginx:alpine` con `hostPath` a `backup/` + basic auth |
+| Service    | `docs-backup`  | Puerto 80                                             |
+| Ingress    | `docs-backup`  | `backup.documentos.speedcubingspain.org` — TLS prod   |
 
 ### Terraform
 

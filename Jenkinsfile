@@ -29,34 +29,24 @@ pipeline {
           def ws     = env.WORKSPACE
           def hostWS = env.HOST_WS
 
-          def found = sh(
-            script: "find '${ws}' -name '*.md' ! -path '*/.git/*' ! -path '*/docs/*' ! -name 'README.md'",
-            returnStdout: true
-          ).trim()
+          // Imagen propia: pandoc + WeasyPrint (ver Dockerfile). La fuente Montserrat
+          // va en assets/fonts/ y se monta en runtime, no en la imagen.
+          // Docker cachea las capas: solo se reconstruye si cambia el Dockerfile.
+          // El contexto de build lo lee el CLI, así que usa la ruta del contenedor
+          // Jenkins (ws), no la del host.
+          sh "docker build -t aes-docs-builder '${ws}'"
 
-          if (!found) {
-            echo 'No hay archivos .md que convertir.'
-            return
-          }
-
-          found.split('\n').each { filePath ->
-            def rel     = filePath.substring(ws.length() + 1)
-            def dirName = rel.contains('/') ? rel.substring(0, rel.lastIndexOf('/')) : '.'
-            def base    = rel.replaceAll('\\.md$', '')
-
-            sh """
-              mkdir -p '${ws}/output/${dirName}'
-              docker run --rm \\
-                -v '${hostWS}:/data' \\
-                -w /data \\
-                pandoc/extra \\
-                '${rel}' \\
-                -o 'output/${dirName}/${base}.pdf' \\
-                --pdf-engine=xelatex \\
-                -V geometry:margin=2.5cm \\
-                -V fontsize=11pt
-            """
-          }
+          // build.sh genera los PDF con portada + cabecera + pie en ./output,
+          // respetando la estructura de carpetas del repo.
+          sh """
+            docker run --rm \\
+              -u \$(id -u):\$(id -g) \\
+              -e HOME=/tmp -e XDG_CACHE_HOME=/tmp \\
+              -v '${hostWS}:/data' \\
+              -w /data \\
+              aes-docs-builder \\
+              bash bin/build.sh
+          """
         }
       }
     }

@@ -12,7 +12,7 @@ GitHub (documentos-aes)
    │ webhook
    ▼
 Jenkins (AES-Documentos)
-   ├── Convierte .md → .pdf  (pandoc/extra, xelatex)
+   ├── Convierte .md → .pdf  (pandoc + WeasyPrint, estética AES)
    ├── develop → /home/deploy/documentos/backup/   (sin URL pública)
    └── main    → /home/deploy/documentos/public/   → documentos.speedcubingspain.org
                                                           │
@@ -34,7 +34,7 @@ Jenkins (AES-Documentos)
 
 El pipeline **no convierte** a PDF:
 - `README.md`
-- Cualquier `.md` dentro de la carpeta `docs/`
+- Cualquier `.md` dentro de `docs/`, `assets/`, `bin/` u `OldDocs/`
 
 El resto de archivos `.md` en el repositorio sí se convierten.
 
@@ -42,13 +42,16 @@ El resto de archivos `.md` en el repositorio sí se convierten.
 
 ## Conversión
 
-**Herramienta**: `pandoc/extra` (imagen Docker)
-**Motor PDF**: `xelatex`
-**Configuración**:
-- Márgenes: 2.5 cm
-- Tamaño de fuente: 11pt
+**Herramientas**: `pandoc` (Markdown → HTML) + `WeasyPrint` (HTML → PDF)
+**Imagen Docker**: `aes-docs-builder`, construida a partir del `Dockerfile` del repo
+(`python:3.12-slim-bookworm` + `pandoc` + `weasyprint` + `fonts-montserrat`).
+**Script**: `bin/build.sh` — antepone la portada y la cabecera corriente a cada documento,
+llama a pandoc + WeasyPrint y escribe los PDF en `output/` respetando la estructura de carpetas.
+**Estética** (`assets/`): portada con logo + título, cabecera (título + logo + línea), pie con
+número de página, fuente Montserrat. Sin tabla de contenidos. Inspirada en los documentos
+educativos de la WCA (`thewca/wca-documents`).
 
-Los PDFs se generan respetando la estructura de carpetas del repositorio.
+La imagen se cachea entre builds; solo se reconstruye cuando cambia el `Dockerfile`.
 
 ---
 
@@ -94,12 +97,12 @@ El módulo `infra/modules/docs/` en el repositorio `be.speedcubingspain` gestion
 
 ### Stages
 
-| Stage              | Condición      | Acción                                    |
-|--------------------|----------------|-------------------------------------------|
-| Checkout           | siempre        | Clona el repo y detecta la rama           |
-| Convertir MD a PDF | siempre        | `pandoc/extra` convierte todos los `.md`  |
-| Publicar — main    | rama `main`    | Copia PDFs a `public/`                    |
-| Backup — develop   | rama `develop` | Copia PDFs a `backup/`                    |
+| Stage              | Condición      | Acción                                              |
+|--------------------|----------------|----------------------------------------------------|
+| Checkout           | siempre        | Clona el repo y detecta la rama                     |
+| Convertir MD a PDF | siempre        | `docker build` de `aes-docs-builder` + `bin/build.sh` |
+| Publicar — main    | rama `main`    | Copia PDFs a `public/`                              |
+| Backup — develop   | rama `develop` | Copia PDFs a `backup/`                              |
 
 ---
 

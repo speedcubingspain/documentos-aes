@@ -1,0 +1,7 @@
+.git
+.claude
+OldDocs
+docs
+output
+build
+*.pdf

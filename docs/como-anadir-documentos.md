@@ -2,7 +2,7 @@
 
 ## Añadir un documento
 
-1. Crea un archivo `.md` en el repositorio (fuera de la carpeta `docs/`)
+1. Crea un archivo `.md` en el repositorio (fuera de las carpetas `docs/`, `assets/` y `bin/`)
 2. Haz commit y push a `develop` → se genera el PDF en backup
 3. Cuando esté listo, haz merge a `main` → se publica en `documentos.speedcubingspain.org`
 
@@ -31,9 +31,9 @@ documentos-aes/
   Actas/
     Acta 2025-01.md
     Acta 2025-02.md
+  assets/            ← estética (logo, CSS, plantilla de cabecera), NO se convierte
+  bin/               ← script de build, NO se convierte
   docs/              ← solo documentación del repo, NO se convierte a PDF
-    pipeline.md
-    como-anadir-documentos.md
 ```
 
 Resultado en `documentos.speedcubingspain.org`:
@@ -50,7 +50,7 @@ Actas/
 ## Archivos que NO se convierten
 
 - `README.md`
-- Cualquier `.md` dentro de la carpeta `docs/`
+- Cualquier `.md` dentro de `docs/`, `assets/`, `bin/` u `OldDocs/`
 
 ---
 
@@ -66,12 +66,31 @@ git push origin main
 
 ---
 
+## Estética de los PDF
+
+Los documentos se convierten con **pandoc + WeasyPrint** (sin LaTeX) aplicando la estética de la
+AES, inspirada en los documentos educativos de la WCA:
+
+- **Portada automática**: la primera página lleva el emblema de la AES y el título del documento
+  (el primer encabezado `#`), centrados. No hace falta añadirla a mano; tampoco repitas el título
+  dentro del cuerpo, se elimina automáticamente de la primera línea.
+- **Cabecera** en cada página: título del documento (izquierda) y logo de la AES (derecha), con
+  una línea horizontal debajo.
+- **Pie** en cada página: número de página centrado.
+- **Fuente**: Montserrat.
+- **Sin tabla de contenidos**.
+
+La estética vive en `assets/` (`style.css`, `header.html`, `aes-logo.svg`). Para cambios de estilo
+globales, edita `assets/style.css`.
+
+---
+
 ## Formato del documento
 
-Los documentos se convierten con `pandoc` + `xelatex`. Puedes usar Markdown estándar:
+Markdown estándar:
 
 ```markdown
-# Título principal
+# Título principal      <!-- se usa como título de la portada -->
 
 ## Sección
 
@@ -85,4 +104,51 @@ Texto normal, **negrita**, *cursiva*.
 | Valor     | Valor     |
 ```
 
-Para estilos avanzados (portadas, numeración de páginas, etc.) consulta la documentación de pandoc.
+### Listas numeradas
+
+Usa 3 espacios de sangría por nivel y **no dejes líneas en blanco** entre elementos. Se numeran
+automáticamente como `1.`, `1.1`, `1.1.1`:
+
+```markdown
+1. Primer punto
+   1. Subpunto
+   2. Subpunto
+2. Segundo punto
+```
+
+### Recursos de pandoc disponibles
+
+- **Salto de página** antes de un encabezado:
+
+  ```markdown
+  ## Sección en página nueva {.page-break-before}
+  ```
+
+- **Cajas destacadas** (bloque con `:::`, mínimo 3 dos puntos):
+
+  ```markdown
+  ::: {.box .warning}
+  Contenido importante que hay que resaltar.
+  :::
+  ```
+
+  Clases disponibles: `example` (verde), `attention` (amarillo), `warning` (rojo),
+  `important` (rojo, antepone «IMPORTANTE:»).
+
+- **Alineación**: `{.text-center}`, `{.text-right}`, `{.text-left}` en un encabezado o bloque.
+- **Imágenes**: crea una carpeta `images/` junto al documento y referénciala:
+  `![](images/mi-imagen.png)`.
+- **Etiqueta de versión**: `### Versión 1.0 {.version}`.
+
+---
+
+## Previsualizar en local
+
+Con [Docker](https://www.docker.com/get-started/) instalado, desde la raíz del repo:
+
+```bash
+docker build -t aes-docs-builder .
+docker run --rm -v "$PWD:/data" -w /data aes-docs-builder bash bin/build.sh
+```
+
+Los PDF quedan en `output/`.

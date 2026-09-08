@@ -34,7 +34,10 @@ pipeline {
           // Docker cachea las capas: solo se reconstruye si cambia el Dockerfile.
           // El contexto de build lo lee el CLI, así que usa la ruta del contenedor
           // Jenkins (ws), no la del host.
-          sh "docker build -t aes-docs-builder '${ws}'"
+          // retry: absorbe timeouts transitorios al descargar la imagen base de Docker Hub.
+          retry(3) {
+            sh "docker build -t aes-docs-builder '${ws}'"
+          }
 
           // build.sh genera los PDF con portada + cabecera + pie en ./output,
           // respetando la estructura de carpetas del repo.

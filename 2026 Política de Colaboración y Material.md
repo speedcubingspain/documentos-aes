@@ -9,16 +9,16 @@
 ## Artículo 1.- Formas de colaboración.
 
 1. Cualquier evento que esté dentro del territorio de actuación de la Asociación y que comparta alguno de los fines o actividades de la Asociación podrá solicitar colaboración a la misma.
-2. La colaboración podrá ser a través de uno o varios de los servicios dispuestos en el artículo 2 o cualquier otra forma que así decida la Junta Directiva, sin perjuicio a lo dispuesto en los Estatutos y en el Reglamento de Régimen Interno.
+2. La colaboración podrá ser a través de uno o varios de los servicios dispuestos en el [artículo 2](aes:2) o cualquier otra forma que así decida la Junta Directiva, sin perjuicio a lo dispuesto en los Estatutos y en el Reglamento de Régimen Interno.
 
 ## Artículo 2.- Servicios.
 
-1. El evento podrá solicitar cualquiera de los servicios dispuestos en este artículo. Las condiciones para el uso de cada servicio se pueden consultar en los artículos 3 y 4 del presente documento.
+1. El evento podrá solicitar cualquiera de los servicios dispuestos en este artículo. Las condiciones para el uso de cada servicio se pueden consultar en los artículos [3](aes:3) y [4](aes:4) del presente documento.
 2. Servicio de Material.
   1. El servicio incluye el envío y la recogida de un set de material, que podrá ser:
     1. un set estándar, cuyos contenidos se pueden consultar en la página web de la Asociación;
     2. un set personalizado, cuyos contenidos serán acordados entre el solicitante y la Asociación.
-  2. Se podrá requerir para un evento más de un set o material adicional, en cuyo caso será necesario comunicarlo a la Asociación y el abono de las tasas correspondientes, descritas en los artículos 3 y 4.
+  2. Se podrá requerir para un evento más de un set o material adicional, en cuyo caso será necesario comunicarlo a la Asociación y el abono de las tasas correspondientes, descritas en los artículos [3](aes:3) y [4](aes:4).
 3. Servicio de Tesorería.
   3. El servicio consistirá en la gestión económica de las inscripciones del evento mediante la cuenta de Stripe de la Asociación.
   4. De ser necesario, el servicio incluirá la tramitación de la Cuota de la WCA.
@@ -90,7 +90,7 @@
 
 1. En caso de que parte del material resulte dañado o inutilizado, los responsables del material deberán comunicarlo al Equipo de Material a través del Formulario de Inventario de la AES.
 2. Los responsables del material deberán asegurar el mantenimiento de los materiales consumibles (pilas, folios, sobres, etc.) o cualquier otro material de bajo valor (bolígrafos, rotuladores, etc.).
-3. Si una parte significativa del material resulta dañado o extraviado, el Equipo de Material, con la aprobación de la Junta Directiva, podrá imponer amonestaciones  a las personas responsables del material (véase artículo 9).
+3. Si una parte significativa del material resulta dañado o extraviado, el Equipo de Material, con la aprobación de la Junta Directiva, podrá imponer amonestaciones  a las personas responsables del material (véase [artículo 9](aes:9)).
 
 ## Artículo 8.- Derechos sobre el material.
 

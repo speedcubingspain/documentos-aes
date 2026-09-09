@@ -60,7 +60,7 @@ Dicho material deberá estar ordenado y ser accesible para cualquier persona que
 
 ## Artículo 7.- Ayuda y formación de organizadores.
 
-Ante la situación de que una persona quiera organizar por primera vez, el Equipo de Organizadores prestará toda la ayuda necesaria siguiendo el procedimiento descrito en el artículo 4. También el Equipo ofrecerá esta ayuda a los Delegados WCA españoles en caso de que contacte con ellos un nuevo organizador. La ayuda que dará el Equipo consistirá en: 
+Ante la situación de que una persona quiera organizar por primera vez, el Equipo de Organizadores prestará toda la ayuda necesaria siguiendo el procedimiento descrito en el [artículo 4](aes:4). También el Equipo ofrecerá esta ayuda a los Delegados WCA españoles en caso de que contacte con ellos un nuevo organizador. La ayuda que dará el Equipo consistirá en: 
 1. apoyar directamente al equipo organizador;
 2. poner a disposición del equipo organizador materiales para facilitar el desarrollo de la actividad;
 3. formar al equipo organizador para que puedan organizar actividades de calidad.

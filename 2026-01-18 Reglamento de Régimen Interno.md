@@ -8,7 +8,7 @@
 
 ## Artículo 1.- Honestidad y no lucro.
 
-1. Todos los Asociados deberán ser honestos y no podrán lucrarse de las actividades de la Asociación, sin perjuicio a lo dispuesto en el Artículo 1.3.
+1. Todos los Asociados deberán ser honestos y no podrán lucrarse de las actividades de la Asociación, sin perjuicio a lo dispuesto en el [Artículo 1.3](aes:1).
 2. Se espera que los Asociados sean respetuosos entre sí y que cualquier discrepancia con cualquier órgano de la Asociación sea mostrado de forma argumentada y respetuosa.
 3. Se podrán realizar contrataciones de personal para labores o eventos específicos previa aprobación de la Asamblea General. La contratación no eximirá a las personas físicas contratadas de la posibilidad de ser Asociados o de pertenecer a algún órgano o Equipo de Trabajo dentro de la Asociación. En cualquier caso, será la Junta Directiva la encargada de buscar al personal necesario para este tipo de actividades.
 
@@ -65,7 +65,7 @@ Los requisitos para darse de alta como Miembro de la Asociación son:
 1. Las facultades de los Equipos de Trabajo podrán ser cualesquiera que les sean determinadas por la Junta Directiva u otros órganos de gobierno, los cuales podrán  ampliarlas si así lo consideran.
 2. Los Equipos de Trabajo se regirán internamente por su normativa propia del Reglamento de Régimen Interno y sin perjuicio a los Estatutos.
 
-## Artículo 10.- Reuniones y quórum de constitución y adopción de acuerdos.
+## Artículo 10.- Reuniones y quórum de constitución y adopción de acuerdos.
 
 1. Cada Equipo de Trabajo se reunirá al menos una vez al trimestre, y cuantas veces sea preciso para la buena marcha de la Asociación, por convocatoria realizada por el Líder del Equipo de Trabajo, a iniciativa propia o de sus Miembros, con una antelación mínima de 48 horas a su celebración.
 2. No podrá adoptarse acuerdo alguno que no figure en el orden del día, salvo que, estando presentes la totalidad de los Miembros del Equipo de Trabajo, lo acuerden por unanimidad.
@@ -88,7 +88,7 @@ Los requisitos para darse de alta como Miembro de la Asociación son:
   5. Presentar ante la Junta Directiva y la Asamblea General los trabajos y actividades realizadas a lo largo del año.
   6. Justificar los gastos internos del Equipo de Trabajo.
   7. Presentar una partida de presupuestos para el año siguiente.
-5. Para reunirse con el Líder, la Junta Directiva podrá convocar a éste a sus reuniones. La Junta podrá requerir que el Líder esté presente en toda la reunión o solo en ciertos puntos del día. La Junta podrá dar voz al Líder en sus reuniones para que éste pueda cumplir con sus obligaciones descritas en el artículo 11.4. El Líder nunca tendrá derecho a voto en las reuniones de la Junta Directiva, salvo que sea miembro de ésta.
+5. Para reunirse con el Líder, la Junta Directiva podrá convocar a éste a sus reuniones. La Junta podrá requerir que el Líder esté presente en toda la reunión o solo en ciertos puntos del día. La Junta podrá dar voz al Líder en sus reuniones para que éste pueda cumplir con sus obligaciones descritas en el [artículo 11.4](aes:11). El Líder nunca tendrá derecho a voto en las reuniones de la Junta Directiva, salvo que sea miembro de ésta.
 
 ## Artículo 12.- Miembros de los Equipos de Trabajo.
 

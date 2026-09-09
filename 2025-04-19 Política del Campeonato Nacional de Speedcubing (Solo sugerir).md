@@ -38,7 +38,7 @@ Para determinar cuál es la candidatura que albergará el Campeonato, durante el
 2. Podrá descartar, en cualquier momento, la viabilidad de cualquier candidatura, con independencia al resto de candidaturas si las hubiera.
 1. Dicha decisión deberá ser tomada por al menos dos terceras partes de los miembros del Comité de Selección.
 2. En caso de que una sola candidatura no haya sido descartada, esta será elegida automáticamente para albergar el Campeonato.
-3. En caso de que todas las candidaturas recibidas hayan sido descartadas, se seguirá el proceso descrito en el artículo 2.3.a.
+3. En caso de que todas las candidaturas recibidas hayan sido descartadas, se seguirá el proceso descrito en el [artículo 2.3.a](aes:2).
 3. Debería ponerse en contacto con el *Core Team* de las candidaturas recibidas para realizar una entrevista, siempre que sea posible y necesario.
 4. Deberá votar de la siguiente manera a una de las candidaturas que no hayan sido descartadas, si estas fueran más de una, para así determinar qué candidatura albergará el Campeonato:
   1. Cada miembro del Comité de Selección valorará individualmente cada una de las candidaturas utilizando la rúbrica descrita en el Apéndice A y emitirá un voto a favor de la candidatura que más puntuación haya obtenido.
@@ -83,7 +83,7 @@ Para determinar cuál es la candidatura que albergará el Campeonato, durante el
 1. La Asociación Española de Speedcubing deberá aparecer como organizadora del evento en la página del Campeonato en la WCA así como en cualquier otro medio de publicidad, mediante el uso de su logotipo.
 2. Se deberá aplicar un descuento a los Asociados de la AES mínimo de un 15% sobre la cuota estándar del Campeonato.
 3. Se deberán presentar ante la Tesorería de la Asociación las cuentas del evento debidamente justificadas. El evento no podrá utilizarse como medio de financiación de personas físicas ni jurídicas más allá de la propia Asociación.
-4. Se deberá donar el excedente económico y material de la organización a la Asociación al menos hasta cubrir la ayuda económica aportada por la misma descrita en el artículo 7.5.
+4. Se deberá donar el excedente económico y material de la organización a la Asociación al menos hasta cubrir la ayuda económica aportada por la misma descrita en el [artículo 7.5](aes:7).
   1. Excepcionalmente, y en caso de existir excedente superior a la ayuda económica aportada por la Asociación, la diferencia podrá destinarse en otra entidad sin fines de lucro acordada tanto por la Junta Directiva como por el *Core Team*.
 
 

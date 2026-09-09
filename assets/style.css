@@ -117,9 +117,9 @@
 
   #header_logo {
     position: running(headerLogo);
-    height: 9mm;
+    height: 8.5mm;
     width: auto;
-    padding-bottom: 1.5mm;
+    padding-bottom: 1mm;
   }
 }
 
@@ -145,7 +145,7 @@
 
 .cover-logo {
   display: block;
-  width: 46mm;
+  width: 68mm;
   height: auto;
   margin: 0 auto 14mm;
 }

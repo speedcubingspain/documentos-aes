@@ -71,17 +71,19 @@ git push origin main
 Los documentos se convierten con **pandoc + WeasyPrint** (sin LaTeX) aplicando la estética de la
 AES, inspirada en los documentos educativos de la WCA:
 
-- **Portada automática**: la primera página lleva el emblema de la AES y el título del documento
-  (el primer encabezado `#`), centrados. No hace falta añadirla a mano; tampoco repitas el título
-  dentro del cuerpo, se elimina automáticamente de la primera línea.
-- **Cabecera** en cada página: título del documento (izquierda) y logo de la AES (derecha), con
-  una línea horizontal debajo.
+- **Portada automática**: la primera página lleva el logo vertical de la AES y el título del
+  documento (el primer encabezado `#`), centrados. No hace falta añadirla a mano; tampoco repitas
+  el título dentro del cuerpo, se elimina automáticamente de la primera línea.
+- **Cabecera** en cada página: título del documento (izquierda) y logo horizontal de la AES
+  (derecha), con una línea horizontal debajo.
 - **Pie** en cada página: número de página centrado.
 - **Fuente**: Montserrat.
 - **Sin tabla de contenidos**.
 
-La estética vive en `assets/` (`style.css`, `header.html`, `aes-logo.svg`). Para cambios de estilo
-globales, edita `assets/style.css`.
+La estética vive en `assets/`: `style.css`, `header.html`, y los logos
+(`AES-LOGO_2020_P_H_col.png` en la cabecera, `AES-LOGO_2020_P_V_col.png` en la portada,
+`aes-logo.svg` para el atajo `{logo}` dentro de los documentos). Para cambios de estilo globales,
+edita `assets/style.css`.
 
 ---
 

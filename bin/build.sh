@@ -13,7 +13,12 @@ set -euo pipefail
 OUTPUT_DIR="${OUTPUT_DIR:-output}"
 BUILD_DIR="build"
 
+# Emblema (solo el cubo) para el atajo {logo} usado dentro de los documentos.
 logo="$(realpath ./assets/aes-logo.svg)"
+# Lockup horizontal para la cabecera de cada página.
+header_logo="$(realpath ./assets/AES-LOGO_2020_P_H_col.png)"
+# Lockup vertical para la portada.
+cover_logo="$(realpath ./assets/AES-LOGO_2020_P_V_col.png)"
 stylesheet="$(realpath ./assets/style.css)"
 header_template="$(realpath ./assets/header.html)"
 
@@ -69,10 +74,10 @@ else
     # Construir la cabecera corriente + la portada y anteponerlas al documento
     header_html="$(
       sed -e "s#{document_title}#${document_title//&/\\&}#g" \
-          -e "s#{logo}#$logo#g" "$header_template"
+          -e "s#{logo}#$header_logo#g" "$header_template"
     )"
 
-    cover_html='<div class="cover"><div class="cover-inner"><img class="cover-logo" src="'"$logo"'" alt="Logo de la AES" /><h1 class="cover-title">'"$document_title"'</h1></div></div>'
+    cover_html='<div class="cover"><div class="cover-inner"><img class="cover-logo" src="'"$cover_logo"'" alt="Logo de la AES" /><h1 class="cover-title">'"$document_title"'</h1></div></div>'
     {
       printf '%s\n\n' "$cover_html"
       printf '%s\n\n' "$header_html"

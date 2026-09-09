@@ -8,4 +8,5 @@ Dockerfile  text eol=lf
 
 *.ttf   binary
 *.pdf   binary
+*.png   binary
 *.docx  binary

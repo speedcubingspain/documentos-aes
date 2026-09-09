@@ -52,7 +52,9 @@ Para determinar cuál es la candidatura que albergará el Campeonato, durante el
 
 1. El Equipo Organizador estará compuesto por el *Core Team* y por la Junta Directiva.
 2. Todos los integrantes del Equipo Organizador se comprometerán a formar parte activa de la organización, siendoles asignadas tareas específicas a cada uno de los miembros.
-Artículo 6.- Obligaciones del *Core Team*.
+
+## Artículo 6.- Obligaciones del *Core Team*.
+
 1. Dirigir el conjunto del Equipo Organizador.
 2. Detallar los presupuestos y garantizar su cumplimiento.
 3. Buscar los proveedores, colaboradores y patrocinadores necesarios para el evento.

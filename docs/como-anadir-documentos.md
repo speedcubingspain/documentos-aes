@@ -144,6 +144,37 @@ automáticamente como `1.`, `1.1`, `1.1.1`:
 
 ---
 
+## Referencias a artículos
+
+Para enlazar a otro artículo **del mismo documento** (como en las *regulations* de la WCA), escribe
+un enlace con destino `aes:N`, donde `N` es el número de artículo. El texto entre corchetes lo
+eliges tú:
+
+```markdown
+... se seguirá el proceso descrito en el [artículo 2.3.a](aes:2).
+
+... sin perjuicio a lo dispuesto en el [Artículo 1.3](aes:1).
+```
+
+En el PDF, el texto sale como enlace azul y, al pulsarlo, salta a ese artículo.
+
+También puedes enlazar a un capítulo con `aes:cap:` seguido del número romano **en mayúscula**:
+
+```markdown
+... contemplado en el [Capítulo I](aes:cap:I) de este reglamento.
+```
+
+Los encabezados `## Artículo N.- ...` y `# CAPÍTULO X` reciben el ancla automáticamente; no hay que
+añadir nada en el destino.
+
+> Si una referencia apunta a un artículo que no existe (o la sintaxis `aes:` está mal escrita), el
+> pipeline **falla** y no publica. Así no se cuela una referencia rota.
+
+Las referencias a **otros documentos** aún no están soportadas; escríbelas como texto normal por
+ahora.
+
+---
+
 ## Previsualizar en local
 
 Con [Docker](https://www.docker.com/get-started/) instalado, desde la raíz del repo:

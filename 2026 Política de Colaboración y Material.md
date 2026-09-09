@@ -46,7 +46,9 @@
   9. presentar las facturas de todos los gastos de la competición, que deberán ir a nombre de la Asociación Española de Speedcubing.
 6. Adicionalmente, la Junta Directiva podrá imponer condiciones para otras formas de colaboración no descritas en esta Política.
 7. La Asociación permite una cierta flexibilidad en las condiciones de colaboración en el caso de regiones donde no se han celebrado competiciones recientemente, competiciones organizadas por nuevas asociaciones regionales o casos excepcionales consultados previamente con la Junta Directiva.
-Artículo 4.- Colaboración con eventos ajenos a la WCA.
+
+## Artículo 4.- Colaboración con eventos ajenos a la WCA.
+
 1. Entran en este supuesto todos los eventos distintos a competiciones de speedcubing reguladas por la World Cube Association.
 2. Se deberá comunicar la intención de colaborar rellenando el Formulario de Colaboración con un mínimo de 15 días naturales de antelación con respecto a la fecha de celebración del evento.
 3. Las condiciones generales de colaboración son:

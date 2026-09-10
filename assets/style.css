@@ -92,17 +92,15 @@
   }
 }
 
-/* Portada: sin líneas, sin cabecera ni pie.
+/* Portada: sin cabecera; conserva el pie (sin número de página).
    Se reinicia el contador para que la 1ª página de contenido sea la «1». */
 @page cover {
-  margin: 20mm;
+  margin: 20mm 20mm 23mm;
   border-top: none;
-  border-bottom: none;
   counter-reset: page 0;
 
   @top-left { content: none; }
   @top-right { content: none; }
-  @bottom-left { content: none; }
   @bottom-right { content: none; }
 }
 
@@ -162,7 +160,7 @@
   page: cover;
   page-break-after: always;
   position: relative;
-  height: 257mm; /* A4 (297mm) menos los márgenes de @page cover */
+  height: 254mm; /* A4 (297mm) menos los márgenes de @page cover (20mm + 23mm) */
 }
 
 .cover-inner {

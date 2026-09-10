@@ -101,11 +101,12 @@ else
     )"
     footer_html="$(cat "$footer_template")"
 
-    cover_html='<div class="cover"><div class="cover-inner"><img class="cover-logo" src="'"$cover_logo"'" alt="Logo de la AES" /><h1 class="cover-title">'"$document_title"'</h1></div></div>'
+    # La cabecera y el pie corrientes van DENTRO de la portada: así WeasyPrint
+    # los "ve" desde la página 1 (el pie aparece también en la portada; la
+    # cabecera se oculta en la portada vía @page cover).
+    cover_html='<div class="cover">'"$header_html$footer_html"'<div class="cover-inner"><img class="cover-logo" src="'"$cover_logo"'" alt="Logo de la AES" /><h1 class="cover-title">'"$document_title"'</h1></div></div>'
     {
       printf '%s\n\n' "$cover_html"
-      printf '%s\n\n' "$header_html"
-      printf '%s\n\n' "$footer_html"
       cat "$work"
     } > "$work.tmp"
     mv "$work.tmp" "$work"

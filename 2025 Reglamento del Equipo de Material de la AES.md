@@ -35,7 +35,7 @@ El Equipo de Material estará formado por un Líder del Equipo y un número inde
 ## Artículo 4.- Comunicación y flujo de trabajo del Equipo.
 
 Los Miembros del Equipo contarán con una cuenta de correo electrónico del *Google Workspace* de la AES, la cual les dará acceso a la plataforma de diseño gráfico Canva, al servidor de Slack de la AES y a todas las herramientas de *Google Workspace*. Los correos otorgados a los Miembros del Equipo estarán dentro del *Google Groups* material@speedcubingspain.org.
-Los correos electrónicos otorgados a los Miembros del Equipo se utilizarán siguiendo la **Política de Uso del Correo Electrónico de la AES**.
+Los correos electrónicos otorgados a los Miembros del Equipo se utilizarán siguiendo la [Política de Uso del Correo Electrónico de la AES](aes:correo).
 La comunicación interna del Equipo se llevará a cabo principalmente mediante el servidor de Slack de la AES.
 
 # CAPÍTULO III
@@ -49,7 +49,7 @@ La comunicación interna del Equipo se llevará a cabo principalmente mediante e
 
 ## Artículo 6.- Compras de material.
 
-El Equipo de Material será el responsable de gestionar las compras de nuevo material, así como la reposición del material estropeado, siempre en concordancia con el presupuesto anual y la hoja de ruta establecida por la Junta Directiva, en coordinación con la Tesorería y siguiendo el **Reglamento de Régimen Interno**.
+El Equipo de Material será el responsable de gestionar las compras de nuevo material, así como la reposición del material estropeado, siempre en concordancia con el presupuesto anual y la hoja de ruta establecida por la Junta Directiva, en coordinación con la Tesorería y siguiendo el [Reglamento de Régimen Interno](aes:rri).
 
 ## Artículo 7.- Inventario de material.
 

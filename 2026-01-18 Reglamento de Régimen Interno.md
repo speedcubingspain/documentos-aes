@@ -24,7 +24,7 @@ La Asociación se regirá bajo la premisa de que los Asociados son la base de la
 
 ## Artículo 4.- Donaciones.
 
-1. Según el Artículo 1.4.3 del Código de Ética de la World Cube Association, los organizadores de las competiciones no pueden obtener beneficio económico de una competición oficial. Esto hace que, de existir excedente económico, éste se tenga que donar a una asociación sin ánimo de lucro.
+1. Según el Artículo 1.4.3 del [Código de Ética de la World Cube Association](wcadoc{documents/Code of Ethics.pdf}), los organizadores de las competiciones no pueden obtener beneficio económico de una competición oficial. Esto hace que, de existir excedente económico, éste se tenga que donar a una asociación sin ánimo de lucro.
 2. La Asociación Española de Speedcubing recomienda que este dinero se done a esta misma Asociación, a la World Cube Association, a la asociación regional de Speedcubing pertinente (de existir) o a una combinación de las mismas.
 3. La Asociación Española de Speedcubing también acepta cualquier donación proveniente de una fuente económica lícita.
 
@@ -36,7 +36,7 @@ La Asociación se regirá bajo la premisa de que los Asociados son la base de la
 
 Se clasifican las siguiente clases de Miembros de la Asociación:
 1. Miembro Junior: Personas menores de 14 años. Los Miembros Junior pasarán a ostentar la calidad de Miembros de número una vez alcancen los 14 años de edad.
-2. Miembro de Número: Personas mayores de 14 años. Todo Miembro de Número será automáticamente considerado como Asociado, con los derechos y obligaciones que contempla el Capítulo V de los Estatutos.
+2. Miembro de Número: Personas mayores de 14 años. Todo Miembro de Número será automáticamente considerado como Asociado, con los derechos y obligaciones que contempla el [Capítulo V de los Estatutos](aes:estatutos).
 
 ## Artículo 6.- Alta de Miembros
 
@@ -63,7 +63,7 @@ Los requisitos para darse de alta como Miembro de la Asociación son:
 ## Artículo 9.- Facultades de los Equipos de Trabajo.
 
 1. Las facultades de los Equipos de Trabajo podrán ser cualesquiera que les sean determinadas por la Junta Directiva u otros órganos de gobierno, los cuales podrán  ampliarlas si así lo consideran.
-2. Los Equipos de Trabajo se regirán internamente por su normativa propia del Reglamento de Régimen Interno y sin perjuicio a los Estatutos.
+2. Los Equipos de Trabajo se regirán internamente por su normativa propia del Reglamento de Régimen Interno y sin perjuicio a los [Estatutos](aes:estatutos).
 
 ## Artículo 10.- Reuniones y quórum de constitución y adopción de acuerdos.
 
@@ -123,7 +123,7 @@ Se entiende como Voluntario de la Asociación a cualquier Miembro de la misma qu
 ## Artículo 16.- Comunicación.
 
 1. Los Voluntarios de la Asociación tendrán un correo electrónico corporativo de la asociación con el dominio speedcubingspain.org, el cual deberán utilizar para comunicarse con otros Voluntarios o Miembros de la Asociación y, de ser el caso, con terceros a la hora de realizar actividades relacionadas con la Asociación.
-2. El uso del correo electrónico corporativo quedará descrito en la Política de Uso del Correo Electrónico de la AES.
+2. El uso del correo electrónico corporativo quedará descrito en la [Política de Uso del Correo Electrónico de la AES](aes:correo).
 
 # CAPÍTULO V
 
@@ -149,7 +149,7 @@ Cada Asociado es el responsable de su propio comportamiento dentro o fuera de la
 
 En caso de contradicciones entre la legislación española, los Estatutos de la Asociación, el Reglamento de Régimen Interno y otras políticas internas, aplicará la siguiente jerarquía de documentos:
 1. La legislación española vigente
-2. Los Estatutos de la Asociación Española de Speedcubing
+2. Los [Estatutos de la Asociación Española de Speedcubing](aes:estatutos)
 3. El Reglamento de Régimen Interno de la Asociación Española de Speedcubing
 4. Otras Políticas Internas de la Asociación Española de Speedcubing
 

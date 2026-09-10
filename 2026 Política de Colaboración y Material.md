@@ -9,7 +9,7 @@
 ## Artículo 1.- Formas de colaboración.
 
 1. Cualquier evento que esté dentro del territorio de actuación de la Asociación y que comparta alguno de los fines o actividades de la Asociación podrá solicitar colaboración a la misma.
-2. La colaboración podrá ser a través de uno o varios de los servicios dispuestos en el [artículo 2](aes:2) o cualquier otra forma que así decida la Junta Directiva, sin perjuicio a lo dispuesto en los Estatutos y en el Reglamento de Régimen Interno.
+2. La colaboración podrá ser a través de uno o varios de los servicios dispuestos en el [artículo 2](aes:2) o cualquier otra forma que así decida la Junta Directiva, sin perjuicio a lo dispuesto en los [Estatutos](aes:estatutos) y en el [Reglamento de Régimen Interno](aes:rri).
 
 ## Artículo 2.- Servicios.
 
@@ -56,7 +56,7 @@
   2. incluir en la página web del evento, en caso de existir, un apartado de información acerca de la Asociación, que la propia Asociación proveerá;
   3. en caso de que el evento se realice en un contexto donde se espere la participación de menores de edad, será necesario hacer llegar a la Asociación los Certificados de Delitos de Naturaleza Sexual expedidos por el Gobierno de España, o sus equivalentes, de todos los integrantes mayores de edad del equipo organizador del evento;
   4. la Asociación deberá aparecer como colaboradora en cualquier medio de publicidad del evento mediante el uso de su logo;
-  5. cualquier otro requisito que considere la Junta Directiva, sin perjuicio de lo dispuesto en los Estatutos y el Reglamento de Régimen Interno.
+  5. cualquier otro requisito que considere la Junta Directiva, sin perjuicio de lo dispuesto en los [Estatutos](aes:estatutos) y el [Reglamento de Régimen Interno](aes:rri).
 4. Adicionalmente, para el uso del Servicio de Material será necesario:
   6. que la entidad solicitante costee la totalidad de los gastos de envío tanto para recibir el material como para devolverlo;
     1. A discreción de la Junta Directiva, los costes del Servicio de Material podrán ser condonados total o parcialmente.

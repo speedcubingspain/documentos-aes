@@ -35,7 +35,7 @@ El Equipo de Software estará formado por un Líder del Equipo y un número inde
 ## Artículo 4.- Comunicación y flujo de trabajo del Equipo.
 
 Los Miembros del Equipo contarán con una cuenta de correo electrónico del *Google Workspace* de la AES, la cual les dará acceso a la plataforma de diseño gráfico Canva, al servidor de Slack de la AES y a todas las herramientas de *Google Workspace*. Los correos otorgados a los Miembros del Equipo estarán dentro del *Google Groups* software@speedcubingspain.org.
-Los correos electrónicos otorgados a los Miembros del Equipo se utilizarán siguiendo la **Política de Uso del Correo Electrónico de la AES**.
+Los correos electrónicos otorgados a los Miembros del Equipo se utilizarán siguiendo la [Política de Uso del Correo Electrónico de la AES](aes:correo).
 La comunicación interna del Equipo se llevará a cabo principalmente mediante el servidor de Slack de la AES.
 El Líder tendrá acceso a la cuenta de GitHub de la AES. Si se decidiese trabajar con GitHub, todos los repositorios sobre los que se trabaje deberán pertenecer a la cuenta de GitHub de la AES, pudiendo los Miembros del Equipo colaborar desde sus respectivas cuentas personales.
 

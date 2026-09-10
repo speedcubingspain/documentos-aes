@@ -44,9 +44,12 @@
 }
 
 :root {
-  --aes-azul: #002d5b;
-  --aes-rojo: #c8102e;
-  --aes-amarillo: #f1bf00;
+  /* Colores del logo de la AES (los documentos originales no tenían paleta) */
+  --aes-azul: #004080;
+  --aes-rojo: #ed1c24;
+  --aes-amarillo: #ffe100;
+  /* Azul más vivo, solo para los hipervínculos (que destaquen sobre el texto) */
+  --aes-enlace: #0060c0;
 
   font-family: "Montserrat", "DejaVu Sans", sans-serif;
   font-size: 11pt;
@@ -62,8 +65,8 @@
   margin: 18mm 16mm 23mm;
   padding: 2mm 0;
   /* var() no cascada al contexto de @page: colores literales */
-  border-top: 1px solid #002d5b;       /* línea bajo la cabecera */
-  border-bottom: 1.5pt solid #c8102e;  /* línea sobre el pie (como los documentos antiguos) */
+  border-top: 1px solid #004080;       /* línea bajo la cabecera */
+  border-bottom: 1.5pt solid #ed1c24;  /* línea sobre el pie (como los documentos antiguos) */
 
   @top-left {
     content: element(headerTitle);
@@ -86,7 +89,7 @@
     font-family: "Montserrat", "DejaVu Sans", sans-serif;
     font-weight: 700;
     font-size: 11pt;
-    color: #002d5b;
+    color: #004080;
     vertical-align: top;
     padding-top: 2mm;
   }
@@ -120,7 +123,7 @@
     padding-bottom: 2mm;
     font-size: 8.5pt;
     font-weight: 600;
-    color: #002d5b;
+    color: #004080;
     text-transform: uppercase;
     letter-spacing: 0.02em;
   }
@@ -140,7 +143,7 @@
   #doc-footer .df-org {
     font-weight: 700;
     font-size: 8pt;
-    color: #002d5b;
+    color: #004080;
   }
   #doc-footer .df-links {
     font-size: 7pt;
@@ -148,6 +151,7 @@
   }
   #doc-footer a {
     color: inherit;
+    font-weight: 400;
     border-bottom: none;
   }
 }
@@ -240,9 +244,10 @@ p {
 }
 
 a {
-  color: var(--aes-azul);
+  color: var(--aes-enlace);
+  font-weight: 600;
   text-decoration: none;
-  border-bottom: 1px solid rgba(0, 45, 91, 0.35);
+  border-bottom: 1px solid var(--aes-enlace);
 }
 
 img {
@@ -376,7 +381,7 @@ tbody tr:nth-child(even) {
 
 .attention { background: #fbe5a3; border-color: #d9a400; }
 .example   { background: #d8f5cc; border-color: #4c9a2a; }
-.warning   { background: #ffd9d9; border-color: #c8102e; }
+.warning   { background: #ffd9d9; border-color: var(--aes-rojo); }
 .important { background: #f4b6b4; border-color: #a11; }
 
 .important::before {

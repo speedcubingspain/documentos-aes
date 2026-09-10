@@ -115,6 +115,9 @@ AES, inspirada en los documentos educativos de la WCA:
   contacto y web a la izquierda, número de página a la derecha, con una línea roja encima. El
   contenido del pie está en `assets/footer.html`.
 - **Fuente**: Montserrat.
+- **Colores**: los del logo de la AES — azul `#004080`, rojo `#ed1c24`, amarillo `#ffe100`
+  (los documentos originales en `.docx` no tenían paleta propia). Los hipervínculos van en un
+  azul más vivo (`#0060c0`), en negrita y subrayados, para que se distingan del texto.
 - **Sin tabla de contenidos**.
 
 La estética vive en `assets/`:

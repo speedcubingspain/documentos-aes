@@ -23,6 +23,7 @@ header_logo="$(realpath ./assets/AES-LOGO_2020_P_H_col.png)"
 cover_logo="$(realpath ./assets/AES-LOGO_2020_P_V_col.png)"
 stylesheet="$(realpath ./assets/style.css)"
 header_template="$(realpath ./assets/header.html)"
+footer_template="$(realpath ./assets/footer.html)"
 
 rm -rf "$BUILD_DIR"
 mkdir -p "$BUILD_DIR" "$OUTPUT_DIR"
@@ -93,16 +94,18 @@ else
     # Eliminar del cuerpo la primera línea de título (ya va en la portada)
     sed -i '0,/^#[[:space:]]/{/^#[[:space:]]/d;}' "$work"
 
-    # Construir la cabecera corriente + la portada y anteponerlas al documento
+    # Construir la cabecera y el pie corrientes + la portada y anteponerlos al documento
     header_html="$(
       sed -e "s#{document_title}#${document_title//&/\\&}#g" \
           -e "s#{logo}#$header_logo#g" "$header_template"
     )"
+    footer_html="$(cat "$footer_template")"
 
     cover_html='<div class="cover"><div class="cover-inner"><img class="cover-logo" src="'"$cover_logo"'" alt="Logo de la AES" /><h1 class="cover-title">'"$document_title"'</h1></div></div>'
     {
       printf '%s\n\n' "$cover_html"
       printf '%s\n\n' "$header_html"
+      printf '%s\n\n' "$footer_html"
       cat "$work"
     } > "$work.tmp"
     mv "$work.tmp" "$work"

@@ -76,7 +76,9 @@ AES, inspirada en los documentos educativos de la WCA:
   el título dentro del cuerpo, se elimina automáticamente de la primera línea.
 - **Cabecera** en cada página: título del documento (izquierda) y logo horizontal de la AES
   (derecha), con una línea horizontal debajo.
-- **Pie** en cada página: número de página centrado.
+- **Pie** en cada página (como los documentos antiguos): "Asociación Española de Speedcubing" +
+  contacto y web a la izquierda, número de página a la derecha, con una línea roja encima. El
+  contenido del pie está en `assets/footer.html`.
 - **Fuente**: Montserrat.
 - **Sin tabla de contenidos**.
 

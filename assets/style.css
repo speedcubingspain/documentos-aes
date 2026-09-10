@@ -59,10 +59,11 @@
    -------------------------------------------------------------------------- */
 
 @page {
-  margin: 18mm 16mm;
-  padding-top: 2mm;
-  /* var() no cascada al contexto de @page: color literal (= --aes-azul) */
-  border-top: 1px solid #002d5b;
+  margin: 18mm 16mm 23mm;
+  padding: 2mm 0;
+  /* var() no cascada al contexto de @page: colores literales */
+  border-top: 1px solid #002d5b;       /* línea bajo la cabecera */
+  border-bottom: 1.5pt solid #c8102e;  /* línea sobre el pie (como los documentos antiguos) */
 
   @top-left {
     content: element(headerTitle);
@@ -74,28 +75,39 @@
     vertical-align: bottom;
   }
 
-  @bottom-center {
+  @bottom-left {
+    content: element(docFooter);
+    vertical-align: top;
+    padding-top: 2mm;
+  }
+
+  @bottom-right {
     content: counter(page);
-    font-size: 9pt;
-    color: #666;
+    font-family: "Montserrat", "DejaVu Sans", sans-serif;
+    font-weight: 700;
+    font-size: 11pt;
+    color: #002d5b;
     vertical-align: top;
     padding-top: 2mm;
   }
 }
 
-/* Portada: sin línea, sin cabecera ni número de página.
+/* Portada: sin líneas, sin cabecera ni pie.
    Se reinicia el contador para que la 1ª página de contenido sea la «1». */
 @page cover {
   margin: 20mm;
   border-top: none;
+  border-bottom: none;
   counter-reset: page 0;
 
   @top-left { content: none; }
   @top-right { content: none; }
-  @bottom-center { content: none; }
+  @bottom-left { content: none; }
+  @bottom-right { content: none; }
 }
 
-#doc-header { margin: 0; padding: 0; }
+#doc-header,
+#doc-footer { margin: 0; padding: 0; }
 
 @media print {
   #header_title,
@@ -120,6 +132,25 @@
     height: 8.5mm;
     width: auto;
     padding-bottom: 1mm;
+  }
+
+  #doc-footer {
+    position: running(docFooter);
+    font-family: "Montserrat", "DejaVu Sans", sans-serif;
+    line-height: 1.35;
+  }
+  #doc-footer .df-org {
+    font-weight: 700;
+    font-size: 8pt;
+    color: #002d5b;
+  }
+  #doc-footer .df-links {
+    font-size: 7pt;
+    color: #666;
+  }
+  #doc-footer a {
+    color: inherit;
+    border-bottom: none;
   }
 }
 

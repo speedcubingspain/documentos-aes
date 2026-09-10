@@ -13,6 +13,15 @@ pipeline {
         script {
           env.BRANCH = env.GIT_BRANCH?.replaceFirst('origin/', '') ?: env.BRANCH_NAME ?: 'unknown'
 
+          if (env.BRANCH in ['develop', 'main']) {
+            slackSend(
+              color: '#439FE0',
+              message: "🚀 *Documentos AES — build iniciado*\n" +
+                       "Rama: `${env.BRANCH}` | Commit: `${env.GIT_COMMIT?.take(7) ?: '?'}`\n" +
+                       "<${env.BUILD_URL}|Ver build>"
+            )
+          }
+
           // Traduce el path interno de Jenkins al path real en el host Docker
           def volumeSource = sh(
             script: '''docker inspect jenkins --format '{{range .Mounts}}{{if eq .Destination "/var/jenkins_home"}}{{.Source}}{{end}}{{end}}' ''',
@@ -88,6 +97,37 @@ pipeline {
   }
 
   post {
+    success {
+      script {
+        if (env.BRANCH == 'main') {
+          slackSend(
+            color: 'good',
+            message: "✅ *Documentos AES — publicado*\n" +
+                     "Commit: `${env.GIT_COMMIT?.take(7) ?: '?'}` · " +
+                     "<https://documentos.speedcubingspain.org|documentos.speedcubingspain.org>"
+          )
+        } else if (env.BRANCH == 'develop') {
+          slackSend(
+            color: 'good',
+            message: "✅ *Documentos AES — backup actualizado*\n" +
+                     "Commit: `${env.GIT_COMMIT?.take(7) ?: '?'}` · " +
+                     "<https://backup.documentos.speedcubingspain.org|backup.documentos.speedcubingspain.org>"
+          )
+        }
+      }
+    }
+    failure {
+      script {
+        if (env.BRANCH in ['develop', 'main']) {
+          slackSend(
+            color: 'danger',
+            message: "❌ *Documentos AES — build fallido*\n" +
+                     "Rama: `${env.BRANCH}` | Commit: `${env.GIT_COMMIT?.take(7) ?: '?'}`\n" +
+                     "<${env.BUILD_URL}console|Ver logs>"
+          )
+        }
+      }
+    }
     always {
       sh "rm -rf '${env.WORKSPACE}/output' || true"
 

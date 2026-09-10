@@ -125,6 +125,14 @@ El módulo `infra/modules/docs/` en el repositorio `be.speedcubingspain` gestion
 | ID                  | Uso                      |
 |---------------------|--------------------------|
 | `github-user-token` | Clonar el repositorio    |
+| `slack-webhook`     | Notificaciones a Slack (configurado a nivel global del plugin) |
+
+### Notificaciones de Slack
+
+El pipeline avisa en el canal **`#99_despliegues`** (config global del plugin Slack de Jenkins,
+workspace `speedcubingspain`) al **iniciar** el build, al **publicar/actualizar backup** con éxito
+y si **falla**. Solo para las ramas `develop` y `main`. Mismo estilo que el resto de pipelines de
+la AES.
 
 ### Stages
 

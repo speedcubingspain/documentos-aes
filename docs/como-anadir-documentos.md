@@ -1,22 +1,57 @@
-# Cómo añadir documentos
+# Cómo editar y añadir documentos
 
-## Añadir un documento
+## El proceso de cambios
 
-1. Crea un archivo `.md` en el repositorio (fuera de las carpetas `docs/`, `assets/` y `bin/`)
-2. Haz commit y push a `develop` → se genera el PDF en backup
-3. Cuando esté listo, haz merge a `main` → se publica en `documentos.speedcubingspain.org`
+Los documentos publicados en `documentos.speedcubingspain.org` son la rama **`main`**. Para que
+un cambio no se publique sin querer, **no se edita `main` directamente**: se usa un Pull Request.
 
-### Ejemplo
+1. Haces el cambio en una **rama** (o directamente en GitHub, ver abajo).
+2. Abres un **Pull Request** hacia `main`.
+3. GitHub compila los documentos automáticamente:
+   - ✅ verde → todo bien; en la pestaña **Checks → Validar documentos → Summary** puedes
+     descargar los PDF de prueba (`documentos-pdf`).
+   - ❌ roja → algo falla (una referencia rota, Markdown mal formado…). Abre el check para ver
+     el error y corrígelo en la misma rama.
+4. Otro miembro de la junta revisa el PR y hace **merge**.
+5. Al fusionar en `main`, Jenkins publica los PDF en unos minutos.
 
-```bash
-# Crear el documento
-echo "# Mi documento\n\nContenido..." > "Nombre del documento.md"
+> Para probar cambios sin abrir PR, súbelos a la rama **`develop`**: se generan en
+> `backup.documentos.speedcubingspain.org` (usuario + contraseña).
 
-git add "Nombre del documento.md"
-git commit -m "docs: añadir Nombre del documento"
-git push origin develop   # preview en backup
-git push origin main      # publicar
-```
+> **Recomendado**: activar protección de rama en `main` (Settings → Branches → Add rule):
+> exigir Pull Request y al menos 1 aprobación. Así nadie puede publicar por error.
+
+---
+
+## Editar un documento existente
+
+Lo más cómodo, sin instalar nada, desde el navegador:
+
+1. En GitHub, entra en el repositorio y abre el archivo `.md` que quieres cambiar.
+2. Pulsa el **lápiz** ✏️ (arriba a la derecha, "Edit this file").
+3. Haz los cambios.
+4. Abajo, en **"Commit changes"**:
+   - Escribe una descripción corta del cambio.
+   - Marca **"Create a new branch for this commit and start a pull request"**.
+   - Pulsa **"Propose changes"**.
+5. En la pantalla siguiente, pulsa **"Create pull request"**.
+6. Espera al check de "Validar documentos" y a que alguien lo revise y lo fusione.
+
+Si prefieres trabajar en local: clona el repo, crea una rama, edita, `git push` de la rama y
+abre el PR desde GitHub.
+
+---
+
+## Añadir un documento nuevo
+
+1. Crea un archivo `.md` en la raíz del repositorio (fuera de `docs/`, `assets/`, `bin/` y
+   `OldDocs/`). El nombre del archivo será el nombre del PDF.
+2. Si otros documentos van a enlazar a este, añade su **alias** en
+   [`assets/documentos.map`](../assets/documentos.map) (ver ["A otros documentos"](#a-otros-documentos)).
+3. Abre un Pull Request como en el proceso de arriba.
+
+Desde el navegador: en GitHub, botón **"Add file" → "Create new file"**, escribe el nombre con
+`.md` al final, pega el contenido, y sigue el mismo flujo de commit → nueva rama → PR.
 
 ---
 
@@ -50,19 +85,19 @@ Actas/
 ## Archivos que NO se convierten
 
 - `README.md`
-- Cualquier `.md` dentro de `docs/`, `assets/`, `bin/` u `OldDocs/`
+- Cualquier `.md` dentro de `docs/`, `assets/`, `bin/`, `OldDocs/` o `.github/`
 
 ---
 
 ## Eliminar un documento
 
-```bash
-git rm "Nombre del documento.md"
-git commit -m "docs: eliminar Nombre del documento"
-git push origin main
-```
+Desde el navegador: abre el archivo `.md` en GitHub → botón **"..."** (arriba a la derecha) →
+**"Delete file"** → commit a una rama nueva → Pull Request.
 
-> El PDF desaparece del servidor en el siguiente build. Si no hay más cambios en `main`, lanza el pipeline manualmente desde Jenkins.
+En local: `git rm "Nombre del documento.md"`, commit en una rama, push y PR.
+
+> El PDF desaparece de `documentos.speedcubingspain.org` en el siguiente build tras el merge a
+> `main`. Quita también su alias de `assets/documentos.map` si lo tenía.
 
 ---
 
@@ -82,10 +117,18 @@ AES, inspirada en los documentos educativos de la WCA:
 - **Fuente**: Montserrat.
 - **Sin tabla de contenidos**.
 
-La estética vive en `assets/`: `style.css`, `header.html`, y los logos
-(`AES-LOGO_2020_P_H_col.png` en la cabecera, `AES-LOGO_2020_P_V_col.png` en la portada,
-`aes-logo.svg` para el atajo `{logo}` dentro de los documentos). Para cambios de estilo globales,
-edita `assets/style.css`.
+La estética vive en `assets/`:
+
+| Archivo | Para qué |
+|---|---|
+| `style.css` | todos los estilos (colores, tipografía, cabecera, pie, portada) |
+| `header.html` | plantilla de la cabecera corriente |
+| `footer.html` | contenido del pie (org + contacto + web) |
+| `documentos.map` | alias de los documentos para las referencias cruzadas |
+| `AES-LOGO_2020_P_H_col.png` | logo horizontal (cabecera) |
+| `AES-LOGO_2020_P_V_col.png` | logo vertical (portada) |
+| `aes-logo.svg` | emblema para el atajo `{logo}` dentro de los documentos |
+| `fonts/` | la fuente Montserrat (OFL) |
 
 ---
 

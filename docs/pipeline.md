@@ -1,19 +1,21 @@
 # Pipeline de documentos — documentos-aes
 
-> Actualizado: Junio 2026
+> Actualizado: septiembre 2026
 
 ## Visión general
 
 ```
-Desarrollador
-   │ git push → develop / main
+Autor
+   │ Pull Request hacia main
    ▼
-GitHub (documentos-aes)
-   │ webhook
+GitHub Actions (.github/workflows/pr-build.yml)
+   └── Compila los PDF y marca el PR ✅/❌ (no publica)   ← validación previa
+   │
+   │ merge / push a develop o main
    ▼
-Jenkins (AES-Documentos)
-   ├── Convierte .md → .pdf  (pandoc + WeasyPrint, estética AES)
-   ├── develop → /home/deploy/documentos/backup/   (sin URL pública)
+Jenkins (AES-Documentos)   [webhook de GitHub]
+   ├── docker build de aes-docs-builder + bin/build.sh   (pandoc + WeasyPrint, estética AES)
+   ├── develop → /home/deploy/documentos/backup/   (backup.documentos.speedcubingspain.org, con auth)
    └── main    → /home/deploy/documentos/public/   → documentos.speedcubingspain.org
                                                           │
                                                      K3s Nginx (namespace docs)
@@ -28,13 +30,29 @@ Jenkins (AES-Documentos)
 | `develop` | `/home/deploy/documentos/backup/`     | `backup.documentos.speedcubingspain.org`         | Usuario+contraseña |
 | `main`    | `/home/deploy/documentos/public/`     | `documentos.speedcubingspain.org`                | Público         |
 
+Los cambios entran por **Pull Request hacia `main`**. GitHub Actions valida el PR (compila los
+PDF, no publica). El despliegue lo hace Jenkins al hacer merge/push.
+
+---
+
+## Validación en Pull Requests — GitHub Actions
+
+`.github/workflows/pr-build.yml` se ejecuta en cada PR hacia `main` o `develop` (y a mano con
+"Run workflow"):
+
+1. `docker build` de la imagen.
+2. `bin/build.sh` — si algo falla (referencia rota, Markdown inválido…), el check sale en **rojo**.
+3. Sube los PDF generados como artefacto `documentos-pdf` (descargable desde el PR para revisar).
+
+No publica nada; es solo la red de seguridad previa al merge.
+
 ---
 
 ## Archivos excluidos de la conversión
 
 El pipeline **no convierte** a PDF:
 - `README.md`
-- Cualquier `.md` dentro de `docs/`, `assets/`, `bin/` u `OldDocs/`
+- Cualquier `.md` dentro de `docs/`, `assets/`, `bin/`, `OldDocs/` o `.github/`
 
 El resto de archivos `.md` en el repositorio sí se convierten.
 
@@ -42,16 +60,29 @@ El resto de archivos `.md` en el repositorio sí se convierten.
 
 ## Conversión
 
-**Herramientas**: `pandoc` (Markdown → HTML) + `WeasyPrint` (HTML → PDF)
-**Imagen Docker**: `aes-docs-builder`, construida a partir del `Dockerfile` del repo
-(`python:3.12-slim-bookworm` + `pandoc` + `weasyprint` + `fonts-montserrat`).
-**Script**: `bin/build.sh` — antepone la portada y la cabecera corriente a cada documento,
-llama a pandoc + WeasyPrint y escribe los PDF en `output/` respetando la estructura de carpetas.
-**Estética** (`assets/`): portada con logo + título, cabecera (título + logo + línea), pie con
-número de página, fuente Montserrat. Sin tabla de contenidos. Inspirada en los documentos
-educativos de la WCA (`thewca/wca-documents`).
+**Herramientas**: `pandoc` (Markdown → HTML) + `WeasyPrint` (HTML → PDF).
+**Imagen Docker**: `aes-docs-builder`, del `Dockerfile` del repo (`python:3.12-slim-bookworm` +
+`pandoc` + `weasyprint`; Montserrat va en `assets/fonts/`). Lleva la label
+`org.speedcubingspain.project=documentos-aes` para que el pipeline limpie solo sus imágenes.
 
-La imagen se cachea entre builds; solo se reconstruye cuando cambia el `Dockerfile`.
+**Script**: `bin/build.sh`, por cada `.md`:
+1. Normaliza a NFC y quita el BOM.
+2. Inyecta anclas `{#articulo-N}` / `{#capitulo-x}` en los encabezados.
+3. Expande los atajos `wca{}` / `wcadoc{}`.
+4. `bin/refs.py` — resuelve y **valida** las referencias `aes:` (mismo documento y a otros, vía
+   `assets/documentos.map`). Si una referencia apunta a algo que no existe, **el build falla**.
+5. Antepone la portada + inyecta la cabecera y el pie corrientes.
+6. pandoc → HTML, WeasyPrint → PDF en `output/` (respeta subcarpetas).
+
+**Estética** (`assets/`): portada con logo + título, cabecera (título + logo + línea azul), pie
+(org + contacto/web + nº de página + línea roja), fuente Montserrat. Sin tabla de contenidos.
+Inspirada en `thewca/wca-documents` (carpeta `edudoc`).
+
+**Variables**: `PUBLIC_BASE_URL` (base de las URL de las referencias entre documentos; por
+defecto `https://documentos.speedcubingspain.org`), `OUTPUT_DIR`.
+
+La imagen se cachea entre builds; solo se reconstruye si cambia el `Dockerfile`. El `docker build`
+va envuelto en `retry(3)` por si Docker Hub da un timeout transitorio.
 
 ---
 
@@ -100,9 +131,12 @@ El módulo `infra/modules/docs/` en el repositorio `be.speedcubingspain` gestion
 | Stage              | Condición      | Acción                                              |
 |--------------------|----------------|----------------------------------------------------|
 | Checkout           | siempre        | Clona el repo y detecta la rama                     |
-| Convertir MD a PDF | siempre        | `docker build` de `aes-docs-builder` + `bin/build.sh` |
-| Publicar — main    | rama `main`    | Copia PDFs a `public/`                              |
+| Convertir MD a PDF | siempre        | `docker build` de `aes-docs-builder` (con `retry`) + `bin/build.sh` |
+| Publicar — main    | rama `main`    | Copia PDFs a `public/` (borra los que ya no están)  |
 | Backup — develop   | rama `develop` | Copia PDFs a `backup/`                              |
+
+El bloque `post { always }` borra el `output/` y hace `prune` de los contenedores e imágenes
+Docker **de este proyecto** (filtrando por la label), para no llenar el disco del host.
 
 ---
 

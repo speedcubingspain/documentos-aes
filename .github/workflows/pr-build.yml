@@ -1,0 +1,35 @@
+name: Validar documentos
+
+# Genera los PDF en cada Pull Request para detectar errores (referencias rotas,
+# Markdown mal formado, ...) ANTES de fusionar y publicar.
+# El despliegue real lo sigue haciendo Jenkins al hacer push a develop / main.
+
+on:
+  pull_request:
+    branches: [main, develop]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Construir la imagen
+        run: docker build -t aes-docs-builder .
+
+      - name: Generar los PDF
+        run: |
+          docker run --rm \
+            -u "$(id -u):$(id -g)" \
+            -e HOME=/tmp -e XDG_CACHE_HOME=/tmp \
+            -v "$PWD:/data" -w /data \
+            aes-docs-builder bash bin/build.sh
+
+      - name: Subir los PDF generados
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: documentos-pdf
+          path: output/
+          if-no-files-found: warn

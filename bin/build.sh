@@ -28,11 +28,12 @@ footer_template="$(realpath ./assets/footer.html)"
 rm -rf "$BUILD_DIR"
 mkdir -p "$BUILD_DIR" "$OUTPUT_DIR"
 
-# Archivos .md que NO se convierten: README y todo lo que hay en docs/, assets/,
-# bin/, OldDocs/ y la carpeta de build.
+# Archivos .md que NO se convierten: README y todo lo que hay en .github/, docs/,
+# assets/, bin/, OldDocs/ y la carpeta de build.
 mapfile -t md_files < <(
   find . -type f -name '*.md' \
     ! -path './.git/*' \
+    ! -path './.github/*' \
     ! -path './docs/*' \
     ! -path './assets/*' \
     ! -path './bin/*' \

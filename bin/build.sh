@@ -12,6 +12,8 @@ set -euo pipefail
 
 OUTPUT_DIR="${OUTPUT_DIR:-output}"
 BUILD_DIR="build"
+# Base pública donde se sirven los PDF (para las referencias a otros documentos).
+PUBLIC_BASE_URL="${PUBLIC_BASE_URL:-https://documentos.speedcubingspain.org}"
 
 # Emblema (solo el cubo) para el atajo {logo} usado dentro de los documentos.
 logo="$(realpath ./assets/aes-logo.svg)"
@@ -73,31 +75,19 @@ else
     # Sustituir {logo} por la ruta absoluta del SVG (por si se usa en el cuerpo)
     sed -i "s#{logo}#$logo#g" "$work"
 
-    # --- Referencias a artículos (dentro del mismo documento) -----------------
-    # 1) Anclas estables en los encabezados de artículo y capítulo
+    # --- Referencias (mismo documento y a otros documentos) ------------------
+    # Anclas estables en los encabezados de artículo y capítulo:
     #    ## Artículo 5.- Miembros   ->   ## Artículo 5.- Miembros {#articulo-5}
     #    # CAPÍTULO II              ->   # CAPÍTULO II {#capitulo-ii}
     sed -i -E '/\{#/! s/^(##[[:space:]]+Artículo[[:space:]]+([0-9]+)\..*)$/\1 {#articulo-\2}/' "$work"
     sed -i -E '/\{#/! s/^(#[[:space:]]+CAPÍTULO[[:space:]]+([IVXLCDM]+)([[:space:]].*)?)$/\1 {#capitulo-\L\2}/' "$work"
 
-    # 2) Resolver la sintaxis de referencia:  [texto](aes:5) -> [texto](#articulo-5)
-    sed -i -E 's@\]\(aes:cap:([IVXLCDM]+)\)@](#capitulo-\L\1)@g' "$work"
-    sed -i -E 's@\]\(aes:([0-9]+)\)@](#articulo-\1)@g' "$work"
+    # Atajos de la WCA (igual que thewca/wca-documents)
+    sed -i -E 's#wca\{([^}]*)\}#https://www.worldcubeassociation.org/\1#g' "$work"
+    sed -i -E 's#wcadoc\{([^}]*)\}#https://documents.worldcubeassociation.org/\1#g' "$work"
 
-    # 3) Validación estricta: referencias mal formadas o a artículos inexistentes
-    if grep -qE '\]\(aes:' "$work"; then
-      echo "ERROR: $rel — referencia 'aes:' mal formada:" >&2
-      grep -nE '\]\(aes:[^)]*\)' "$work" >&2
-      exit 1
-    fi
-    ref_defs="$(grep -oE '\{#articulo-[0-9]+\}' "$work" | grep -oE '[0-9]+' | sort -un || true)"
-    ref_uses="$(grep -oE '\(#articulo-[0-9]+\)' "$work" | grep -oE '[0-9]+' | sort -un || true)"
-    for n in $ref_uses; do
-      grep -qx "$n" <<<"$ref_defs" || {
-        echo "ERROR: $rel — referencia al Artículo $n, que no existe en el documento" >&2
-        exit 1
-      }
-    done
+    # Resolver y validar todas las referencias aes: (falla el build si algo no cuadra)
+    python3 bin/refs.py "$work" --index-dir . --map assets/documentos.map --base-url "$PUBLIC_BASE_URL"
     # ------------------------------------------------------------------------
 
     # Eliminar del cuerpo la primera línea de título (ya va en la portada)

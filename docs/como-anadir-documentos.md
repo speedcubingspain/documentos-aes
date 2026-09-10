@@ -170,8 +170,45 @@ añadir nada en el destino.
 > Si una referencia apunta a un artículo que no existe (o la sintaxis `aes:` está mal escrita), el
 > pipeline **falla** y no publica. Así no se cuela una referencia rota.
 
-Las referencias a **otros documentos** aún no están soportadas; escríbelas como texto normal por
-ahora.
+### A otros documentos
+
+Cada documento tiene un **alias** definido en `assets/documentos.map`. Con ese alias enlazas al
+documento entero o a un artículo/capítulo suyo:
+
+```markdown
+... siguiendo el [Reglamento de Régimen Interno](aes:rri).
+
+... como recoge el [artículo 5 del RRI](aes:rri:5).
+
+... en el [Capítulo I de la Política de Colaboración y Material](aes:colab:cap:I).
+```
+
+| Sintaxis | Enlaza a |
+|---|---|
+| `aes:<alias>` | el PDF de ese documento |
+| `aes:<alias>:<N>` | el Artículo N de ese documento |
+| `aes:<alias>:cap:<X>` | el Capítulo X (romano en mayúscula) de ese documento |
+
+Los alias disponibles están en `assets/documentos.map`. Para añadir un documento nuevo, añade
+también su alias ahí. Igual que antes, si el alias no existe o el artículo destino no existe, el
+build **falla**.
+
+> Nota: el salto a un artículo concreto de *otro* PDF funciona en Chrome y Firefox; algunos visores
+> lo ignoran y abren el PDF por el principio.
+
+### A documentos de la WCA
+
+```markdown
+... según el [Código de Ética de la WCA](wcadoc{documents/policies/external/WCA_Code_of_Ethics.pdf}).
+
+... ver las [regulaciones](wca{regulations/}).
+```
+
+`wca{ruta}` → `https://www.worldcubeassociation.org/ruta` · `wcadoc{ruta}` → `https://documents.worldcubeassociation.org/ruta`
+
+### A otras webs
+
+Un enlace de Markdown normal: `[texto](https://...)`.
 
 ---
 

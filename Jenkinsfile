@@ -90,6 +90,19 @@ pipeline {
   post {
     always {
       sh "rm -rf '${env.WORKSPACE}/output' || true"
+
+      // Limpieza acotada A ESTE proyecto mediante la label del Dockerfile
+      // (org.speedcubingspain.project=documentos-aes). El daemon Docker es
+      // compartido con otros pipelines, así que NO se usa prune global:
+      //  - se borran los contenedores parados de este proyecto (los del
+      //    pipeline usan --rm, esto solo pilla los de builds que petaron),
+      //  - se borra la imagen anterior de aes-docs-builder cuando un build
+      //    nuevo la deja sin tag (al cambiar el Dockerfile).
+      sh '''
+        L="label=org.speedcubingspain.project=documentos-aes"
+        docker ps -aq --filter "$L" --filter "status=exited" | xargs -r docker rm -f || true
+        docker image prune -f --filter "$L" || true
+      '''
     }
   }
 }

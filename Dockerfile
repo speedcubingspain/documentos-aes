@@ -3,6 +3,10 @@
 # de modo que editar documentos no invalida la caché de la imagen.
 FROM python:3.12-slim-bookworm
 
+# Marca de este proyecto: permite que el pipeline limpie SOLO sus propias
+# imágenes y contenedores en el daemon Docker compartido del host.
+LABEL org.speedcubingspain.project="documentos-aes"
+
 # pandoc + librerías nativas que necesita WeasyPrint (Pango, Harfbuzz, ...).
 # fonts-dejavu-core queda como fuente de reserva para caracteres sin glifo;
 # Montserrat va incluida en el repo (assets/fonts/) y se carga vía @font-face.

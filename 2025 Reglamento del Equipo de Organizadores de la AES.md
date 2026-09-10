@@ -35,7 +35,7 @@ El Equipo estará formado por un Líder y por un número indeterminado de Miembr
 ## Artículo 4.- Comunicación y flujo de trabajo del Equipo.
 
 Los Miembros del Equipo contarán con una cuenta de correo electrónico del *Google Workspace* de la AES, la cual les dará acceso a la plataforma de diseño gráfico Canva, al servidor de Slack de la AES y a todas las herramientas de *Google Workspace*. Los correos otorgados a los Miembros del Equipo estarán dentro del *Google Groups* organizadores@speedcubingspain.org.
-Los correos electrónicos otorgados a los Miembros del Equipo se utilizarán siguiendo la **Política de Uso del Correo Electrónico de la AES**.
+Los correos electrónicos otorgados a los Miembros del Equipo se utilizarán siguiendo la [Política de Uso del Correo Electrónico de la AES](aes:correo).
 La comunicación interna del Equipo se llevará a cabo principalmente mediante el servidor de Slack de la AES.
 
 # CAPÍTULO III
@@ -60,7 +60,7 @@ Dicho material deberá estar ordenado y ser accesible para cualquier persona que
 
 ## Artículo 7.- Ayuda y formación de organizadores.
 
-Ante la situación de que una persona quiera organizar por primera vez, el Equipo de Organizadores prestará toda la ayuda necesaria siguiendo el procedimiento descrito en el artículo 4. También el Equipo ofrecerá esta ayuda a los Delegados WCA españoles en caso de que contacte con ellos un nuevo organizador. La ayuda que dará el Equipo consistirá en: 
+Ante la situación de que una persona quiera organizar por primera vez, el Equipo de Organizadores prestará toda la ayuda necesaria siguiendo el procedimiento descrito en el [artículo 4](aes:4). También el Equipo ofrecerá esta ayuda a los Delegados WCA españoles en caso de que contacte con ellos un nuevo organizador. La ayuda que dará el Equipo consistirá en: 
 1. apoyar directamente al equipo organizador;
 2. poner a disposición del equipo organizador materiales para facilitar el desarrollo de la actividad;
 3. formar al equipo organizador para que puedan organizar actividades de calidad.

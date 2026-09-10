@@ -36,7 +36,7 @@ El Equipo de Comunicación estará formado por un Líder del Equipo y un número
 ## Artículo 4.- Comunicación y flujo de trabajo del Equipo.
 
 Los Miembros del Equipo contarán con una cuenta de correo electrónico del *Google Workspace* de la AES, la cual les dará acceso a la plataforma de diseño gráfico Canva, al servidor de Slack de la AES y a todas las herramientas de *Google Workspace*. Los correos otorgados a los Miembros del Equipo estarán dentro del *Google Groups* comunicacion@speedcubingspain.org.
-Los correos electrónicos otorgados a los Miembros del Equipo se utilizarán siguiendo la **Política de Uso del Correo Electrónico de la AES**.
+Los correos electrónicos otorgados a los Miembros del Equipo se utilizarán siguiendo la [Política de Uso del Correo Electrónico de la AES](aes:correo).
 La comunicación interna del Equipo se llevará a cabo principalmente mediante el servidor de Slack de la AES.
 
 # CAPÍTULO III
@@ -57,4 +57,4 @@ El Equipo de Comunicación será el encargado de la elaboración de la carteler�
 
 ## Artículo 8.- Promoción de la Asociación.
 
-El Equipo de Comunicación se encargará de la promoción de la Asociación dentro o fuera de las competiciones oficiales, sin perjuicio a la Política de Actuación Interna ni a los Estatutos.
+El Equipo de Comunicación se encargará de la promoción de la Asociación dentro o fuera de las competiciones oficiales, sin perjuicio a la Política de Actuación Interna ni a los [Estatutos](aes:estatutos).

@@ -9,16 +9,16 @@
 ## Artículo 1.- Formas de colaboración.
 
 1. Cualquier evento que esté dentro del territorio de actuación de la Asociación y que comparta alguno de los fines o actividades de la Asociación podrá solicitar colaboración a la misma.
-2. La colaboración podrá ser a través de uno o varios de los servicios dispuestos en el artículo 2 o cualquier otra forma que así decida la Junta Directiva, sin perjuicio a lo dispuesto en los Estatutos y en el Reglamento de Régimen Interno.
+2. La colaboración podrá ser a través de uno o varios de los servicios dispuestos en el [artículo 2](aes:2) o cualquier otra forma que así decida la Junta Directiva, sin perjuicio a lo dispuesto en los [Estatutos](aes:estatutos) y en el [Reglamento de Régimen Interno](aes:rri).
 
 ## Artículo 2.- Servicios.
 
-1. El evento podrá solicitar cualquiera de los servicios dispuestos en este artículo. Las condiciones para el uso de cada servicio se pueden consultar en los artículos 3 y 4 del presente documento.
+1. El evento podrá solicitar cualquiera de los servicios dispuestos en este artículo. Las condiciones para el uso de cada servicio se pueden consultar en los artículos [3](aes:3) y [4](aes:4) del presente documento.
 2. Servicio de Material.
   1. El servicio incluye el envío y la recogida de un set de material, que podrá ser:
     1. un set estándar, cuyos contenidos se pueden consultar en la página web de la Asociación;
     2. un set personalizado, cuyos contenidos serán acordados entre el solicitante y la Asociación.
-  2. Se podrá requerir para un evento más de un set o material adicional, en cuyo caso será necesario comunicarlo a la Asociación y el abono de las tasas correspondientes, descritas en los artículos 3 y 4.
+  2. Se podrá requerir para un evento más de un set o material adicional, en cuyo caso será necesario comunicarlo a la Asociación y el abono de las tasas correspondientes, descritas en los artículos [3](aes:3) y [4](aes:4).
 3. Servicio de Tesorería.
   3. El servicio consistirá en la gestión económica de las inscripciones del evento mediante la cuenta de Stripe de la Asociación.
   4. De ser necesario, el servicio incluirá la tramitación de la Cuota de la WCA.
@@ -46,7 +46,9 @@
   9. presentar las facturas de todos los gastos de la competición, que deberán ir a nombre de la Asociación Española de Speedcubing.
 6. Adicionalmente, la Junta Directiva podrá imponer condiciones para otras formas de colaboración no descritas en esta Política.
 7. La Asociación permite una cierta flexibilidad en las condiciones de colaboración en el caso de regiones donde no se han celebrado competiciones recientemente, competiciones organizadas por nuevas asociaciones regionales o casos excepcionales consultados previamente con la Junta Directiva.
-Artículo 4.- Colaboración con eventos ajenos a la WCA.
+
+## Artículo 4.- Colaboración con eventos ajenos a la WCA.
+
 1. Entran en este supuesto todos los eventos distintos a competiciones de speedcubing reguladas por la World Cube Association.
 2. Se deberá comunicar la intención de colaborar rellenando el Formulario de Colaboración con un mínimo de 15 días naturales de antelación con respecto a la fecha de celebración del evento.
 3. Las condiciones generales de colaboración son:
@@ -54,7 +56,7 @@ Artículo 4.- Colaboración con eventos ajenos a la WCA.
   2. incluir en la página web del evento, en caso de existir, un apartado de información acerca de la Asociación, que la propia Asociación proveerá;
   3. en caso de que el evento se realice en un contexto donde se espere la participación de menores de edad, será necesario hacer llegar a la Asociación los Certificados de Delitos de Naturaleza Sexual expedidos por el Gobierno de España, o sus equivalentes, de todos los integrantes mayores de edad del equipo organizador del evento;
   4. la Asociación deberá aparecer como colaboradora en cualquier medio de publicidad del evento mediante el uso de su logo;
-  5. cualquier otro requisito que considere la Junta Directiva, sin perjuicio de lo dispuesto en los Estatutos y el Reglamento de Régimen Interno.
+  5. cualquier otro requisito que considere la Junta Directiva, sin perjuicio de lo dispuesto en los [Estatutos](aes:estatutos) y el [Reglamento de Régimen Interno](aes:rri).
 4. Adicionalmente, para el uso del Servicio de Material será necesario:
   6. que la entidad solicitante costee la totalidad de los gastos de envío tanto para recibir el material como para devolverlo;
     1. A discreción de la Junta Directiva, los costes del Servicio de Material podrán ser condonados total o parcialmente.
@@ -88,7 +90,7 @@ Artículo 4.- Colaboración con eventos ajenos a la WCA.
 
 1. En caso de que parte del material resulte dañado o inutilizado, los responsables del material deberán comunicarlo al Equipo de Material a través del Formulario de Inventario de la AES.
 2. Los responsables del material deberán asegurar el mantenimiento de los materiales consumibles (pilas, folios, sobres, etc.) o cualquier otro material de bajo valor (bolígrafos, rotuladores, etc.).
-3. Si una parte significativa del material resulta dañado o extraviado, el Equipo de Material, con la aprobación de la Junta Directiva, podrá imponer amonestaciones  a las personas responsables del material (véase artículo 9).
+3. Si una parte significativa del material resulta dañado o extraviado, el Equipo de Material, con la aprobación de la Junta Directiva, podrá imponer amonestaciones  a las personas responsables del material (véase [artículo 9](aes:9)).
 
 ## Artículo 8.- Derechos sobre el material.
 

@@ -8,7 +8,7 @@
 
 ## Artículo 1.- Honestidad y no lucro.
 
-1. Todos los Asociados deberán ser honestos y no podrán lucrarse de las actividades de la Asociación, sin perjuicio a lo dispuesto en el Artículo 1.3.
+1. Todos los Asociados deberán ser honestos y no podrán lucrarse de las actividades de la Asociación, sin perjuicio a lo dispuesto en el [Artículo 1.3](aes:1).
 2. Se espera que los Asociados sean respetuosos entre sí y que cualquier discrepancia con cualquier órgano de la Asociación sea mostrado de forma argumentada y respetuosa.
 3. Se podrán realizar contrataciones de personal para labores o eventos específicos previa aprobación de la Asamblea General. La contratación no eximirá a las personas físicas contratadas de la posibilidad de ser Asociados o de pertenecer a algún órgano o Equipo de Trabajo dentro de la Asociación. En cualquier caso, será la Junta Directiva la encargada de buscar al personal necesario para este tipo de actividades.
 
@@ -24,7 +24,7 @@ La Asociación se regirá bajo la premisa de que los Asociados son la base de la
 
 ## Artículo 4.- Donaciones.
 
-1. Según el Artículo 1.4.3 del Código de Ética de la World Cube Association, los organizadores de las competiciones no pueden obtener beneficio económico de una competición oficial. Esto hace que, de existir excedente económico, éste se tenga que donar a una asociación sin ánimo de lucro.
+1. Según el Artículo 1.4.3 del [Código de Ética de la World Cube Association](wcadoc{documents/Code of Ethics.pdf}), los organizadores de las competiciones no pueden obtener beneficio económico de una competición oficial. Esto hace que, de existir excedente económico, éste se tenga que donar a una asociación sin ánimo de lucro.
 2. La Asociación Española de Speedcubing recomienda que este dinero se done a esta misma Asociación, a la World Cube Association, a la asociación regional de Speedcubing pertinente (de existir) o a una combinación de las mismas.
 3. La Asociación Española de Speedcubing también acepta cualquier donación proveniente de una fuente económica lícita.
 
@@ -36,7 +36,7 @@ La Asociación se regirá bajo la premisa de que los Asociados son la base de la
 
 Se clasifican las siguiente clases de Miembros de la Asociación:
 1. Miembro Junior: Personas menores de 14 años. Los Miembros Junior pasarán a ostentar la calidad de Miembros de número una vez alcancen los 14 años de edad.
-2. Miembro de Número: Personas mayores de 14 años. Todo Miembro de Número será automáticamente considerado como Asociado, con los derechos y obligaciones que contempla el Capítulo V de los Estatutos.
+2. Miembro de Número: Personas mayores de 14 años. Todo Miembro de Número será automáticamente considerado como Asociado, con los derechos y obligaciones que contempla el [Capítulo V de los Estatutos](aes:estatutos).
 
 ## Artículo 6.- Alta de Miembros
 
@@ -63,9 +63,9 @@ Los requisitos para darse de alta como Miembro de la Asociación son:
 ## Artículo 9.- Facultades de los Equipos de Trabajo.
 
 1. Las facultades de los Equipos de Trabajo podrán ser cualesquiera que les sean determinadas por la Junta Directiva u otros órganos de gobierno, los cuales podrán  ampliarlas si así lo consideran.
-2. Los Equipos de Trabajo se regirán internamente por su normativa propia del Reglamento de Régimen Interno y sin perjuicio a los Estatutos.
+2. Los Equipos de Trabajo se regirán internamente por su normativa propia del Reglamento de Régimen Interno y sin perjuicio a los [Estatutos](aes:estatutos).
 
-## Artículo 10.- Reuniones y quórum de constitución y adopción de acuerdos.
+## Artículo 10.- Reuniones y quórum de constitución y adopción de acuerdos.
 
 1. Cada Equipo de Trabajo se reunirá al menos una vez al trimestre, y cuantas veces sea preciso para la buena marcha de la Asociación, por convocatoria realizada por el Líder del Equipo de Trabajo, a iniciativa propia o de sus Miembros, con una antelación mínima de 48 horas a su celebración.
 2. No podrá adoptarse acuerdo alguno que no figure en el orden del día, salvo que, estando presentes la totalidad de los Miembros del Equipo de Trabajo, lo acuerden por unanimidad.
@@ -88,7 +88,7 @@ Los requisitos para darse de alta como Miembro de la Asociación son:
   5. Presentar ante la Junta Directiva y la Asamblea General los trabajos y actividades realizadas a lo largo del año.
   6. Justificar los gastos internos del Equipo de Trabajo.
   7. Presentar una partida de presupuestos para el año siguiente.
-5. Para reunirse con el Líder, la Junta Directiva podrá convocar a éste a sus reuniones. La Junta podrá requerir que el Líder esté presente en toda la reunión o solo en ciertos puntos del día. La Junta podrá dar voz al Líder en sus reuniones para que éste pueda cumplir con sus obligaciones descritas en el artículo 11.4. El Líder nunca tendrá derecho a voto en las reuniones de la Junta Directiva, salvo que sea miembro de ésta.
+5. Para reunirse con el Líder, la Junta Directiva podrá convocar a éste a sus reuniones. La Junta podrá requerir que el Líder esté presente en toda la reunión o solo en ciertos puntos del día. La Junta podrá dar voz al Líder en sus reuniones para que éste pueda cumplir con sus obligaciones descritas en el [artículo 11.4](aes:11). El Líder nunca tendrá derecho a voto en las reuniones de la Junta Directiva, salvo que sea miembro de ésta.
 
 ## Artículo 12.- Miembros de los Equipos de Trabajo.
 
@@ -123,7 +123,7 @@ Se entiende como Voluntario de la Asociación a cualquier Miembro de la misma qu
 ## Artículo 16.- Comunicación.
 
 1. Los Voluntarios de la Asociación tendrán un correo electrónico corporativo de la asociación con el dominio speedcubingspain.org, el cual deberán utilizar para comunicarse con otros Voluntarios o Miembros de la Asociación y, de ser el caso, con terceros a la hora de realizar actividades relacionadas con la Asociación.
-2. El uso del correo electrónico corporativo quedará descrito en la Política de Uso del Correo Electrónico de la AES.
+2. El uso del correo electrónico corporativo quedará descrito en la [Política de Uso del Correo Electrónico de la AES](aes:correo).
 
 # CAPÍTULO V
 
@@ -149,7 +149,7 @@ Cada Asociado es el responsable de su propio comportamiento dentro o fuera de la
 
 En caso de contradicciones entre la legislación española, los Estatutos de la Asociación, el Reglamento de Régimen Interno y otras políticas internas, aplicará la siguiente jerarquía de documentos:
 1. La legislación española vigente
-2. Los Estatutos de la Asociación Española de Speedcubing
+2. Los [Estatutos de la Asociación Española de Speedcubing](aes:estatutos)
 3. El Reglamento de Régimen Interno de la Asociación Española de Speedcubing
 4. Otras Políticas Internas de la Asociación Española de Speedcubing
 

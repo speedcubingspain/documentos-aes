@@ -1,0 +1,411 @@
+/* ==========================================================================
+   Estética de los documentos de la AES
+   Inspirada en los documentos educativos de la WCA (thewca/wca-documents).
+   Se usa con: pandoc (md -> html5) + WeasyPrint (html -> pdf).
+   ========================================================================== */
+
+/* Fuente Montserrat incluida en el repo (assets/fonts/).
+   WeasyPrint resuelve las rutas url() relativas a este archivo. */
+@font-face {
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-style: normal;
+  src: url("fonts/Montserrat-Regular.ttf");
+}
+@font-face {
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-style: italic;
+  src: url("fonts/Montserrat-Italic.ttf");
+}
+@font-face {
+  font-family: "Montserrat";
+  font-weight: 500;
+  font-style: normal;
+  src: url("fonts/Montserrat-Medium.ttf");
+}
+@font-face {
+  font-family: "Montserrat";
+  font-weight: 600;
+  font-style: normal;
+  src: url("fonts/Montserrat-SemiBold.ttf");
+}
+@font-face {
+  font-family: "Montserrat";
+  font-weight: 700;
+  font-style: normal;
+  src: url("fonts/Montserrat-Bold.ttf");
+}
+@font-face {
+  font-family: "Montserrat";
+  font-weight: 700;
+  font-style: italic;
+  src: url("fonts/Montserrat-BoldItalic.ttf");
+}
+
+:root {
+  /* Colores del logo de la AES (los documentos originales no tenían paleta) */
+  --aes-azul: #01356e;
+  --aes-rojo: #e30613;
+  --aes-amarillo: #ffe100;
+  /* Azul más vivo, solo para los hipervínculos (que destaquen sobre el texto) */
+  --aes-enlace: #0060c0;
+
+  font-family: "Montserrat", "DejaVu Sans", sans-serif;
+  font-size: 11pt;
+  line-height: 1.35;
+  color: #1a1a1a;
+}
+
+/* --------------------------------------------------------------------------
+   Página, cabecera y pie (WeasyPrint)
+   -------------------------------------------------------------------------- */
+
+@page {
+  margin: 18mm 16mm 23mm;
+  padding: 2mm 0;
+  /* var() no cascada al contexto de @page: colores literales */
+  border-top: 1px solid #004080;       /* línea bajo la cabecera */
+  border-bottom: 1.5pt solid #ed1c24;  /* línea sobre el pie (como los documentos antiguos) */
+
+  @top-left {
+    content: element(headerTitle);
+    vertical-align: bottom;
+  }
+
+  @top-right {
+    content: element(headerLogo);
+    vertical-align: bottom;
+  }
+
+  @bottom-left {
+    content: element(docFooter);
+    vertical-align: top;
+    padding-top: 2mm;
+  }
+
+  @bottom-right {
+    content: counter(page);
+    font-family: "Montserrat", "DejaVu Sans", sans-serif;
+    font-weight: 700;
+    font-size: 11pt;
+    color: #004080;
+    vertical-align: top;
+    padding-top: 2mm;
+  }
+}
+
+/* Portada: sin cabecera; conserva el pie (sin número de página).
+   Se reinicia el contador para que la 1ª página de contenido sea la «1». */
+@page cover {
+  margin: 20mm 20mm 23mm;
+  border-top: none;
+  counter-reset: page 0;
+
+  @top-left { content: none; }
+  @top-right { content: none; }
+  @bottom-right { content: none; }
+}
+
+#doc-header,
+#doc-footer { margin: 0; padding: 0; }
+
+@media print {
+  #header_title,
+  #header_logo {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  #header_title {
+    position: running(headerTitle);
+    padding-bottom: 2mm;
+    font-size: 8.5pt;
+    font-weight: 600;
+    color: #004080;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+  }
+
+  #header_logo {
+    position: running(headerLogo);
+    height: 8.5mm;
+    width: auto;
+    padding-bottom: 1mm;
+  }
+
+  #doc-footer {
+    position: running(docFooter);
+    font-family: "Montserrat", "DejaVu Sans", sans-serif;
+    line-height: 1.35;
+  }
+  #doc-footer .df-org {
+    font-weight: 700;
+    font-size: 8pt;
+    color: #004080;
+  }
+  #doc-footer .df-links {
+    font-size: 7pt;
+    color: #666;
+  }
+  #doc-footer a {
+    color: inherit;
+    font-weight: 400;
+    border-bottom: none;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Portada
+   -------------------------------------------------------------------------- */
+
+.cover {
+  page: cover;
+  page-break-after: always;
+  position: relative;
+  height: 254mm; /* A4 (297mm) menos los márgenes de @page cover (20mm + 23mm) */
+}
+
+.cover-inner {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  transform: translateY(-50%);
+  text-align: center;
+}
+
+.cover-logo {
+  display: block;
+  width: 68mm;
+  height: auto;
+  margin: 0 auto 14mm;
+}
+
+.cover-title {
+  margin: 0;
+  padding: 0;
+  font-size: 25pt;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--aes-azul);
+  text-align: center;
+  text-transform: none;
+  border: none;
+}
+
+/* --------------------------------------------------------------------------
+   Tipografía del cuerpo
+   -------------------------------------------------------------------------- */
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body > :last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--aes-azul);
+  line-height: 1.25;
+  margin: 1.4rem 0 0.6rem;
+  page-break-after: avoid;
+}
+
+h1 {
+  font-size: 17pt;
+  text-align: center;
+  margin-top: 0.6rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 2px solid var(--aes-amarillo);
+}
+
+h2 {
+  font-size: 13.5pt;
+  border-bottom: 1px solid #d9d9d9;
+  padding-bottom: 0.15rem;
+}
+
+h3 { font-size: 12pt; }
+h4 { font-size: 11pt; }
+
+p {
+  margin: 0.5rem 0;
+  text-align: justify;
+}
+
+a {
+  color: var(--aes-enlace);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid var(--aes-enlace);
+}
+
+img {
+  max-width: 100%;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #d9d9d9;
+  margin: 1.2rem 0;
+}
+
+blockquote {
+  margin: 0.8rem 0;
+  padding: 0.2rem 0 0.2rem 1rem;
+  border-left: 3px solid var(--aes-amarillo);
+  color: #444;
+}
+
+code {
+  background-color: #f0f0f0;
+  border-radius: 3px;
+  font-family: "DejaVu Sans Mono", monospace;
+  font-size: 0.9em;
+  padding: 0 3px;
+}
+
+pre {
+  background-color: #f0f0f0;
+  border-radius: 4px;
+  padding: 0.6rem 0.8rem;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+pre code {
+  background: none;
+  padding: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Listas
+   -------------------------------------------------------------------------- */
+
+ul,
+ol {
+  padding-left: 1.8rem;
+}
+
+li {
+  margin: 0.35rem 0;
+}
+
+/* Numeración anidada de listas numéricas: 1. / 1.1 / 1.1.1
+   (adaptado de wca-documents/assets/documents-style.css) */
+
+ol[type="1"] {
+  counter-reset: item;
+  padding-left: 0;
+}
+
+ol[type="1"] > li {
+  position: relative;
+  display: block;
+  margin-left: 2.2rem;
+  counter-increment: item;
+}
+
+ol[type="1"] > li::before {
+  position: absolute;
+  right: 100%;
+  margin-right: 0.5rem;
+  white-space: nowrap;
+  content: counters(item, ".") ".";
+  font-weight: 600;
+  color: var(--aes-azul);
+}
+
+li ol[type="1"] > li::before {
+  content: counters(item, ".");
+}
+
+/* --------------------------------------------------------------------------
+   Tablas
+   -------------------------------------------------------------------------- */
+
+table {
+  width: 100%;
+  margin: 1rem auto;
+  border-collapse: collapse;
+  font-size: 0.92em;
+}
+
+tr {
+  page-break-inside: avoid;
+}
+
+th,
+td {
+  padding: 5px 9px;
+  border: 1px solid #bbb;
+  vertical-align: top;
+}
+
+th {
+  background-color: var(--aes-azul);
+  color: #fff;
+  font-weight: 600;
+  text-align: left;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f4f6f9;
+}
+
+/* --------------------------------------------------------------------------
+   Cajas destacadas (heredadas del edudoc de la WCA)
+   Uso en pandoc:  ::: {.box .example}  ... :::
+   -------------------------------------------------------------------------- */
+
+.box {
+  border-style: solid;
+  border-width: 2px;
+  border-color: var(--aes-azul);
+  font-weight: bold;
+  text-align: center;
+  margin: 1rem 0;
+  padding: 0.4rem 0.7rem;
+  page-break-inside: avoid;
+}
+
+.attention { background: #fbe5a3; border-color: #d9a400; }
+.example   { background: #d8f5cc; border-color: #4c9a2a; }
+.warning   { background: #ffd9d9; border-color: var(--aes-rojo); }
+.important { background: #f4b6b4; border-color: #a11; }
+
+.important::before {
+  content: "IMPORTANTE: ";
+}
+
+/* --------------------------------------------------------------------------
+   Utilidades
+   -------------------------------------------------------------------------- */
+
+.page-break-before { page-break-before: always; }
+.page-break-after  { page-break-after: always; }
+
+.text-left   { text-align: left !important; }
+.text-center { text-align: center !important; }
+.text-right  { text-align: right !important; }
+
+.centered {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+}
+
+.version {
+  color: gray;
+  font-weight: normal;
+}

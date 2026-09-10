@@ -1,22 +1,57 @@
-# Cómo añadir documentos
+# Cómo editar y añadir documentos
 
-## Añadir un documento
+## El proceso de cambios
 
-1. Crea un archivo `.md` en el repositorio (fuera de la carpeta `docs/`)
-2. Haz commit y push a `develop` → se genera el PDF en backup
-3. Cuando esté listo, haz merge a `main` → se publica en `documentos.speedcubingspain.org`
+Los documentos publicados en `documentos.speedcubingspain.org` son la rama **`main`**. Para que
+un cambio no se publique sin querer, **no se edita `main` directamente**: se usa un Pull Request.
 
-### Ejemplo
+1. Haces el cambio en una **rama** (o directamente en GitHub, ver abajo).
+2. Abres un **Pull Request** hacia `main`.
+3. GitHub compila los documentos automáticamente:
+   - ✅ verde → todo bien; en la pestaña **Checks → Validar documentos → Summary** puedes
+     descargar los PDF de prueba (`documentos-pdf`).
+   - ❌ roja → algo falla (una referencia rota, Markdown mal formado…). Abre el check para ver
+     el error y corrígelo en la misma rama.
+4. Otro miembro de la junta revisa el PR y hace **merge**.
+5. Al fusionar en `main`, Jenkins publica los PDF en unos minutos.
 
-```bash
-# Crear el documento
-echo "# Mi documento\n\nContenido..." > "Nombre del documento.md"
+> Para probar cambios sin abrir PR, súbelos a la rama **`develop`**: se generan en
+> `backup.documentos.speedcubingspain.org` (usuario + contraseña).
 
-git add "Nombre del documento.md"
-git commit -m "docs: añadir Nombre del documento"
-git push origin develop   # preview en backup
-git push origin main      # publicar
-```
+> **Recomendado**: activar protección de rama en `main` (Settings → Branches → Add rule):
+> exigir Pull Request y al menos 1 aprobación. Así nadie puede publicar por error.
+
+---
+
+## Editar un documento existente
+
+Lo más cómodo, sin instalar nada, desde el navegador:
+
+1. En GitHub, entra en el repositorio y abre el archivo `.md` que quieres cambiar.
+2. Pulsa el **lápiz** ✏️ (arriba a la derecha, "Edit this file").
+3. Haz los cambios.
+4. Abajo, en **"Commit changes"**:
+   - Escribe una descripción corta del cambio.
+   - Marca **"Create a new branch for this commit and start a pull request"**.
+   - Pulsa **"Propose changes"**.
+5. En la pantalla siguiente, pulsa **"Create pull request"**.
+6. Espera al check de "Validar documentos" y a que alguien lo revise y lo fusione.
+
+Si prefieres trabajar en local: clona el repo, crea una rama, edita, `git push` de la rama y
+abre el PR desde GitHub.
+
+---
+
+## Añadir un documento nuevo
+
+1. Crea un archivo `.md` en la raíz del repositorio (fuera de `docs/`, `assets/`, `bin/` y
+   `OldDocs/`). El nombre del archivo será el nombre del PDF.
+2. Si otros documentos van a enlazar a este, añade su **alias** en
+   [`assets/documentos.map`](../assets/documentos.map) (ver ["A otros documentos"](#a-otros-documentos)).
+3. Abre un Pull Request como en el proceso de arriba.
+
+Desde el navegador: en GitHub, botón **"Add file" → "Create new file"**, escribe el nombre con
+`.md` al final, pega el contenido, y sigue el mismo flujo de commit → nueva rama → PR.
 
 ---
 
@@ -31,9 +66,9 @@ documentos-aes/
   Actas/
     Acta 2025-01.md
     Acta 2025-02.md
+  assets/            ← estética (logo, CSS, plantilla de cabecera), NO se convierte
+  bin/               ← script de build, NO se convierte
   docs/              ← solo documentación del repo, NO se convierte a PDF
-    pipeline.md
-    como-anadir-documentos.md
 ```
 
 Resultado en `documentos.speedcubingspain.org`:
@@ -50,28 +85,62 @@ Actas/
 ## Archivos que NO se convierten
 
 - `README.md`
-- Cualquier `.md` dentro de la carpeta `docs/`
+- Cualquier `.md` dentro de `docs/`, `assets/`, `bin/`, `OldDocs/` o `.github/`
 
 ---
 
 ## Eliminar un documento
 
-```bash
-git rm "Nombre del documento.md"
-git commit -m "docs: eliminar Nombre del documento"
-git push origin main
-```
+Desde el navegador: abre el archivo `.md` en GitHub → botón **"..."** (arriba a la derecha) →
+**"Delete file"** → commit a una rama nueva → Pull Request.
 
-> El PDF desaparece del servidor en el siguiente build. Si no hay más cambios en `main`, lanza el pipeline manualmente desde Jenkins.
+En local: `git rm "Nombre del documento.md"`, commit en una rama, push y PR.
+
+> El PDF desaparece de `documentos.speedcubingspain.org` en el siguiente build tras el merge a
+> `main`. Quita también su alias de `assets/documentos.map` si lo tenía.
+
+---
+
+## Estética de los PDF
+
+Los documentos se convierten con **pandoc + WeasyPrint** (sin LaTeX) aplicando la estética de la
+AES, inspirada en los documentos educativos de la WCA:
+
+- **Portada automática**: la primera página lleva el logo vertical de la AES y el título del
+  documento (el primer encabezado `#`), centrados. No hace falta añadirla a mano; tampoco repitas
+  el título dentro del cuerpo, se elimina automáticamente de la primera línea.
+- **Cabecera** en cada página: título del documento (izquierda) y logo horizontal de la AES
+  (derecha), con una línea horizontal debajo.
+- **Pie** en cada página (como los documentos antiguos): "Asociación Española de Speedcubing" +
+  contacto y web a la izquierda, número de página a la derecha, con una línea roja encima. El
+  contenido del pie está en `assets/footer.html`.
+- **Fuente**: Montserrat.
+- **Colores**: los del logo de la AES — azul `#01356e`, rojo `#e30613`, amarillo `#ffe100`
+  (los documentos originales en `.docx` no tenían paleta propia). Los hipervínculos van en un
+  azul más vivo (`#0060c0`), en negrita y subrayados, para que se distingan del texto.
+- **Sin tabla de contenidos**.
+
+La estética vive en `assets/`:
+
+| Archivo | Para qué |
+|---|---|
+| `style.css` | todos los estilos (colores, tipografía, cabecera, pie, portada) |
+| `header.html` | plantilla de la cabecera corriente |
+| `footer.html` | contenido del pie (org + contacto + web) |
+| `documentos.map` | alias de los documentos para las referencias cruzadas |
+| `AES-LOGO_2020_P_H_col.png` | logo horizontal (cabecera) |
+| `AES-LOGO_2020_P_V_col.png` | logo vertical (portada) |
+| `aes-logo.svg` | emblema para el atajo `{logo}` dentro de los documentos |
+| `fonts/` | la fuente Montserrat (OFL) |
 
 ---
 
 ## Formato del documento
 
-Los documentos se convierten con `pandoc` + `xelatex`. Puedes usar Markdown estándar:
+Markdown estándar:
 
 ```markdown
-# Título principal
+# Título principal      <!-- se usa como título de la portada -->
 
 ## Sección
 
@@ -85,4 +154,119 @@ Texto normal, **negrita**, *cursiva*.
 | Valor     | Valor     |
 ```
 
-Para estilos avanzados (portadas, numeración de páginas, etc.) consulta la documentación de pandoc.
+### Listas numeradas
+
+Usa 3 espacios de sangría por nivel y **no dejes líneas en blanco** entre elementos. Se numeran
+automáticamente como `1.`, `1.1`, `1.1.1`:
+
+```markdown
+1. Primer punto
+   1. Subpunto
+   2. Subpunto
+2. Segundo punto
+```
+
+### Recursos de pandoc disponibles
+
+- **Salto de página** antes de un encabezado:
+
+  ```markdown
+  ## Sección en página nueva {.page-break-before}
+  ```
+
+- **Cajas destacadas** (bloque con `:::`, mínimo 3 dos puntos):
+
+  ```markdown
+  ::: {.box .warning}
+  Contenido importante que hay que resaltar.
+  :::
+  ```
+
+  Clases disponibles: `example` (verde), `attention` (amarillo), `warning` (rojo),
+  `important` (rojo, antepone «IMPORTANTE:»).
+
+- **Alineación**: `{.text-center}`, `{.text-right}`, `{.text-left}` en un encabezado o bloque.
+- **Imágenes**: crea una carpeta `images/` junto al documento y referénciala:
+  `![](images/mi-imagen.png)`.
+- **Etiqueta de versión**: `### Versión 1.0 {.version}`.
+
+---
+
+## Referencias a artículos
+
+Para enlazar a otro artículo **del mismo documento** (como en las *regulations* de la WCA), escribe
+un enlace con destino `aes:N`, donde `N` es el número de artículo. El texto entre corchetes lo
+eliges tú:
+
+```markdown
+... se seguirá el proceso descrito en el [artículo 2.3.a](aes:2).
+
+... sin perjuicio a lo dispuesto en el [Artículo 1.3](aes:1).
+```
+
+En el PDF, el texto sale como enlace azul y, al pulsarlo, salta a ese artículo.
+
+También puedes enlazar a un capítulo con `aes:cap:` seguido del número romano **en mayúscula**:
+
+```markdown
+... contemplado en el [Capítulo I](aes:cap:I) de este reglamento.
+```
+
+Los encabezados `## Artículo N.- ...` y `# CAPÍTULO X` reciben el ancla automáticamente; no hay que
+añadir nada en el destino.
+
+> Si una referencia apunta a un artículo que no existe (o la sintaxis `aes:` está mal escrita), el
+> pipeline **falla** y no publica. Así no se cuela una referencia rota.
+
+### A otros documentos
+
+Cada documento tiene un **alias** definido en `assets/documentos.map`. Con ese alias enlazas al
+documento entero o a un artículo/capítulo suyo:
+
+```markdown
+... siguiendo el [Reglamento de Régimen Interno](aes:rri).
+
+... como recoge el [artículo 5 del RRI](aes:rri:5).
+
+... en el [Capítulo I de la Política de Colaboración y Material](aes:colab:cap:I).
+```
+
+| Sintaxis | Enlaza a |
+|---|---|
+| `aes:<alias>` | el PDF de ese documento |
+| `aes:<alias>:<N>` | el Artículo N de ese documento |
+| `aes:<alias>:cap:<X>` | el Capítulo X (romano en mayúscula) de ese documento |
+
+Los alias disponibles están en `assets/documentos.map`. Para añadir un documento nuevo, añade
+también su alias ahí. Igual que antes, si el alias no existe o el artículo destino no existe, el
+build **falla**.
+
+> Nota: el salto a un artículo concreto de *otro* PDF funciona en Chrome y Firefox; algunos visores
+> lo ignoran y abren el PDF por el principio.
+
+### A documentos de la WCA
+
+```markdown
+... según el [Código de Ética de la WCA](wcadoc{documents/policies/external/WCA_Code_of_Ethics.pdf}).
+
+... ver las [regulaciones](wca{regulations/}).
+```
+
+`wca{ruta}` → `https://www.worldcubeassociation.org/ruta` · `wcadoc{ruta}` → `https://documents.worldcubeassociation.org/ruta`
+
+### A otras webs
+
+Un enlace de Markdown normal: `[texto](https://...)`.
+
+---
+
+## Previsualizar en local
+
+Con [Docker](https://www.docker.com/get-started/) instalado, desde la raíz del repo:
+
+```bash
+docker build -t aes-docs-builder .
+docker run --rm -v "$PWD:/data" -w /data aes-docs-builder bash bin/build.sh
+```
+
+Los PDF quedan en `output/`.

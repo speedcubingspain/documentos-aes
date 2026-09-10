@@ -45,8 +45,8 @@
 
 :root {
   /* Colores del logo de la AES (los documentos originales no tenían paleta) */
-  --aes-azul: #004080;
-  --aes-rojo: #ed1c24;
+  --aes-azul: #01356e;
+  --aes-rojo: #e30613;
   --aes-amarillo: #ffe100;
   /* Azul más vivo, solo para los hipervínculos (que destaquen sobre el texto) */
   --aes-enlace: #0060c0;

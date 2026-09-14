@@ -22,15 +22,15 @@ El Equipo de Software estará formado por un Líder del Equipo y un número inde
 ## Artículo 3.- Funciones del Equipo.
 
 1. Las funciones del Líder del Equipo son:
-  1. mantener el contacto directo con la Junta Directiva;
-  2. coordinar las actividades y los proyectos abiertos del Equipo;
-  3. elegir y cesar al resto de Miembros del Equipo;
-  4. velar por la protección de los datos personales de los Miembros de la AES.
+    1. mantener el contacto directo con la Junta Directiva;
+    2. coordinar las actividades y los proyectos abiertos del Equipo;
+    3. elegir y cesar al resto de Miembros del Equipo;
+    4. velar por la protección de los datos personales de los Miembros de la AES.
 1. Las funciones de los Miembros del Equipo son:
-  5. mantener la página web de la asociación;
-  6. crear herramientas de *software* en beneficio de la comunidad;
-  7. buscar activamente nuevas oportunidades de automatización;
-  8. corregir y buscar errores en las herramientas y mecanismos existentes.
+    5. mantener la página web de la asociación;
+    6. crear herramientas de *software* en beneficio de la comunidad;
+    7. buscar activamente nuevas oportunidades de automatización;
+    8. corregir y buscar errores en las herramientas y mecanismos existentes.
 
 ## Artículo 4.- Comunicación y flujo de trabajo del Equipo.
 

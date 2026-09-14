@@ -25,13 +25,13 @@ El Equipo de Comunicación estará formado por un Líder del Equipo y un número
 ## Artículo 3.- Funciones del Equipo.
 
 1. Las funciones del Líder del Equipo son:
-  1. mantener el contacto directo con la Junta Directiva;
-  2. coordinar las actividades y los proyectos abiertos del Equipo;
-  3. elegir y cesar al resto de Miembros del Equipo.
-1. Las funciones de los Miembros del Equipo son:
-  4. mantener y actualizar las redes sociales y la página web con material audiovisual original;
-  5. analizar el impacto de las acciones de comunicación utilizando métricas y herramientas analíticas;
-  6. promover la Asociación y el *speedcubing* a través del *marketing *y *merchandising*.
+    1. mantener el contacto directo con la Junta Directiva;
+    2. coordinar las actividades y los proyectos abiertos del Equipo;
+    3. elegir y cesar al resto de Miembros del Equipo.
+2. Las funciones de los Miembros del Equipo son:
+    1. mantener y actualizar las redes sociales y la página web con material audiovisual original;
+    2. analizar el impacto de las acciones de comunicación utilizando métricas y herramientas analíticas;
+    3. promover la Asociación y el *speedcubing* a través del *marketing *y *merchandising*.
 
 ## Artículo 4.- Comunicación y flujo de trabajo del Equipo.
 

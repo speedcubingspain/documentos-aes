@@ -35,12 +35,14 @@ La Asociación se regirá bajo la premisa de que los Asociados son la base de la
 ## Artículo 5.- Miembros
 
 Se clasifican las siguiente clases de Miembros de la Asociación:
+
 1. Miembro Junior: Personas menores de 14 años. Los Miembros Junior pasarán a ostentar la calidad de Miembros de número una vez alcancen los 14 años de edad.
 2. Miembro de Número: Personas mayores de 14 años. Todo Miembro de Número será automáticamente considerado como Asociado, con los derechos y obligaciones que contempla el [Capítulo V de los Estatutos](aes:estatutos).
 
 ## Artículo 6.- Alta de Miembros
 
 Los requisitos para darse de alta como Miembro de la Asociación son:
+
 1. Estar registrado dentro de la página web de la Asociación.
 2. Pagar la cuota anual de 15€ a través de la página web de la Asociación. Esta cuota se renovará automáticamente cada año.
 3. La Junta Directiva podrá solicitar documentación extra con el fin de justificar la veracidad de los datos aportados.
@@ -48,7 +50,7 @@ Los requisitos para darse de alta como Miembro de la Asociación son:
 ## Artículo 7.- Baja de Miembros
 
 1. Para darse de baja como Miembro de la Asociación con efecto inmediato se deberá remitir a la Junta Directiva un documento en el que se indique expresamente la renuncia a ser Miembro de la Asociación, por cualquier medio sujeto a derecho.
-  1. No obstante, cualquier Miembro de la Asociación podrá cancelar el pago automático de la cuota en cualquier momento desde la página web. En tal caso, perderá la condición de Miembro de la Asociación al cumplir un año desde el pago de la última cuota.
+    1. No obstante, cualquier Miembro de la Asociación podrá cancelar el pago automático de la cuota en cualquier momento desde la página web. En tal caso, perderá la condición de Miembro de la Asociación al cumplir un año desde el pago de la última cuota.
 2. En cualquier caso, la baja como Miembro de la Asociación no conllevará la devolución de las cuotas de Miembro que ya hayan sido efectuadas.
 
 # CAPÍTULO III
@@ -80,14 +82,14 @@ Los requisitos para darse de alta como Miembro de la Asociación son:
 1. El Líder es un Miembro de Número mayor de edad elegido por la Junta Directiva. Para ello se deberá abrir un plazo de candidaturas mínimo de 15 días.
 2. El Líder cesará por renuncia expresa o por acuerdo de la Junta Directiva. La duración máxima de mandato será de 2 años, pudiendo ser reelegido indefinidamente por la Junta Directiva. Tras el cese, se procederá a la elección de un nuevo Líder y mientras, otro Miembro cubrirá su puesto o, en su defecto, la Junta Directiva.
 3. El Líder tiene las siguientes facultades:
-  1. Representar a su Equipo de Trabajo ante el resto de órganos de la Asociación.
-  2. Dirigir internamente su Equipo de Trabajo, sin perjuicio a las posibles órdenes de la Asamblea General y la Junta Directiva.
-  3. Elegir o cesar al resto de Miembros de su Equipo de Trabajo.
+    1. Representar a su Equipo de Trabajo ante el resto de órganos de la Asociación.
+    2. Dirigir internamente su Equipo de Trabajo, sin perjuicio a las posibles órdenes de la Asamblea General y la Junta Directiva.
+    3. Elegir o cesar al resto de Miembros de su Equipo de Trabajo.
 4. El Líder tiene las siguientes obligaciones:
-  4. Reunirse con la Junta Directiva al menos una vez por trimestre, con el fin de dar a conocer los avances del Equipo de Trabajo a lo largo de ese periodo.
-  5. Presentar ante la Junta Directiva y la Asamblea General los trabajos y actividades realizadas a lo largo del año.
-  6. Justificar los gastos internos del Equipo de Trabajo.
-  7. Presentar una partida de presupuestos para el año siguiente.
+    4. Reunirse con la Junta Directiva al menos una vez por trimestre, con el fin de dar a conocer los avances del Equipo de Trabajo a lo largo de ese periodo.
+    5. Presentar ante la Junta Directiva y la Asamblea General los trabajos y actividades realizadas a lo largo del año.
+    6. Justificar los gastos internos del Equipo de Trabajo.
+    7. Presentar una partida de presupuestos para el año siguiente.
 5. Para reunirse con el Líder, la Junta Directiva podrá convocar a éste a sus reuniones. La Junta podrá requerir que el Líder esté presente en toda la reunión o solo en ciertos puntos del día. La Junta podrá dar voz al Líder en sus reuniones para que éste pueda cumplir con sus obligaciones descritas en el [artículo 11.4](aes:11). El Líder nunca tendrá derecho a voto en las reuniones de la Junta Directiva, salvo que sea miembro de ésta.
 
 ## Artículo 12.- Miembros de los Equipos de Trabajo.
@@ -96,14 +98,14 @@ Los requisitos para darse de alta como Miembro de la Asociación son:
 2. En cualquier momento, un Miembro de Número puede solicitar ser parte de un Equipo de Trabajo mediante un escrito a su Líder o a la Junta Directiva. Sin perjuicio a esto, el Líder de un Equipo de Trabajo podrá abrir un plazo de candidaturas de al menos 15 días siempre que considere necesario agregar a nuevos miembros a su Equipo de Trabajo. 
 3. Los Miembros cesarán por renuncia voluntaria o si el Líder considera que no se satisfacen las obligaciones de su cargo. El Líder tendrá obligación de informar a la Junta Directiva tanto de los ceses como de su causa. Un Miembro cesado de forma no voluntaria podrá apelar a la Junta Directiva para revisar la decisión del Líder.
 4. Las facultades de los Miembros son:
-1. Colaborar activamente en las labores del Equipo de Trabajo.
-2. Realizar las tareas que le sean encomendadas por el Líder o el Equipo.
-3. Proponer ideas al Equipo, al Líder o a la Junta Directiva.
+    1. Colaborar activamente en las labores del Equipo de Trabajo.
+    2. Realizar las tareas que le sean encomendadas por el Líder o el Equipo.
+    3. Proponer ideas al Equipo, al Líder o a la Junta Directiva.
 
 ## Artículo 13.- Creación y Supresión de Equipos de Trabajo
 
-5. Tanto la creación como la supresión de un Equipo de Trabajo será facultad de la Junta Directiva.
-6. La Asamblea General podrá sugerir a la Junta Directiva la creación o supresión de un Equipo de Trabajo.
+1. Tanto la creación como la supresión de un Equipo de Trabajo será facultad de la Junta Directiva.
+2. La Asamblea General podrá sugerir a la Junta Directiva la creación o supresión de un Equipo de Trabajo.
 
 ## Artículo 14.- Reglamentos de los Equipos de Trabajo
 

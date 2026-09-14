@@ -13,9 +13,9 @@ El objeto de esta política es establecer las pautas para la gestión y el uso a
 ## Artículo 2.- Ámbito subjetivo.
 
 1. En todo caso, deberán tener acceso a una cuenta de correo electrónico asociada al dominio de la Asociación Española de Speedcubing:
-1. los miembros de la Junta Directiva;
-2. los Líderes de los Equipos de Trabajo;
-3. los Miembros de los Equipos de Trabajo.
+    1. los miembros de la Junta Directiva;
+    2. los Líderes de los Equipos de Trabajo;
+    3. los Miembros de los Equipos de Trabajo.
 2. Excepcionalmente, se podrán asignar cuentas de correo electrónico a personas ajenas a la Junta Directiva y a los Equipos de Trabajo por motivos de organización (e.g., por ser parte de la organización de campeonatos de ámbito superior al nacional). Esta circunstancia deberá ser apreciada por acuerdo de la Junta Directiva.
 
 # CAPÍTULO II
@@ -32,6 +32,7 @@ El objeto de esta política es establecer las pautas para la gestión y el uso a
 ## Artículo 4.- Uso apropiado del correo.
 
 Las personas citadas en el [artículo 2](aes:2) deberán usar la cuenta de correo electrónico asociada al dominio de la Asociación para todas las actividades relacionadas con esta. Esto incluye:
+
 1. comunicarse en calidad de representantes de la Asociación con miembros de la comunidad o con otras personas de las citadas en el [artículo 2](aes:2);
 2. comunicarse en calidad de organizadores de competiciones oficiales u otras actividades;
 3. iniciar sesión o crear cuentas en páginas web o servicios que guarden relación con las actividades que llevan a cabo como personas relacionadas con la Asociación;
@@ -42,6 +43,7 @@ Quienes tengan acceso a una cuenta de correo electrónico de la Asociación debe
 ## Artículo 5.- Uso incorrecto del correo.
 
 Las personas citadas en el [artículo 2](aes:2) no deben usar la cuenta de correo electrónico asociada al dominio de la Asociación:
+
 1. para registrarse en servicios o páginas web ilegales, sospechosas, poco fiables o de dudosa reputación;
 2. para enviar correos electrónicos que contengan publicidad no autorizada o pidan pagos indebidos;
 3. para enviar contenidos discriminatorios u ofensivos;

@@ -23,14 +23,14 @@ El Equipo de Material estará formado por un Líder del Equipo y un número inde
 ## Artículo 3.- Funciones del Equipo.
 
 1. Las funciones del Líder del Equipo son:
-  1. mantener el contacto directo con la Junta Directiva;
-  2. coordinar las actividades y los proyectos abiertos del Equipo;
-  3. elegir y cesar al resto de Miembros del Equipo.
+    1. mantener el contacto directo con la Junta Directiva;
+    2. coordinar las actividades y los proyectos abiertos del Equipo;
+    3. elegir y cesar al resto de Miembros del Equipo.
 1. Las funciones de los Miembros del Equipo son:
-  4. inventariar, almacenar y mantener el material de la Asociación;
-  5. gestionar el transporte del material;
-  6. tramitar las colaboraciones a través del Formulario de colaboración de la AES.
-  7. buscar proveedores y asesoramiento ante la posibilidad de adquisición de nuevo material.
+    4. inventariar, almacenar y mantener el material de la Asociación;
+    5. gestionar el transporte del material;
+    6. tramitar las colaboraciones a través del Formulario de colaboración de la AES.
+    7. buscar proveedores y asesoramiento ante la posibilidad de adquisición de nuevo material.
 
 ## Artículo 4.- Comunicación y flujo de trabajo del Equipo.
 
@@ -62,7 +62,7 @@ El Equipo de Material deberá asegurar el correcto estado del material de la Aso
 
 ## Artículo 9.- Aprobación de las colaboraciones.
 
-## El Equipo de Material administrará los acuerdos de colaboración de material contemplados en el Capítulo I de la Política de Competiciones y Material de la AES y de acuerdo con las directrices de la Junta Directiva.
+El Equipo de Material administrará los acuerdos de colaboración de material contemplados en el Capítulo I de la Política de Competiciones y Material de la AES y de acuerdo con las directrices de la Junta Directiva.
 
 1. El Equipo de Material podrá imponer sanciones en aquellas colaboraciones en las que haya habido pérdidas materiales a causa de un mal uso del material de la Asociación. Estas sanciones podrán ser económicas o en forma de denegación de colaboraciones futuras con los responsables de las incidencias.
 2. En caso de incidencia grave en alguna colaboración, se deberá notificar a la Junta Directiva y será ésta la responsable de dar directrices.

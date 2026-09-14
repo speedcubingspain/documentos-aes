@@ -23,14 +23,14 @@ El Equipo estará formado por un Líder y por un número indeterminado de Miembr
 ## Artículo 3.- Funciones del Equipo.
 
 1. Las funciones del Líder del Equipo son:
-  1. mantener el contacto directo con la Junta Directiva;
-  2. coordinar las actividades y los proyectos abiertos del Equipo;
-  3. elegir y cesar al resto de Miembros del Equipo.
+    1. mantener el contacto directo con la Junta Directiva;
+    2. coordinar las actividades y los proyectos abiertos del Equipo;
+    3. elegir y cesar al resto de Miembros del Equipo.
 2. Las funciones de los Miembros del Equipo son:
-1. organizar las actividades;
-2. crear, mantener y actualizar recursos que faciliten la organización de actividades;
-3. ayudar y formar a nuevas personas dispuestas a organizar;
-4. buscar nuevas oportunidades de manera activa.
+    1. organizar las actividades;
+    2. crear, mantener y actualizar recursos que faciliten la organización de actividades;
+    3. ayudar y formar a nuevas personas dispuestas a organizar;
+    4. buscar nuevas oportunidades de manera activa.
 
 ## Artículo 4.- Comunicación y flujo de trabajo del Equipo.
 
@@ -45,13 +45,14 @@ La comunicación interna del Equipo se llevará a cabo principalmente mediante e
 ## Artículo 5.- Organización de actividades.
 
 Una vez se conozca una nueva oportunidad para organizar una actividad, los pasos a seguir son los siguientes:
+
 1. dar a conocer la oportunidad a todos los Miembros del Equipo de Organizadores;
 2. valorar la viabilidad de dicha oportunidad;
 3. poner en contacto a todas las partes interesadas. Esto incluye:
-1. al Equipo de Material de la AES;
-2. a los Delegados Españoles de la WCA, en su caso;
-3. a los Miembros del Equipo de Organizadores que hayan decidido involucrarse en la actividad.
-4. ofrecer el apoyo necesario para que la actividad derivada de la oportunidad se lleve a cabo satisfactoriamente.
+    1. al Equipo de Material de la AES;
+    2. a los Delegados Españoles de la WCA, en su caso;
+    3. a los Miembros del Equipo de Organizadores que hayan decidido involucrarse en la actividad.
+    4. ofrecer el apoyo necesario para que la actividad derivada de la oportunidad se lleve a cabo satisfactoriamente.
 
 ## Artículo 6.- Creación de recursos para la realización de actividades.
 
@@ -60,7 +61,8 @@ Dicho material deberá estar ordenado y ser accesible para cualquier persona que
 
 ## Artículo 7.- Ayuda y formación de organizadores.
 
-Ante la situación de que una persona quiera organizar por primera vez, el Equipo de Organizadores prestará toda la ayuda necesaria siguiendo el procedimiento descrito en el [artículo 4](aes:4). También el Equipo ofrecerá esta ayuda a los Delegados WCA españoles en caso de que contacte con ellos un nuevo organizador. La ayuda que dará el Equipo consistirá en: 
+Ante la situación de que una persona quiera organizar por primera vez, el Equipo de Organizadores prestará toda la ayuda necesaria siguiendo el procedimiento descrito en el [artículo 4](aes:4). También el Equipo ofrecerá esta ayuda a los Delegados WCA españoles en caso de que contacte con ellos un nuevo organizador. La ayuda que dará el Equipo consistirá en:
+
 1. apoyar directamente al equipo organizador;
 2. poner a disposición del equipo organizador materiales para facilitar el desarrollo de la actividad;
 3. formar al equipo organizador para que puedan organizar actividades de calidad.

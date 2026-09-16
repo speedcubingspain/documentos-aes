@@ -4,8 +4,8 @@
 #   <alias> = <URL http(s)>                                          -> enlaza a esa URL
 #
 # Con un alias de este repo puedes enlazar también a un artículo o capítulo concreto:
-#   [texto](aes:rri:5)        -> Artículo 5 del Reglamento de Régimen Interno
-#   [texto](aes:rri:cap:II)   -> Capítulo II del Reglamento de Régimen Interno
+#   [texto](aes:interno:5)        -> Artículo 5 del Reglamento de Régimen Interno
+#   [texto](aes:interno:cap:II)   -> Capítulo II del Reglamento de Régimen Interno
 #
 # Para documentos de la WCA usa los atajos wca{...} / wcadoc{...} en vez de un alias.
 

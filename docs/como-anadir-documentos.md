@@ -224,9 +224,9 @@ Cada documento tiene un **alias** definido en `assets/documentos.map`. Con ese a
 documento entero o a un artículo/capítulo suyo:
 
 ```markdown
-... siguiendo el [Reglamento de Régimen Interno](aes:rri).
+... siguiendo el [Reglamento de Régimen Interno](aes:interno).
 
-... como recoge el [artículo 5 del RRI](aes:rri:5).
+... como recoge el [artículo 5 del RRI](aes:interno:5).
 
 ... en el [Capítulo I de la Política de Colaboración y Material](aes:colab:cap:I).
 ```

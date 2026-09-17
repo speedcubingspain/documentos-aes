@@ -2,3 +2,4 @@
 build/
 output/
 __pycache__/
+build-pdfs-locally.sh

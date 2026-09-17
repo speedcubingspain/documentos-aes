@@ -1,6 +1,4 @@
-﻿
-# POLÍTICA DE USO DEL CORREO ELECTRÓNICO DE LA AES
-
+﻿# POLÍTICA DE USO DEL CORREO ELECTRÓNICO DE LA AES
 
 # CAPÍTULO I
 
@@ -13,9 +11,9 @@ El objeto de esta política es establecer las pautas para la gestión y el uso a
 ## Artículo 2.- Ámbito subjetivo.
 
 1. En todo caso, deberán tener acceso a una cuenta de correo electrónico asociada al dominio de la Asociación Española de Speedcubing:
-    1. los miembros de la Junta Directiva;
-    2. los Líderes de los Equipos de Trabajo;
-    3. los Miembros de los Equipos de Trabajo.
+   1. los miembros de la Junta Directiva;
+   2. los Líderes de los Equipos de Trabajo;
+   3. los Miembros de los Equipos de Trabajo.
 2. Excepcionalmente, se podrán asignar cuentas de correo electrónico a personas ajenas a la Junta Directiva y a los Equipos de Trabajo por motivos de organización (e.g., por ser parte de la organización de campeonatos de ámbito superior al nacional). Esta circunstancia deberá ser apreciada por acuerdo de la Junta Directiva.
 
 # CAPÍTULO II
@@ -37,8 +35,8 @@ Las personas citadas en el [artículo 2](aes:2) deberán usar la cuenta de corre
 2. comunicarse en calidad de organizadores de competiciones oficiales u otras actividades;
 3. iniciar sesión o crear cuentas en páginas web o servicios que guarden relación con las actividades que llevan a cabo como personas relacionadas con la Asociación;
 4. registrarse para el acceso a publicaciones o plataformas que puedan ayudarlas en su rol como personas relacionadas con la Asociación.
-Quienes tengan acceso a una cuenta de correo electrónico de la Asociación deberán prestar especial atención a la normativa legal vigente en materia de protección de datos personales.
 
+Quienes tengan acceso a una cuenta de correo electrónico de la Asociación deberán prestar especial atención a la normativa legal vigente en materia de protección de datos personales.
 
 ## Artículo 5.- Uso incorrecto del correo.
 
@@ -47,5 +45,5 @@ Las personas citadas en el [artículo 2](aes:2) no deben usar la cuenta de corre
 1. para registrarse en servicios o páginas web ilegales, sospechosas, poco fiables o de dudosa reputación;
 2. para enviar correos electrónicos que contengan publicidad no autorizada o pidan pagos indebidos;
 3. para enviar contenidos discriminatorios u ofensivos;
-4. para dirigir *spam *a otras cuentas de correo electrónico, incluyendo las de otras personas citadas en el [artículo 2](aes:2);
+4. para dirigir *spam* a otras cuentas de correo electrónico, incluyendo las de otras personas citadas en el [artículo 2](aes:2);
 5. por motivos personales no relacionados con su actividad en la Asociación.

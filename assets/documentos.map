@@ -1,7 +1,10 @@
 # Alias de documentos para las referencias cruzadas  [texto](aes:<alias>)
 #
-#   <alias> = <nombre del archivo .md de este repo, sin extensión>   -> enlaza a su PDF
-#   <alias> = <URL http(s)>                                          -> enlaza a esa URL
+#   <alias> = <ruta del .md de este repo, sin extensión, desde la raíz>   -> enlaza a su PDF
+#   <alias> = <URL http(s)>                                               -> enlaza a esa URL
+#
+# Si el documento está en una subcarpeta (p.ej. politicas/, reglamentos/), inclúyela en la ruta:
+#   colab = politicas/Política de Colaboración y Material de la AES
 #
 # Con un alias de este repo puedes enlazar también a un artículo o capítulo concreto:
 #   [texto](aes:interno:5)        -> Artículo 5 del Reglamento de Régimen Interno

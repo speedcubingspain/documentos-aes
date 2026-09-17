@@ -63,8 +63,8 @@ El Equipo de Material deberá asegurar el correcto estado del material de la Aso
 ## Artículo 9.- Aprobación de las colaboraciones.
 
 1. El Equipo de Material administrará los acuerdos de colaboración de material contemplados en el [Capítulo I de la Política de Colaboración y Material de la AES](aes:colab:cap:I) y de acuerdo con las directrices de la Junta Directiva.
-1. El Equipo de Material podrá imponer sanciones en aquellas colaboraciones en las que haya habido pérdidas materiales a causa de un mal uso del material de la Asociación. Estas sanciones podrán ser económicas o en forma de denegación de colaboraciones futuras con los responsables de las incidencias.
-2. En caso de incidencia grave en alguna colaboración, se deberá notificar a la Junta Directiva y será ésta la responsable de dar directrices.
+2. El Equipo de Material podrá imponer sanciones en aquellas colaboraciones en las que haya habido pérdidas materiales a causa de un mal uso del material de la Asociación. Estas sanciones podrán ser económicas o en forma de denegación de colaboraciones futuras con los responsables de las incidencias.
+3. En caso de incidencia grave en alguna colaboración, se deberá notificar a la Junta Directiva y será ésta la responsable de dar directrices.
 
 ## Artículo 10.- Transporte del material.
 

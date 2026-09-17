@@ -17,7 +17,7 @@ El proceso para la selección de la sede del Campeonato consta de tres períodos
    2. No será necesario haber presentado una precandidatura para presentar una candidatura, aunque es altamente recomendable si procediese.
    3. Todas las candidaturas presentadas serán susceptibles de ser publicadas.
 3. Período de deliberación: el día posterior al cierre del período de candidaturas, se iniciará un período durante el cual el Comité de Selección del Nacional deberá deliberar cuál es la candidatura que albergará el Campeonato y comunicar su decisión a la Junta Directiva, quien se encargará de hacer pública dicha deliberación.
-    1. En caso de que no se haya recibido ninguna candidatura, la Junta Directiva estará obligada a organizar el Campeonato o a buscar una solución que asegure la realización de este.
+   1. En caso de que no se haya recibido ninguna candidatura, la Junta Directiva estará obligada a organizar el Campeonato o a buscar una solución que asegure la realización de este.
 
 ## Artículo 3.- Comité de Selección del Nacional.
 
@@ -69,9 +69,9 @@ Para determinar cuál es la candidatura que albergará el Campeonato, durante el
 3. Poner a disposición del Campeonato el Servicio de Tesorería de la Asociación.
 4. Incluir a los miembros del *Core Team* en el grupo de correo electrónico [spanishchampionship@speedcubingspain.org](mailto:spanishchampionship@speedcubingspain.org), dándoles acceso a la unidad compartida de Google Drive dedicada al Campeonato.
 5. Contemplar una partida de hasta 1000€ de ayuda económica en los presupuestos de la Asociación para suplir las posibles pérdidas del evento.
-    1. Esta ayuda no podrá ser incluida dentro de los presupuestos del Campeonato, salvo aprobación expresa de la Junta Directiva.
-    2. La Asociación no cubrirá pérdidas económicas por encima de la ayuda mencionada en el punto anterior, salvo aprobación expresa de la Junta Directiva.
-    3. En caso de necesitar un Seguro de Responsabilidad Civil específico para el evento, distinto al contratado por la Asociación, este será contratado utilizando esta partida.
+   1. Esta ayuda no podrá ser incluida dentro de los presupuestos del Campeonato, salvo aprobación expresa de la Junta Directiva.
+   2. La Asociación no cubrirá pérdidas económicas por encima de la ayuda mencionada en el punto anterior, salvo aprobación expresa de la Junta Directiva.
+   3. En caso de necesitar un Seguro de Responsabilidad Civil específico para el evento, distinto al contratado por la Asociación, este será contratado utilizando esta partida.
 6. Asesorar y guiar al *Core Team*.
 7. Realizar, en la medida de lo posible, las tareas que le sean encomendadas por el *Core Team*.
 8. Ofrecer al *Core Team* los contactos de proveedores y patrocinadores de otros años.

@@ -21,6 +21,9 @@ comunicacion  = Reglamento del Equipo de Comunicación de la AES
 software      = Reglamento del Equipo de Software de la AES
 
 # --- Documentos externos (fuera de este repo) ---
+web       = https://speedcubingspain.org/
+formcolab = https://speedcubingspain.org/colaboracion/
+smaterial = https://speedcubingspain.org/servicio-de-material/
 # Rellena la URL cuando la tengas. Mientras el alias no exista, una referencia
 # aes:actuacion-interna hará fallar el build; deja el texto sin enlace hasta entonces.
 # actuacion-interna = https://speedcubingspain.org/wp-content/uploads/.../....pdf

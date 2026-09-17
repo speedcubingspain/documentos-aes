@@ -6,7 +6,7 @@
 
 ## Artículo 1.- Misión del Equipo.
 
-1. Llevar a cabo el mantenimiento de la página web de la Asociación ([https://speedcubingspain.org/](https://speedcubingspain.org/)) y de las aplicaciones utilizadas por esta.
+1. Llevar a cabo el mantenimiento de la página web de la Asociación ([https://speedcubingspain.org/](aes:web)) y de las aplicaciones utilizadas por esta.
 2. Atender las peticiones de la Junta Directiva y el resto de Equipos de Trabajo de la Asociación para automatizar tareas mediante herramientas de *software*.
 
 # CAPÍTULO II

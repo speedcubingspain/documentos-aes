@@ -14,7 +14,7 @@
 1. El evento podrá solicitar cualquiera de los servicios dispuestos en este artículo. Las condiciones para el uso de cada servicio se pueden consultar en los artículos [3](aes:3) y [4](aes:4) del presente documento.
 2. Servicio de Material.
    1. El servicio incluye el envío y la recogida de un set de material, que podrá ser:
-      1. un set estándar, cuyos contenidos se pueden consultar en la [página web de la Asociación](https://speedcubingspain.org/servicio-de-material/);
+      1. un set estándar, cuyos contenidos se pueden consultar en la [página web de la Asociación](aes:smaterial);
       2. un set personalizado, cuyos contenidos serán acordados entre el solicitante y la Asociación.
    2. Se podrá requerir para un evento más de un set o material adicional, en cuyo caso será necesario comunicarlo a la Asociación y el abono de las tasas correspondientes, descritas en los artículos [3](aes:3) y [4](aes:4).
 3. Servicio de Tesorería.
@@ -27,7 +27,7 @@
 ## Artículo 3.- Colaboración en Competiciones de la WCA.
 
 1. Entran en este supuesto las colaboraciones en competiciones de speedcubing reguladas por la World Cube Association.
-2. Se deberá comunicar la intención de colaborar rellenando el [Formulario de Colaboración](https://speedcubingspain.org/colaboracion/) antes de que el Delegado de la WCA encargado de la competición la confirme al WCAT.
+2. Se deberá comunicar la intención de colaborar rellenando el [Formulario de Colaboración](aes:formcolab) antes de que el Delegado de la WCA encargado de la competición la confirme al WCAT.
 3. Las condiciones generales de colaboración son:
    1. ofrecer a los Miembros de la Asociación un descuento mínimo del 15% sobre la cuota estándar de la competición e informar de la existencia del descuento en la pestaña principal de la página web de la competición;
    2. incluir en la página web de la competición una pestaña de información acerca de la Asociación, que la propia Asociación proveerá;
@@ -48,7 +48,7 @@
 ## Artículo 4.- Colaboración con eventos ajenos a la WCA.
 
 1. Entran en este supuesto todos los eventos distintos a competiciones de speedcubing reguladas por la World Cube Association.
-2. Se deberá comunicar la intención de colaborar rellenando el [Formulario de Colaboración](https://speedcubingspain.org/colaboracion/) con un mínimo de 15 días naturales de antelación con respecto a la fecha de celebración del evento.
+2. Se deberá comunicar la intención de colaborar rellenando el [Formulario de Colaboración](aes:formcolab) con un mínimo de 15 días naturales de antelación con respecto a la fecha de celebración del evento.
 3. Las condiciones generales de colaboración son:
    1. ofrecer a los Miembros de la Asociación un descuento mínimo del 15% sobre la cuota estándar del evento (en caso de no ser la participación gratuita) e informar debidamente de la existencia del descuento;
    2. incluir en la página web del evento, en caso de existir, un apartado de información acerca de la Asociación, que la propia Asociación proveerá;

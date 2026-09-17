@@ -8,7 +8,7 @@
 
 1. Utilizar y mantener las redes sociales (Instagram, Twitter, Facebook, Twitch, etc.) de la Asociación.
 2. Promover el *speedcubing* en España a través de dichas redes creando publicaciones regularmente, tales como anuncios de nuevas competiciones, récords españoles, entrevistas a cuberos, etc.
-3. Mantener la página web ([https://speedcubingspain.org/](https://speedcubingspain.org/)) de la Asociación actualizada con información relevante y optimizarla para mejorar su visibilidad en motores de búsqueda.
+3. Mantener la página web ([https://speedcubingspain.org/](aes:web)) de la Asociación actualizada con información relevante y optimizarla para mejorar su visibilidad en motores de búsqueda.
 4. Crear contenido para la instrucción de nuevos competidores y organizadores.
 5. Desarrollar ideas de *marketing* y *merchandising* de la Asociación.
 

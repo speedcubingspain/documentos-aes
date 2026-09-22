@@ -44,10 +44,11 @@ abre el PR desde GitHub.
 
 ## Añadir un documento nuevo
 
-1. Crea un archivo `.md` en la raíz del repositorio (fuera de `docs/`, `assets/`, `bin/` y
-   `OldDocs/`). El nombre del archivo será el nombre del PDF.
+1. Crea un archivo `.md` en el repositorio, en la raíz o dentro de una subcarpeta (fuera de
+   `docs/`, `assets/`, `bin/` y `OldDocs/`). El nombre del archivo será el nombre del PDF.
 2. Si otros documentos van a enlazar a este, añade su **alias** en
-   [`assets/documentos.map`](../assets/documentos.map) (ver ["A otros documentos"](#a-otros-documentos)).
+   [`assets/documentos.map`](../assets/documentos.map) (ver ["A otros documentos"](#a-otros-documentos));
+   si el archivo está en una subcarpeta, inclúyela en la ruta del alias.
 3. Abre un Pull Request como en el proceso de arriba.
 
 Desde el navegador: en GitHub, botón **"Add file" → "Create new file"**, escribe el nombre con
@@ -57,7 +58,8 @@ Desde el navegador: en GitHub, botón **"Add file" → "Create new file"**, escr
 
 ## Estructura de carpetas
 
-Puedes organizar los documentos en subcarpetas. La estructura se respeta en los PDFs generados.
+Puedes organizar los documentos en subcarpetas. La estructura se respeta en los PDFs generados
+(así están organizados ahora mismo `politicas/` y `reglamentos/`).
 
 ```
 documentos-aes/
@@ -79,6 +81,9 @@ Actas/
   Acta 2025-01.pdf
   Acta 2025-02.pdf
 ```
+
+> Si mueves un documento a otra carpeta (o de la raíz a una carpeta), actualiza también su ruta
+> en `assets/documentos.map` — ver la nota en ["A otros documentos"](#a-otros-documentos).
 
 ---
 
@@ -224,9 +229,9 @@ Cada documento tiene un **alias** definido en `assets/documentos.map`. Con ese a
 documento entero o a un artículo/capítulo suyo:
 
 ```markdown
-... siguiendo el [Reglamento de Régimen Interno](aes:rri).
+... siguiendo el [Reglamento de Régimen Interno](aes:interno).
 
-... como recoge el [artículo 5 del RRI](aes:rri:5).
+... como recoge el [artículo 5 del RRI](aes:interno:5).
 
 ... en el [Capítulo I de la Política de Colaboración y Material](aes:colab:cap:I).
 ```
@@ -237,9 +242,20 @@ documento entero o a un artículo/capítulo suyo:
 | `aes:<alias>:<N>` | el Artículo N de ese documento |
 | `aes:<alias>:cap:<X>` | el Capítulo X (romano en mayúscula) de ese documento |
 
-Los alias disponibles están en `assets/documentos.map`. Para añadir un documento nuevo, añade
-también su alias ahí. Igual que antes, si el alias no existe o el artículo destino no existe, el
-build **falla**.
+Los alias disponibles están en `assets/documentos.map`. Cada línea es `alias = destino`:
+
+```
+interno = Reglamento de Régimen Interno de la AES
+colab   = politicas/Política de Colaboración y Material de la AES
+```
+
+**Si el documento está dentro de una carpeta** (como `politicas/` o `reglamentos/`), el destino
+lleva la carpeta delante, tal cual, sin la extensión `.md` — es la ruta del archivo desde la raíz
+del repositorio. Si mueves un documento de carpeta, actualiza aquí su ruta.
+
+Para añadir un documento nuevo, añade también su alias aquí. Igual que antes, si el alias no
+existe, si su ruta no coincide con ningún archivo o si el artículo destino no existe, el build
+**falla**.
 
 > Nota: el salto a un artículo concreto de *otro* PDF funciona en Chrome y Firefox; algunos visores
 > lo ignoran y abren el PDF por el principio.

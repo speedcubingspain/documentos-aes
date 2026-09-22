@@ -12,7 +12,8 @@ Gramática de `aes:`:
     aes:<alias>:5      -> <base-url>/<archivo>.pdf#nameddest=articulo-5
     aes:<alias>:cap:II -> <base-url>/<archivo>.pdf#nameddest=capitulo-ii
 
-Los alias se definen en assets/documentos.map (alias = archivo .md sin extensión, o URL).
+Los alias se definen en assets/documentos.map (alias = ruta del .md sin extensión, relativa a
+la raíz del repo -p.ej. "Actas/Acta 2025-01"-, o una URL).
 
 Si algo no cuadra (sintaxis inválida, alias desconocido, artículo inexistente en el
 destino, ...) escribe el error en stderr y termina con código != 0: el build falla.
@@ -24,7 +25,7 @@ import unicodedata
 import urllib.parse
 from pathlib import Path
 
-EXCLUDE_DIRS = {"docs", "assets", "bin", "OldDocs", "build", "output", ".git"}
+EXCLUDE_DIRS = {"docs", "assets", "bin", "OldDocs", "build", "output", ".git", ".github"}
 
 ART_RE = re.compile(r"^##\s+Artículo\s+([0-9]+)\.", re.MULTILINE)
 CAP_RE = re.compile(r"^#\s+CAPÍTULO\s+([IVXLCDM]+)\b", re.MULTILINE)
@@ -46,13 +47,17 @@ def scan_doc(text: str):
 
 
 def build_index(index_dir: Path):
+    """Indexa por ruta relativa sin extensión (p.ej. "Actas/Acta 2025-01"), no solo por
+    nombre de archivo: así no colisionan documentos con el mismo nombre en carpetas
+    distintas, y la ruta sirve tal cual para construir la URL publicada."""
     index = {}
     for md in sorted(index_dir.rglob("*.md")):
         rel = md.relative_to(index_dir)
         if rel.parts[0] in EXCLUDE_DIRS or rel.name == "README.md":
             continue
         arts, caps = scan_doc(md.read_text(encoding="utf-8"))
-        index[md.stem] = {"arts": arts, "caps": caps}
+        key = rel.with_suffix("").as_posix()
+        index[key] = {"arts": arts, "caps": caps}
     return index
 
 
@@ -65,7 +70,8 @@ def load_map(map_path: Path):
         if not line or line.startswith("#") or "=" not in line:
             continue
         key, _, value = line.partition("=")
-        aliases[key.strip().lower()] = value.strip()
+        # admite "\" por si alguien edita el mapa de alias en Windows
+        aliases[key.strip().lower()] = value.strip().replace("\\", "/")
     return aliases
 
 
@@ -86,8 +92,10 @@ def main() -> int:
 
     errors = []
 
-    def doc_url(stem: str) -> str:
-        return f"{base_url}/{urllib.parse.quote(stem + '.pdf', safe='')}"
+    def doc_url(rel_path: str) -> str:
+        # Codifica cada segmento de carpeta por separado para conservar las "/".
+        encoded = "/".join(urllib.parse.quote(part, safe="") for part in rel_path.split("/"))
+        return f"{base_url}/{encoded}.pdf"
 
     def resolve(arg: str):
         # Mismo documento: artículo

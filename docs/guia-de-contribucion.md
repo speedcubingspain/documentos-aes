@@ -1,25 +1,28 @@
-# Cómo editar y añadir documentos
+# Guía de contribución a los documentos
 
 ## El proceso de cambios
 
-Los documentos publicados en `documentos.speedcubingspain.org` son la rama **`main`**. Para que
-un cambio no se publique sin querer, **no se edita `main` directamente**: se usa un Pull Request.
+Los documentos publicados en `documentos.speedcubingspain.org` corresponden a la rama **`main`**.
+Los cambios se hacen siempre en una rama de trabajo y llegan a `main` mediante un Pull Request.
+La validación automática del PR no sustituye la revisión ni la aprobación de la Junta Directiva.
 
-1. Haces el cambio en una **rama** (o directamente en GitHub, ver abajo).
-2. Abres un **Pull Request** hacia `main`.
-3. GitHub compila los documentos automáticamente:
+1. La persona o personas asignadas crean una **rama nueva** a partir del estado actualizado de `main`.
+2. Trabajan en esa rama y suben los cambios al repositorio.
+3. Cuando los cambios quieren pasar a revisión, abren un **Pull Request** hacia `main`.
+4. GitHub compila los documentos automáticamente:
    - ✅ verde → todo bien; en la pestaña **Checks → Validar documentos → Summary** puedes
      descargar los PDF de prueba (`documentos-pdf`).
-   - ❌ roja → algo falla (una referencia rota, Markdown mal formado…). Abre el check para ver
+   - ❌ roja → algo falla (una referencia rota, Markdown mal formado, etc.). Abre el check para ver
      el error y corrígelo en la misma rama.
-4. Otro miembro de la junta revisa el PR y hace **merge**.
-5. Al fusionar en `main`, Jenkins publica los PDF en unos minutos.
+5. Los miembros de la Junta Directiva proponen cambios en la discusión del PR en GitHub o por el
+   canal de Slack. La persona asignada incorpora los cambios acordados en la rama del PR.
+6. La aprobación del cambio se hace en reunión de Junta Directiva. Después, un miembro de la JD
+   aprueba el PR en GitHub.
+7. Tras esa aprobación, se hace **Squash and merge** del PR hacia `main`. El merge hace que los
+   cambios entren en vigor y que se publiquen los PDF actualizados en unos minutos.
 
-> Para probar cambios sin abrir PR, súbelos a la rama **`develop`**: se generan en
+> Para previsualizar cambios antes de abrir un PR, la rama **`develop`** genera una copia en
 > `backup.documentos.speedcubingspain.org` (usuario + contraseña).
-
-> **Recomendado**: activar protección de rama en `main` (Settings → Branches → Add rule):
-> exigir Pull Request y al menos 1 aprobación. Así nadie puede publicar por error.
 
 ---
 
@@ -34,11 +37,11 @@ Lo más cómodo, sin instalar nada, desde el navegador:
    - Escribe una descripción corta del cambio.
    - Marca **"Create a new branch for this commit and start a pull request"**.
    - Pulsa **"Propose changes"**.
-5. En la pantalla siguiente, pulsa **"Create pull request"**.
-6. Espera al check de "Validar documentos" y a que alguien lo revise y lo fusione.
+5. En la pantalla siguiente, pulsa **"Create pull request"** cuando el cambio esté listo para revisión.
+6. Espera al check de «Validar documentos» y sigue el proceso de revisión y aprobación descrito arriba.
 
-Si prefieres trabajar en local: clona el repo, crea una rama, edita, `git push` de la rama y
-abre el PR desde GitHub.
+Si prefieres trabajar en local: actualiza `main`, crea una rama nueva, edita, ejecuta las
+comprobaciones que correspondan, haz `git push` de la rama y abre el PR desde GitHub.
 
 ---
 
@@ -49,7 +52,7 @@ abre el PR desde GitHub.
 2. Si otros documentos van a enlazar a este, añade su **alias** en
    [`assets/documentos.map`](../assets/documentos.map) (ver ["A otros documentos"](#a-otros-documentos));
    si el archivo está en una subcarpeta, inclúyela en la ruta del alias.
-3. Abre un Pull Request como en el proceso de arriba.
+3. Abre un Pull Request como en el proceso de arriba cuando el documento esté listo para revisión.
 
 Desde el navegador: en GitHub, botón **"Add file" → "Create new file"**, escribe el nombre con
 `.md` al final, pega el contenido, y sigue el mismo flujo de commit → nueva rama → PR.
@@ -74,6 +77,7 @@ documentos-aes/
 ```
 
 Resultado en `documentos.speedcubingspain.org`:
+
 ```
 Estatutos.pdf
 Reglamento interno.pdf
@@ -127,16 +131,16 @@ AES, inspirada en los documentos educativos de la WCA:
 
 La estética vive en `assets/`:
 
-| Archivo | Para qué |
-|---|---|
-| `style.css` | todos los estilos (colores, tipografía, cabecera, pie, portada) |
-| `header.html` | plantilla de la cabecera corriente |
-| `footer.html` | contenido del pie (org + contacto + web) |
-| `documentos.map` | alias de los documentos para las referencias cruzadas |
-| `AES-LOGO_2020_P_H_col.png` | logo horizontal (cabecera) |
-| `AES-LOGO_2020_P_V_col.png` | logo vertical (portada) |
-| `aes-logo.svg` | emblema para el atajo `{logo}` dentro de los documentos |
-| `fonts/` | la fuente Montserrat (OFL) |
+| Archivo                     | Para qué                                                        |
+| --------------------------- | --------------------------------------------------------------- |
+| `style.css`                 | todos los estilos (colores, tipografía, cabecera, pie, portada) |
+| `header.html`               | plantilla de la cabecera corriente                              |
+| `footer.html`               | contenido del pie (org + contacto + web)                        |
+| `documentos.map`            | alias de los documentos para las referencias cruzadas           |
+| `AES-LOGO_2020_P_H_col.png` | logo horizontal (cabecera)                                      |
+| `AES-LOGO_2020_P_V_col.png` | logo vertical (portada)                                         |
+| `aes-logo.svg`              | emblema para el atajo `{logo}` dentro de los documentos         |
+| `fonts/`                    | la fuente Montserrat (OFL)                                      |
 
 ---
 
@@ -145,7 +149,7 @@ La estética vive en `assets/`:
 Markdown estándar:
 
 ```markdown
-# Título principal      <!-- se usa como título de la portada -->
+# Título principal <!-- se usa como título de la portada -->
 
 ## Sección
 
@@ -155,7 +159,7 @@ Texto normal, **negrita**, *cursiva*.
 - Otro elemento
 
 | Columna 1 | Columna 2 |
-|-----------|-----------|
+| --------- | --------- |
 | Valor     | Valor     |
 ```
 
@@ -236,10 +240,10 @@ documento entero o a un artículo/capítulo suyo:
 ... en el [Capítulo I de la Política de Colaboración y Material](aes:colab:cap:I).
 ```
 
-| Sintaxis | Enlaza a |
-|---|---|
-| `aes:<alias>` | el PDF de ese documento |
-| `aes:<alias>:<N>` | el Artículo N de ese documento |
+| Sintaxis              | Enlaza a                                             |
+| --------------------- | ---------------------------------------------------- |
+| `aes:<alias>`         | el PDF de ese documento                              |
+| `aes:<alias>:<N>`     | el Artículo N de ese documento                       |
 | `aes:<alias>:cap:<X>` | el Capítulo X (romano en mayúscula) de ese documento |
 
 Los alias disponibles están en `assets/documentos.map`. Cada línea es `alias = destino`:

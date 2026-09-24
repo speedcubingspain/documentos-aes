@@ -1,26 +1,15 @@
 # documentos-aes
 
-Documentos internos de la **Asociación Española de Speedcubing** (reglamentos, políticas…)
-escritos en Markdown y convertidos automáticamente a PDF con la estética de la AES.
+Documentos de la **Asociación Española de Speedcubing** (reglamentos, políticas, etc.) escritos en Markdown y convertidos automáticamente a PDF respetando la imagen corporativa de la AES.
 
 - Rama **`main`** → se publica en **<https://documentos.speedcubingspain.org>** (público).
-- Rama **`develop`** → se genera en `backup.documentos.speedcubingspain.org` (usuario + contraseña),
-  para revisar antes de publicar.
+- Rama **`develop`** → se genera en `backup.documentos.speedcubingspain.org` (usuario + contraseña).
 
-## Cómo editar o añadir un documento
+## Cómo colaborar en los documentos
 
-Todo (crear, editar, borrar, dar formato, poner referencias entre documentos, previsualizar) está en:
+El flujo de trabajo para crear, editar, revisar y publicar documentos está en:
 
-**➡️ [`docs/como-anadir-documentos.md`](docs/como-anadir-documentos.md)**
-
-Resumen del flujo:
-
-1. Edita el `.md` en una **rama** (o directamente en GitHub con el lápiz ✏️).
-2. Abre un **Pull Request** hacia `main`.
-3. GitHub valida que el documento compila (marca verde/roja en el PR) y deja los PDF de prueba
-   descargables.
-4. Otro miembro de la junta lo revisa y hace **merge**.
-5. Al fusionar en `main`, se publica solo.
+**➡️ [`docs/guia-de-contribucion.md`](docs/guia-de-contribucion.md)**
 
 ## Cómo funciona por dentro
 
@@ -35,5 +24,4 @@ bin/build.sh         script que hace la conversión
 bin/refs.py          resuelve y valida las referencias entre documentos
 Dockerfile           imagen con pandoc + WeasyPrint
 docs/                esta documentación (NO se convierte a PDF)
-OldDocs/             los .docx originales, como referencia
 ```

@@ -38,7 +38,7 @@
 1. Los usuarios de Cuentas de la AES deberán prestar especial atención a la normativa legal vigente en materia de protección de datos personales a la hora de utilizar las herramientas de Google Workspace de la AES y de manejar la información recibida mediante el uso de las mismas.
 2. En concreto, cualquier información recibida mediante cualquiera de las herramientas de Google Workspace que proporciona una Cuenta de la AES (como por ejemplo el Correo Electrónico, Google Meet o Google Drive) debería tratarse como confidencial y no revelarse a terceros salvo permiso expreso o interés legítimo.
 
-## Artículo 4.- Uso del Correo Electrónico de la Asociación.
+## Artículo 4.- Usos permitidos y prohibidos del Correo Electrónico de la Asociación.
 
 1. Los usuarios de Cuentas de la AES tendrán acceso a una cuenta de Correo Electrónico de Google (*Gmail*) de la Asociación (en adelante, «Correo», «Correo de la AES» o «Correo Electrónico de la AES»). 
 2. Los usuarios de Cuentas de la AES deberán utilizar su Correo para:
@@ -65,10 +65,22 @@
 4. Se recomienda encarecidamente revisar los destinatarios de un mensaje antes de enviarlo para evitar posibles filtraciones de información.
 5. La Asociación recomienda el uso de un cliente de correo electrónico (como por ejemplo Mozilla Thunderbird, Microsoft Outlook o Apple Mail) para revisar el correo con el fin de mantenerlo más accesible a los usuarios.
 
+
 ## Artículo 6.- Uso de Google Drive
 
 1. Los usuarios de Cuentas de la AES tendrán acceso a una cuenta de Google Drive de la Asociación (en adelante «Drive» o «Drive de la AES»). Esto les permite acceder tanto a una Unidad Personal («Mi unidad») y, opcionalmente, a diversas Unidades Compartidas dependiendo de su rol en la Asociación.
-2. Los usuarios de Cuentas de la AES no deberán usar Drive para almacenar archivos no relacionados con su actividad 
+2. Los usuarios de Cuentas de la AES deberán utlizar su Drive para:
+    1. almacenar, compartir y acceder a archivos relacionados con su actividad en la asociación en su unidad personal.
+    2. acceder a unidades compartidas y utilizarlas para almacenar, compartir y acceder a archivos relacionados con su actividad en la asociación.
+    3. trabajar colaborativamente con otros Voluntarios de la asociación.   
+3. Los usuarios de Cuentas de la AES no deberán usar Drive para:
+    1. almacenar, compartir ni acceder a archivos no relacionados con su actividad en la asociación.
+
+## Artículo 7.- Uso de Google Meet
+
+1. Los usuarios de Cuentas de la AES tendrán acceso a reuniones de Google Meet con su Cuenta.
+2. Los usuarios de Cuentas de la AES podrán crear y unirse a reuniones de Google Meet para reunirse con otros Voluntarios o con personas externas a la asociación para tratar temas relacionados con su actividad en la asociación.
+3. Los usuarios de Cuentas de la AES no deberán crear y unirse a reuniones de Google Meet para tratar asuntos de índole personal o no relacionados con su actividad en la Asociación.
 
 
 

@@ -38,12 +38,12 @@
 1. Los usuarios de Cuentas de la AES deberán prestar especial atención a la normativa legal vigente en materia de protección de datos personales a la hora de utilizar las herramientas de Google Workspace de la AES y de manejar la información recibida mediante el uso de las mismas.
 2. En concreto, cualquier información recibida mediante cualquiera de las herramientas de Google Workspace que proporciona una Cuenta de la AES (como por ejemplo el Correo Electrónico, Google Meet o Google Drive) debería tratarse como confidencial y no revelarse a terceros salvo permiso expreso o interés legítimo.
 
-## Artículo 4.- Usos permitidos y prohibidos del Correo Electrónico de la Asociación.
+## Artículo 5.- Usos permitidos y prohibidos del Correo Electrónico de la Asociación.
 
 1. Los usuarios de Cuentas de la AES tendrán acceso a una cuenta de Correo Electrónico de Google (*Gmail*) de la Asociación (en adelante, «Correo», «Correo de la AES» o «Correo Electrónico de la AES»). 
 2. Los usuarios de Cuentas de la AES deberán utilizar su Correo para:
     1. comunicarse en calidad de representantes de la Asociación con sus Voluntarios, Miembros o personas ajenas a la misma;
-    2. comunicarse en calidad de organizadores de Competiciones reguladas por la World Cube Association u otros eventos relacionados con su actividad en la Asociación.
+    2. comunicarse en calidad de organizadores de Competiciones reguladas por la World Cube Association u otros eventos relacionados con su actividad en la Asociación;
     3. iniciar sesión o crear cuentas en páginas web o servicios que guarden relación con las actividades que llevan a cabo como personas relacionadas con la Asociación;
     4. registrarse para el acceso a publicaciones o plataformas que puedan ayudarlas en su rol como personas relacionadas con la Asociación.
 3. Los usuarios de Cuentas de la AES no deberán utilizar su Correo para:

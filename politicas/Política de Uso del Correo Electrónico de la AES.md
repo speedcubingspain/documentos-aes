@@ -11,21 +11,21 @@
 
 ## Artículo 2.- Acceso a las Cuentas.
 
-1. Tendrán acceso a una Cuenta de la AES todos los Voluntarios de la Asociación Española de Speedcubing, tal y como se describe en el [Capítulo IV del Reglamento de Régimen Interno(aes:interno:cap:4).
+1. Tendrán acceso a una Cuenta de la AES todos los Voluntarios de la Asociación Española de Speedcubing, tal y como se describe en el [Capítulo IV del Reglamento de Régimen Interno](aes:interno:cap:4).
 2. Los Miembros de la Asociación Española de Speedcubing podrán tener acceso a una Cuenta de la AES. Para ello:
-    1. El Miembro interesado deberá solicitar acceso a una Cuenta enviando un correo electrónico a la Junta Directiva.
-    2. El Miembro interesado debe aportar un beneficio para la Asociación de manera activa. Esto incluye pero no se reduce a:
-        1. Organizar eventos relacionados con el Speedcubing de forma activa y asidua en España.
-        2. Ser parte del Equipo Organizador de un Campeonato Mundial, Europeo o Nacional organizado por la Asociación Española de Speedcubing.
-        3. Desarrollar herramientas y materiales que aporten un beneficio a la comunidad española de Speedcubing.
-    3. La Junta Directiva debe aprobar el acceso a la Cuenta. La Junta Directiva deberá volver a evaluar la aprobación al acceso a la Cuenta como mínimo una vez por año natural. La Junta Directiva puede revocar el acceso a la Cuenta en cualquier momento y por cualquier motivo.
+   1. El Miembro interesado deberá solicitar acceso a una Cuenta enviando un correo electrónico a la Junta Directiva.
+   2. El Miembro interesado debe aportar un beneficio para la Asociación de manera activa. Esto incluye pero no se reduce a:
+      1. Organizar eventos relacionados con el Speedcubing de forma activa y asidua en España.
+      2. Ser parte del Equipo Organizador de un Campeonato Mundial, Europeo o Nacional organizado por la Asociación Española de Speedcubing.
+      3. Desarrollar herramientas y materiales que aporten un beneficio a la comunidad española de Speedcubing.
+   3. La Junta Directiva debe aprobar el acceso a la Cuenta. La Junta Directiva deberá volver a evaluar la aprobación al acceso a la Cuenta como mínimo una vez por año natural. La Junta Directiva puede revocar el acceso a la Cuenta en cualquier momento y por cualquier motivo.
 
 ## Artículo 3.- Gestión de las cuentas de correo.
 
 1. La responsabilidad de la creación, suspensión y eliminación de las Cuentas de la AES corresponde a la Junta Directiva, en concreto a la Secretaría.
 2. Tan pronto como una persona cumpla una de las condiciones para acceder a una Cuenta de la AES descritas en el [articulo 2](aes:2), si esta no dispone de acceso a una Cuenta:
-    1. de existir una Cuenta suspendida a la cual la persona interesada ha tenido acceso en el pasado, esta se reactivará y se le concederá acceso a dicha persona;
-    2. de no existir una Cuenta suspendida a la cual la persona interesada ha tenido acceso en el pasado, se creará una nueva Cuenta y se le concederá acceso a dicha persona.
+   1. de existir una Cuenta suspendida a la cual la persona interesada ha tenido acceso en el pasado, esta se reactivará y se le concederá acceso a dicha persona;
+   2. de no existir una Cuenta suspendida a la cual la persona interesada ha tenido acceso en el pasado, se creará una nueva Cuenta y se le concederá acceso a dicha persona.
 3. Cuando la persona titular de una Cuenta de la AES deje de cumplir cualquiera de las condiciones descritas en el [articulo 2](aes:2), su Cuenta será suspendida transcurridos al menos 15 días naturales desde que cesara el cumplimiento de dichas condiciones.
 4. Cuando una Cuenta lleve suspendida al menos dos años, esta podrá ser eliminada definitivamente.
 

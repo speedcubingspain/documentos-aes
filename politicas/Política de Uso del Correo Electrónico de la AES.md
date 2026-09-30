@@ -31,7 +31,7 @@
 
 # CAPÍTULO II
 
-# USO DE LAS HERRAMIENTAS DE GOOGLE WORKSPACE DE LA AES
+# USO DEL CORREO ELECTRÓNICO DE LA ASOCIACIÓN
 
 ## Artículo 4.- Protección de datos y confidencialidad.
 
@@ -47,11 +47,13 @@
    3. iniciar sesión o crear cuentas en páginas web o servicios que guarden relación con las actividades que llevan a cabo como personas relacionadas con la Asociación;
    4. registrarse para el acceso a publicaciones o plataformas que puedan ayudarlas en su rol como personas relacionadas con la Asociación.
 3. Los usuarios de Cuentas de la AES no deberán utilizar su Correo para:
-   1. registrarse en servicios o páginas web ilegales, sospechosas, poco fiables o de dudosa reputación;
-   2. enviar correos electrónicos que contengan publicidad no autorizada o pidan pagos indebidos;
-   3. enviar contenidos discriminatorios u ofensivos;
-   4. dirigir *spam* a otras cuentas de correo electrónico, incluyendo las de otras personas citadas en el [artículo 2](aes:2);
-   5. cualquier finalidad de índole personal no relacionada con su actividad en la Asociación.
+   1. enviar mensajes que puedan dañar la imagen o reputación de la asociación;
+   2. distribuir información confidencial a Voluntarios, usuarios de Cuentas de la AES o personas ajenas a la asociación.
+   2. registrarse en servicios o páginas web ilegales, sospechosas, poco fiables o de dudosa reputación;
+   3. enviar correos electrónicos que contengan publicidad no autorizada o pidan pagos indebidos;
+   4. enviar contenidos discriminatorios u ofensivos;
+   5. dirigir *spam* a otras cuentas de correo electrónico, incluyendo las de otras personas citadas en el [artículo 2](aes:2);
+   6. cualquier finalidad de índole personal no relacionada con su actividad en la Asociación.
 4. Los usuarios de Cuentas de la AES deberían crear una firma profesional para sus correos electrónicos enviados con su Correo de la AES.
 
 ## Artículo 6.- Directrices para la Comunicación mediante el Correo Electrónico de la Asociación.
@@ -63,21 +65,35 @@
       1. En caso de necesitar eliminar a múltiples destinatarios, se recomienda añadir la línea «(Solo [Equipo])». Por ejemplo: al añadir «(Solo Junta)» se entiende que este mensaje solo es recibido por los miembros de la Junta Directiva.
 3. A la hora de responder a un hilo de correo, se debería responder al último mensaje enviado.
 4. Se recomienda encarecidamente revisar los destinatarios de un mensaje antes de enviarlo para evitar posibles filtraciones de información.
-5. La Asociación recomienda el uso de un cliente de correo electrónico (como por ejemplo Mozilla Thunderbird, Microsoft Outlook o Apple Mail) para revisar el correo con el fin de mantenerlo más accesible a los usuarios.
+5. La Asociación recomienda el uso de un cliente de correo electrónico de escritorio y/o smartphone (como por ejemplo Mozilla Thunderbird, Microsoft Outlook o Apple Mail) para revisar el correo con el fin de mantenerlo más accesible a los usuarios.
 
-## Artículo 7.- Uso de Google Drive.
+# CAPÍTULO III
+
+# USO DE OTRAS HERRAMIENTAS PROPORCIONADAS POR CUENTAS DE LA AES
+
+## Artículo 7.- Uso general de las herramientas.
+
+1. Como norma general, las herramientas a las que dé acceso una Cuenta de la AES podrán usarse para fines relacionados con la actividad en la asociación de los usuarios.
+2. Como norma general, las herramientas a las que dé acceso una Cuenta de la AES nunca deberán utilizarse con fines personales, inmorales o ilícitos.
+3. Bajo ningún concepto un usuario debe utilizar su Cuenta de la AES o las herramientas a las que ésta dé acceso para dañar la imagen o reputación de la asociación.
+
+
+## Artículo 8.- Uso de Google Drive.
 
 1. Los usuarios de Cuentas de la AES tendrán acceso a una cuenta de Google Drive de la Asociación (en adelante «Drive» o «Drive de la AES»). Esto les permite acceder tanto a una Unidad Personal («Mi unidad») y, opcionalmente, a diversas Unidades Compartidas dependiendo de su rol en la Asociación.
 2. Los usuarios de Cuentas de la AES deberán utlizar su Drive para:
-   1. almacenar, compartir y acceder a archivos relacionados con su actividad en la asociación en su unidad personal.
-   2. acceder a unidades compartidas y utilizarlas para almacenar, compartir y acceder a archivos relacionados con su actividad en la asociación.
-   3. trabajar colaborativamente con otros Voluntarios de la asociación.   
+   1. almacenar, compartir y acceder a archivos relacionados con su actividad en la asociación en su unidad personal;
+   2. acceder a unidades compartidas y utilizarlas para almacenar, compartir y acceder a archivos relacionados con su actividad en la asociación;
+   3. trabajar colaborativamente con otros Voluntarios de la asociación mediante la compartición de ficheros o el uso de Unidades Compartidas.
 3. Los usuarios de Cuentas de la AES no deberán usar Drive para:
-   1. almacenar, compartir ni acceder a archivos no relacionados con su actividad en la asociación.
+   1. compartir información confidencial con personas ajenas a la asociación;
+   2. almacenar, compartir ni acceder a archivos no relacionados con su actividad en la asociación;
+   3. almacenar ni compartir archivos que puedan dañar la imagen o reputación de la asociación;
+   3. almacenar, compartir ni acceder a archivos con fines ilegales o inmorales.
+   
+## Artículo 9.- Uso de Google Meet.
 
-## Artículo 8.- Uso de Google Meet.
-
-1. Los usuarios de Cuentas de la AES tendrán acceso a reuniones de Google Meet con su Cuenta.
+1. Los usuarios de Cuentas de la AES podrán acceder a la herramienta Google Meet con su Cuenta.
 2. Los usuarios de Cuentas de la AES podrán crear y unirse a reuniones de Google Meet para reunirse con otros Voluntarios o con personas externas a la asociación para tratar temas relacionados con su actividad en la asociación.
 3. Los usuarios de Cuentas de la AES no deberán crear y unirse a reuniones de Google Meet para tratar asuntos de índole personal o no relacionados con su actividad en la Asociación.
 

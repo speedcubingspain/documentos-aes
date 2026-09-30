@@ -11,7 +11,7 @@
 
 ## Artículo 2.- Acceso a las Cuentas.
 
-1. Tendrán acceso a una Cuenta de la AES todos los Voluntarios de la Asociación Española de Speedcubing, tal y como se describe en el [Capítulo IV del Reglamento de Régimen Interno](aes:interno:cap:4).
+1. Tendrán acceso a una Cuenta de la AES todos los Voluntarios de la Asociación Española de Speedcubing, tal y como se describe en el [Capítulo IV del Reglamento de Régimen Interno](aes:interno:cap:IV).
 2. Los Miembros de la Asociación Española de Speedcubing podrán tener acceso a una Cuenta de la AES. Para ello:
    1. El Miembro interesado deberá solicitar acceso a una Cuenta enviando un correo electrónico a la Junta Directiva.
    2. El Miembro interesado debe aportar un beneficio para la Asociación de manera activa. Esto incluye pero no se reduce a:

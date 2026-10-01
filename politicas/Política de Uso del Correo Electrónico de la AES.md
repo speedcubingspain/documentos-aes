@@ -15,9 +15,9 @@
 2. Los Miembros de la Asociación Española de Speedcubing podrán tener acceso a una Cuenta de la AES. Para ello:
    1. El Miembro interesado deberá solicitar acceso a una Cuenta enviando un correo electrónico a la Junta Directiva.
    2. El Miembro interesado debe aportar un beneficio para la Asociación de manera activa. Esto incluye pero no se reduce a:
-      1. Organizar eventos relacionados con el Speedcubing de forma activa y asidua en España.
-      2. Ser parte del Equipo Organizador de un Campeonato Mundial, Europeo o Nacional organizado por la Asociación Española de Speedcubing.
-      3. Desarrollar herramientas y materiales que aporten un beneficio a la comunidad española de Speedcubing.
+      1. organizar eventos relacionados con el Speedcubing de forma activa y asidua en España;
+      2. ser parte del Equipo Organizador de un Campeonato Mundial, Europeo o Nacional organizado por la Asociación Española de Speedcubing;
+      3. desarrollar herramientas y materiales que aporten un beneficio a la comunidad española de Speedcubing.
    3. La Junta Directiva debe aprobar el acceso a la Cuenta. La Junta Directiva deberá volver a evaluar la aprobación al acceso a la Cuenta como mínimo una vez por año natural. La Junta Directiva puede revocar el acceso a la Cuenta en cualquier momento y por cualquier motivo.
 
 ## Artículo 3.- Gestión de las cuentas de correo.
@@ -40,32 +40,32 @@
 
 ## Artículo 5.- Usos permitidos y prohibidos del Correo Electrónico de la Asociación.
 
-1. Los usuarios de Cuentas de la AES tendrán acceso a una cuenta de Correo Electrónico de Google (*Gmail*) de la Asociación (en adelante, «Correo», «Correo de la AES» o «Correo Electrónico de la AES»). 
+1. Los usuarios de Cuentas de la AES tendrán acceso a una cuenta de Correo Electrónico de Google (*Gmail*) de la Asociación (en adelante, «Correo», «Correo de la AES» o «Correo Electrónico de la AES»).
 2. Los usuarios de Cuentas de la AES deberán utilizar su Correo para:
    1. comunicarse en calidad de representantes de la Asociación con sus Voluntarios, Miembros o personas ajenas a la misma;
-   2. comunicarse en calidad de organizadores de Competiciones reguladas por la World Cube Association u otros eventos relacionados con su actividad en la Asociación.
+   2. comunicarse en calidad de organizadores de competiciones reguladas por la World Cube Association u otros eventos relacionados con su actividad en la Asociación;
    3. iniciar sesión o crear cuentas en páginas web o servicios que guarden relación con las actividades que llevan a cabo como personas relacionadas con la Asociación;
    4. registrarse para el acceso a publicaciones o plataformas que puedan ayudarlas en su rol como personas relacionadas con la Asociación.
 3. Los usuarios de Cuentas de la AES no deberán utilizar su Correo para:
    1. enviar mensajes que puedan dañar la imagen o reputación de la asociación;
-   2. distribuir información confidencial a Voluntarios, usuarios de Cuentas de la AES o personas ajenas a la asociación.
-   2. registrarse en servicios o páginas web ilegales, sospechosas, poco fiables o de dudosa reputación;
-   3. enviar correos electrónicos que contengan publicidad no autorizada o pidan pagos indebidos;
-   4. enviar contenidos discriminatorios u ofensivos;
-   5. dirigir *spam* a otras cuentas de correo electrónico, incluyendo las de otras personas citadas en el [artículo 2](aes:2);
-   6. cualquier finalidad de índole personal no relacionada con su actividad en la Asociación.
+   2. distribuir información confidencial a Voluntarios, usuarios de Cuentas de la AES o personas ajenas a la asociación;
+   3. registrarse en servicios o páginas web ilegales, sospechosas, poco fiables o de dudosa reputación;
+   4. enviar correos electrónicos que contengan publicidad no autorizada o pidan pagos indebidos;
+   5. enviar contenidos discriminatorios u ofensivos;
+   6. dirigir *spam* a otras cuentas de correo electrónico, incluyendo las de otras personas citadas en el [artículo 2](aes:2);
+   7. cualquier finalidad de índole personal no relacionada con su actividad en la Asociación.
 4. Los usuarios de Cuentas de la AES deberían crear una firma profesional para sus correos electrónicos enviados con su Correo de la AES.
 
-## Artículo 6.- Directrices para la Comunicación mediante el Correo Electrónico de la Asociación.
+## Artículo 6.- Directrices para la comunicación mediante el Correo Electrónico de la Asociación.
 
 1. Cualquier información recibida mediante el Correo Electrónico de la AES debe tratarse como confidencial. Si un usuario necesita compartir información con terceros ajenos a la conversación, debería solicitar permiso expreso del remitente original o de las personas participantes en la conversación, según el contexto.
 2. A la hora de responder a un correo electrónico, **se debe utilizar siempre la opción «Responder a todos»**. En caso de modificar los destinatarios del correo electrónico, se recomienda poner un aviso al inicio del mensaje de la siguiente manera:
-   1. En caso de añadir a alguien a los destinatarios o al campo CC, se recomienda añadir un «+» seguido del destinatario. Por ejemplo: «(+ Equipo de Material)» deja claro que el Equipo de Material ha sido añadido a la conversación.
-   2. En caso de quitar a alguien de los destinatarios del correo electrónico, se recomienda añadir un «-» seguido del nombre de la persona o entidad eliminada. Por ejemplo «(- Pedro)» deja claro que el mensaje no llegará a Pedro, que antes participaba en la conversación.
+   1. En caso de añadir a alguien a los destinatarios o al campo CC, se recomienda añadir un «+» seguido del destinatario. Por ejemplo: «(+Equipo de Material)» deja claro que el Equipo de Material ha sido añadido a la conversación.
+   2. En caso de quitar a alguien de los destinatarios del correo electrónico, se recomienda añadir un «-» seguido del nombre de la persona o entidad eliminada. Por ejemplo «(-Pedro)» deja claro que el mensaje no llegará a Pedro, que antes participaba en la conversación.
       1. En caso de necesitar eliminar a múltiples destinatarios, se recomienda añadir la línea «(Solo [Equipo])». Por ejemplo: al añadir «(Solo Junta)» se entiende que este mensaje solo es recibido por los miembros de la Junta Directiva.
 3. A la hora de responder a un hilo de correo, se debería responder al último mensaje enviado.
 4. Se recomienda encarecidamente revisar los destinatarios de un mensaje antes de enviarlo para evitar posibles filtraciones de información.
-5. La Asociación recomienda el uso de un cliente de correo electrónico de escritorio y/o smartphone (como por ejemplo Mozilla Thunderbird, Microsoft Outlook o Apple Mail) para revisar el correo con el fin de mantenerlo más accesible a los usuarios.
+5. Se recomienda el uso de un cliente de correo electrónico de escritorio y/o smartphone (como por ejemplo Mozilla Thunderbird, Microsoft Outlook o Apple Mail) para revisar el correo con el fin de mantenerlo más accesible a los usuarios.
 
 # CAPÍTULO III
 
@@ -76,7 +76,6 @@
 1. Como norma general, las herramientas a las que dé acceso una Cuenta de la AES podrán usarse para fines relacionados con la actividad en la asociación de los usuarios.
 2. Como norma general, las herramientas a las que dé acceso una Cuenta de la AES nunca deberán utilizarse con fines personales, inmorales o ilícitos.
 3. Bajo ningún concepto un usuario debe utilizar su Cuenta de la AES o las herramientas a las que ésta dé acceso para dañar la imagen o reputación de la asociación.
-
 
 ## Artículo 8.- Uso de Google Drive.
 
@@ -89,11 +88,10 @@
    1. compartir información confidencial con personas ajenas a la asociación;
    2. almacenar, compartir ni acceder a archivos no relacionados con su actividad en la asociación;
    3. almacenar ni compartir archivos que puedan dañar la imagen o reputación de la asociación;
-   3. almacenar, compartir ni acceder a archivos con fines ilegales o inmorales.
-   
+   4. almacenar, compartir ni acceder a archivos con fines ilegales o inmorales.
+
 ## Artículo 9.- Uso de Google Meet.
 
 1. Los usuarios de Cuentas de la AES podrán acceder a la herramienta Google Meet con su Cuenta.
 2. Los usuarios de Cuentas de la AES podrán crear y unirse a reuniones de Google Meet para reunirse con otros Voluntarios o con personas externas a la asociación para tratar temas relacionados con su actividad en la asociación.
 3. Los usuarios de Cuentas de la AES no deberán crear y unirse a reuniones de Google Meet para tratar asuntos de índole personal o no relacionados con su actividad en la Asociación.
-

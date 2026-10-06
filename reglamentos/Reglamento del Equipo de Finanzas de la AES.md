@@ -14,7 +14,7 @@
 
 ## Artículo 2.- Integrantes.
 
-El Equipo de Software estará formado por un Líder del Equipo y un número indeterminado de Miembros. El Líder del Equipo será por defecto el Tesorero de la asociación, a no ser que la Junta Directiva decida lo contrario.
+El Equipo de Software estará formado por un Líder del Equipo y un número indeterminado de Miembros.
 
 ## Artículo 3.- Funciones del Equipo.
 

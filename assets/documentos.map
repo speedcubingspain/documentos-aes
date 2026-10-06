@@ -22,6 +22,7 @@ material      = reglamentos/Reglamento del Equipo de Material de la AES
 organizadores = reglamentos/Reglamento del Equipo de Organizadores de la AES
 comunicacion  = reglamentos/Reglamento del Equipo de Comunicación de la AES
 software      = reglamentos/Reglamento del Equipo de Software de la AES
+finanzas      = reglamentos/Reglamento del Equipo de Finanzas de la AES
 
 # --- Documentos externos (fuera de este repo) ---
 web       = https://speedcubingspain.org/

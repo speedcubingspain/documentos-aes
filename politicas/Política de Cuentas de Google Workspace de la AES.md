@@ -54,7 +54,7 @@
    5. enviar contenidos discriminatorios u ofensivos;
    6. dirigir *spam* a otras cuentas de correo electrónico, incluyendo las de otras personas citadas en el [artículo 2](aes:2);
    7. cualquier finalidad de índole personal no relacionada con su actividad en la Asociación.
-4. Los usuarios de Cuentas de la AES deberían crear una firma profesional para sus correos electrónicos enviados con su Correo de la AES.
+4. Los usuarios de Cuentas de la AES deberán utilizar la firma proporcionada por la asociación en los correos electrónicos que envíen desde su cuenta.
 
 ## Artículo 6.- Directrices para la comunicación mediante el Correo Electrónico de la Asociación.
 

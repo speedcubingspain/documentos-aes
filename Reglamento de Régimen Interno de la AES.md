@@ -123,7 +123,7 @@ Se entiende como Voluntario de la Asociación a cualquier Miembro de la misma qu
 ## Artículo 16.- Comunicación.
 
 1. Los Voluntarios de la Asociación tendrán un correo electrónico corporativo de la asociación con el dominio speedcubingspain.org, el cual deberán utilizar para comunicarse con otros Voluntarios o Miembros de la Asociación y, de ser el caso, con terceros a la hora de realizar actividades relacionadas con la Asociación.
-2. El uso del correo electrónico corporativo quedará descrito en la [Política de Uso del Correo Electrónico de la AES](aes:correo).
+2. El uso del correo electrónico corporativo quedará descrito en la [Política de Uso del Correo Electrónico de la AES](aes:cuentas).
 
 # CAPÍTULO V
 

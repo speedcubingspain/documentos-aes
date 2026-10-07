@@ -31,7 +31,7 @@ El Equipo de Tesorería estará formado por un Líder del Equipo y un número in
 
 Los Miembros del Equipo contarán con una cuenta de correo electrónico del *Google Workspace* de la AES, la cual les dará acceso a la plataforma de diseño gráfico Canva, al servidor de Slack de la AES y a todas las herramientas de *Google Workspace*. Los correos otorgados a los Miembros del Equipo estarán dentro del *Google Groups* [tesoreria@speedcubingspain.org](mailto:tesoreria@speedcubingspain.org).
 
-Los correos electrónicos otorgados a los Miembros del Equipo se utilizarán siguiendo la [Política de Uso del Correo Electrónico de la AES](aes:correo).
+Los correos electrónicos otorgados a los Miembros del Equipo se utilizarán siguiendo la [Política de Cuentas de Google Workspace de la AES](aes:cuentas).
 
 La comunicación interna del Equipo se llevará a cabo principalmente mediante el servidor de Slack de la AES.
 

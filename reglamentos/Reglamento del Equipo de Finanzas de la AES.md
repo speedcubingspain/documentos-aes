@@ -1,4 +1,4 @@
-﻿# REGLAMENTO DEL EQUIPO DE FINANZAS DE LA AES
+﻿# REGLAMENTO DEL EQUIPO DE TESORERÍA DE LA AES
 
 # CAPÍTULO I
 
@@ -14,7 +14,7 @@
 
 ## Artículo 2.- Integrantes.
 
-El Equipo de Finanzas estará formado por un Líder del Equipo y un número indeterminado de Miembros.
+El Equipo de Tesorería estará formado por un Líder del Equipo y un número indeterminado de Miembros.
 
 ## Artículo 3.- Funciones del Equipo.
 
@@ -41,10 +41,10 @@ La comunicación interna del Equipo se llevará a cabo principalmente mediante e
 
 ## Artículo 5.- Resúmenes financieros de eventos que soliciten el Servicio de Tesorería.
 
-1. El Equipo de Finanzas será responsable de la elaboración de los resúmenes financieros de aquellos eventos en los que la asociación colabore que soliciten el Servicio de Tesorería.
+1. El Equipo de Tesorería será responsable de la elaboración de los resúmenes financieros de aquellos eventos en los que la asociación colabore que soliciten el Servicio de Tesorería.
 2. El Equipo deberá hacer llegar estos resúmenes a los organizadores de los eventos y compartirlos de manera responsable utilizando la herramienta *Google Drive* de su cuenta de *Google Workspace* de la AES.
 3. El Equipo deberá informar a la Junta Directiva la cantidad a ingresar a los organizadores de los eventos que utilicen el Servicio de Tesorería de la asociación una vez el informe financiero de los mismos haya sido elaborado.
 
 ## Artículo 6.- Apoyo a la Junta Directiva.
 
-El Equipo de Finanzas apoyará a la Junta Directiva en la elaboración de los informes financieros anuales y los presupuestos anuales de la asociación.
+El Equipo de Tesorería apoyará a la Junta Directiva en la elaboración de los informes financieros anuales y los presupuestos anuales de la asociación.

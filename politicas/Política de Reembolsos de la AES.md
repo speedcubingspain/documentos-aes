@@ -6,7 +6,7 @@
 
 ## Artículo 1.- Objeto y Ámbito de Aplicación.
 
-1. Esta política regula la gestión de los reembolsos de gastos a los Organizadores y Delegados de las competiciones de la WCA que hayan contratado el Servicio de Tesorería, descrito en el [artículo 2 de la Política de Colaboración y Material](aes:colaboracion:2).
+1. Esta política regula la gestión de los reembolsos de gastos a los Organizadores y Delegados de las competiciones de la WCA que hayan contratado el Servicio de Tesorería, descrito en el [artículo 2 de la Política de Colaboración y Material](aes:colab:2).
 
 ## Artículo 2.- Definiciones.
 
@@ -14,7 +14,7 @@
    1. Organizador: persona integrante del equipo organizador de la competición que recibirá el reembolso.
    2. Delegado: cada Delegado de la WCA asignado a la competición.
    3. Beneficiario: el Organizador o Delegado que recibe un reembolso.
-   4. Cuentas de la competición: las cuentas de la competición presentadas a la Tesorería conforme a lo dispuesto en el [artículo 3.5 de la Política de Colaboración y Material](aes:colaboracion:3).
+   4. Cuentas de la competición: las cuentas de la competición presentadas a la Tesorería conforme a lo dispuesto en el [artículo 3.5 de la Política de Colaboración y Material](aes:colab:3).
    5. Tesorería: el equipo de la Junta Directiva, o el Equipo de Trabajo en el que delegue, responsable de la gestión económica de la Asociación.
    6. Datos Fiscales de la AES: la denominación social, el NIF y el domicilio fiscal de la Asociación, que serán facilitados por la Asociación.
 
@@ -140,4 +140,4 @@
 
 1. La presentación de documentación falsa, alterada o que no se corresponda con un gasto real conllevará la denegación del reembolso y podrá dar lugar a las medidas que la Junta Directiva considere oportunas, sin perjuicio de lo dispuesto en los [Estatutos](aes:estatutos) y en el [Reglamento de Régimen Interno](aes:interno).
 2. Si se detecta que se ha realizado un pago indebido, el Beneficiario deberá devolver el importe correspondiente a la Asociación en el plazo que indique la Tesorería.
-3. Cualquier incumplimiento de esta política por parte de los Organizadores podrá ser tenido en cuenta como causa de rechazo de futuras peticiones de colaboración, conforme al [artículo 5.6 de la Política de Colaboración y Material](aes:colaboracion:5).
+3. Cualquier incumplimiento de esta política por parte de los Organizadores podrá ser tenido en cuenta como causa de rechazo de futuras peticiones de colaboración, conforme al [artículo 5.6 de la Política de Colaboración y Material](aes:colab:5).

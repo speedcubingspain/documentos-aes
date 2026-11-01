@@ -39,9 +39,7 @@
       1. En caso de necesitar material adicional al set solicitado, incluyendo la solicitud de más de un set de material, la Junta Directiva o el Equipo de Material valorará si es necesario abonar un coste adicional por el servicio.
       2. A discreción de la Junta Directiva, los costes del Servicio de Material podrán ser condonados total o parcialmente.
    2. rellenar, al finalizar el evento y preferiblemente mientras se realice el desmontaje del mismo, el [Formulario de Inventario de la AES](https://forms.gle/kgiDNkWhSgE8vxfh7).
-5. Adicionalmente, para el uso del Servicio de Tesorería será necesario:
-   1. presentar las cuentas de la competición, justificando debidamente los gastos, en un plazo máximo de 15 días naturales tras la finalización de la competición, utilizando los modelos proporcionados por la Tesorería;
-   2. presentar las facturas de todos los gastos de la competición, que deberán ir a nombre de la Asociación Española de Speedcubing.
+5. Adicionalmente, para el uso del Servicio de Tesorería será necesario presentar las cuentas de la competición, cuyo procedimiento se encuentra detallado en la [Política de Reembolsos de la AES](aes:reembolsos).
 6. Adicionalmente, la Junta Directiva podrá imponer condiciones para otras formas de colaboración no descritas en esta Política.
 7. La Asociación permite una cierta flexibilidad en las condiciones de colaboración en el caso de regiones donde no se han celebrado competiciones recientemente, competiciones organizadas por nuevas asociaciones regionales o casos excepcionales consultados previamente con la Junta Directiva.
 

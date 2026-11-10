@@ -31,9 +31,10 @@
 3. Las condiciones generales de colaboración son:
    1. ofrecer a los Miembros de la Asociación un descuento mínimo del 15% sobre la cuota estándar de la competición e informar de la existencia del descuento en la pestaña principal de la página web de la competición;
    2. incluir en la página web de la competición una pestaña de información acerca de la Asociación, que la propia Asociación proveerá;
-   3. añadir el usuario «Asociación Española de Speedcubing» como organizador en la página web de la competición;
-   4. hacer llegar a la Asociación los Certificados de Delitos de Naturaleza Sexual expedidos por el Gobierno de España, o sus equivalentes, de todos los integrantes mayores de edad del equipo organizador de la competición;
-   5. la Asociación deberá aparecer como colaboradora en cualquier medio de publicidad del evento mediante el uso de su logo.
+   3. incluir en la página web de la competición una pestaña con un aviso de privacidad, que la propia Asociación proveerá;
+   4. añadir el usuario «Asociación Española de Speedcubing» como organizador en la página web de la competición;
+   5. hacer llegar a la Asociación los Certificados de Delitos de Naturaleza Sexual expedidos por el Gobierno de España, o sus equivalentes, de todos los integrantes mayores de edad del equipo organizador de la competición;
+   6. la Asociación deberá aparecer como colaboradora en cualquier medio de publicidad del evento mediante el uso de su logo.
 4. Adicionalmente, para el uso del Servicio de Material será necesario:
    1. el abono de 1,5€ por competidor;
       1. En caso de necesitar material adicional al set solicitado, incluyendo la solicitud de más de un set de material, la Junta Directiva o el Equipo de Material valorará si es necesario abonar un coste adicional por el servicio.
@@ -52,9 +53,10 @@
 3. Las condiciones generales de colaboración son:
    1. ofrecer a los Miembros de la Asociación un descuento mínimo del 15% sobre la cuota estándar del evento (en caso de no ser la participación gratuita) e informar debidamente de la existencia del descuento;
    2. incluir en la página web del evento, en caso de existir, un apartado de información acerca de la Asociación, que la propia Asociación proveerá;
-   3. en caso de que el evento se realice en un contexto donde se espere la participación de menores de edad, será necesario hacer llegar a la Asociación los Certificados de Delitos de Naturaleza Sexual expedidos por el Gobierno de España, o sus equivalentes, de todos los integrantes mayores de edad del equipo organizador del evento;
-   4. la Asociación deberá aparecer como colaboradora en cualquier medio de publicidad del evento mediante el uso de su logo;
-   5. cualquier otro requisito que considere la Junta Directiva, sin perjuicio de lo dispuesto en los [Estatutos](aes:estatutos) y el [Reglamento de Régimen Interno](aes:interno).
+   3. incluir en la página web del evento, en caso de existir, un apartado con un aviso de privacidad, que la propia Asociación proveerá;
+   4. en caso de que el evento se realice en un contexto donde se espere la participación de menores de edad, será necesario hacer llegar a la Asociación los Certificados de Delitos de Naturaleza Sexual expedidos por el Gobierno de España, o sus equivalentes, de todos los integrantes mayores de edad del equipo organizador del evento;
+   5. la Asociación deberá aparecer como colaboradora en cualquier medio de publicidad del evento mediante el uso de su logo;
+   6. cualquier otro requisito que considere la Junta Directiva, sin perjuicio de lo dispuesto en los [Estatutos](aes:estatutos) y el [Reglamento de Régimen Interno](aes:interno).
 4. Adicionalmente, para el uso del Servicio de Material será necesario:
    1. que la entidad solicitante costee la totalidad de los gastos de envío tanto para recibir el material como para devolverlo;
       1. A discreción de la Junta Directiva, los costes del Servicio de Material podrán ser condonados total o parcialmente.

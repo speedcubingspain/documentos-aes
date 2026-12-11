@@ -141,7 +141,7 @@ La Asociación es la responsable de que los actos de sus órganos sigan la norma
 
 ## Artículo 19.- Asociados.
 
-Cada Asociado es el responsable de su propio comportamiento dentro o fuera de la Asociación o un evento de la misma.
+Cada Asociado es responsable de su propio comportamiento dentro o fuera de la Asociación o un evento de la misma.
 
 # CAPÍTULO VI
 

@@ -144,7 +144,7 @@ El Secretario tendrá a su cargo la dirección de los trabajos puramente admin
 
 ## Artículo 20. El Tesorero.
 
-El Tesorero recaudará los fondos pertenecientes a la Asociación y dará cumplimiento a las órdenes de pago que expida el Presidente.
+El Tesorero recaudará los fondos pertenecientes a la Asociación y dará cumplimiento a las órdenes de pago que expida el Presidente. También podrá ordenar pagos y autorizarlos con su firma.
 
 ## Artículo 21. Los Vocales.
 

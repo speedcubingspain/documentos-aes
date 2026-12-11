@@ -77,8 +77,10 @@ Los requisitos para darse de alta como Miembro de la Asociación son:
 
 ## Artículo 11.- El Líder.
 
-1. El Líder es un Miembro de Número mayor de edad elegido por la Junta Directiva. Para ello se deberá abrir un plazo de candidaturas mínimo de 15 días.
-2. El Líder cesará por renuncia expresa o por acuerdo de la Junta Directiva. La duración máxima de mandato será de 2 años, pudiendo ser reelegido indefinidamente por la Junta Directiva. Tras el cese, se procederá a la elección de un nuevo Líder y mientras, otro Miembro cubrirá su puesto o, en su defecto, la Junta Directiva.
+1. El Líder es un Miembro de Número mayor de edad elegido por la Junta Directiva.
+   1. En el caso en el que un Equipo de Trabajo no tenga Líder designado, la Junta Directiva hará las veces de Líder.
+   2. En el caso en el que un Equipo de Trabajo no tenga Líder designado, La Junta Directiva podrá delegar en cualesquiera Miembros del Equipo las facultades y obligaciones del Líder del Equipo que esta considere oportuno.
+2. El Líder cesará por renuncia expresa o por acuerdo de la Junta Directiva.
 3. El Líder tiene las siguientes facultades:
    1. Representar a su Equipo de Trabajo ante el resto de órganos de la Asociación.
    2. Dirigir internamente su Equipo de Trabajo, sin perjuicio a las posibles órdenes de la Asamblea General y la Junta Directiva.

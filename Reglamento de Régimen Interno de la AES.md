@@ -68,7 +68,6 @@ Los requisitos para darse de alta como Miembro de la Asociación son:
 ## Artículo 10.- Reuniones y quórum de constitución y adopción de acuerdos.
 
 1. Cada Equipo de Trabajo se reunirá al menos una vez al trimestre, y cuantas veces sea preciso para la buena marcha de la Asociación, por convocatoria realizada por el Líder del Equipo de Trabajo, a iniciativa propia o de sus Miembros, con una antelación mínima de 48 horas a su celebración.
-2. No podrá adoptarse acuerdo alguno que no figure en el orden del día, salvo que, estando presentes la totalidad de los Miembros del Equipo de Trabajo, lo acuerden por unanimidad.
 3. Las reuniones quedarán válidamente constituidas cuando asistan la mitad más uno de sus Miembros, incluyendo en esa proporción el Líder del Equipo de Trabajo.
 4. Los Miembros del Equipo de Trabajo tienen la obligación de asistir a todas las reuniones que se convoquen salvo que, por causas justificadas, puedan excusar su asistencia.
 5. Para que los acuerdos de la reunión sean válidos deberán ser tomados por mayoría de votos de los asistentes y deberán ser aprobados por la Junta Directiva. En caso de empate, el voto del Líder será de calidad.

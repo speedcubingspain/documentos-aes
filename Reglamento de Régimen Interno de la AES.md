@@ -63,7 +63,7 @@ Los requisitos para darse de alta como Miembro de la Asociación son:
 ## Artículo 9.- Facultades de los Equipos de Trabajo.
 
 1. Las facultades de los Equipos de Trabajo podrán ser cualesquiera que les sean determinadas por la Junta Directiva u otros órganos de gobierno, los cuales podrán  ampliarlas si así lo consideran.
-2. Los Equipos de Trabajo se regirán internamente por su normativa propia del Reglamento de Régimen Interno y sin perjuicio a los [Estatutos](aes:estatutos).
+2. Los Equipos de Trabajo se regirán internamente por su normativa propia y sin perjuicio a los [Estatutos](aes:estatutos).
 
 ## Artículo 10.- Reuniones y quórum de constitución y adopción de acuerdos.
 

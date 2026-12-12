@@ -16,12 +16,13 @@
 estatutos     = Estatutos de la Asociación Española de Speedcubing
 interno       = Reglamento de Régimen Interno de la AES
 colab         = politicas/Política de Colaboración y Material de la AES
-correo        = politicas/Política de Uso del Correo Electrónico de la AES
+cuentas       = politicas/Política de Cuentas de Google Workspace de la AES
 nacional      = politicas/Política del Campeonato Nacional de Speedcubing de la AES
 material      = reglamentos/Reglamento del Equipo de Material de la AES
 organizadores = reglamentos/Reglamento del Equipo de Organizadores de la AES
 comunicacion  = reglamentos/Reglamento del Equipo de Comunicación de la AES
 software      = reglamentos/Reglamento del Equipo de Software de la AES
+tesoreria     = reglamentos/Reglamento del Equipo de Tesorería de la AES
 
 # --- Documentos externos (fuera de este repo) ---
 web       = https://speedcubingspain.org/

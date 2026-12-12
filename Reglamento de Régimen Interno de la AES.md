@@ -63,12 +63,11 @@ Los requisitos para darse de alta como Miembro de la Asociación son:
 ## Artículo 9.- Facultades de los Equipos de Trabajo.
 
 1. Las facultades de los Equipos de Trabajo podrán ser cualesquiera que les sean determinadas por la Junta Directiva u otros órganos de gobierno, los cuales podrán  ampliarlas si así lo consideran.
-2. Los Equipos de Trabajo se regirán internamente por su normativa propia del Reglamento de Régimen Interno y sin perjuicio a los [Estatutos](aes:estatutos).
+2. Los Equipos de Trabajo se regirán internamente por su normativa propia y sin perjuicio a los [Estatutos](aes:estatutos).
 
 ## Artículo 10.- Reuniones y quórum de constitución y adopción de acuerdos.
 
 1. Cada Equipo de Trabajo se reunirá al menos una vez al trimestre, y cuantas veces sea preciso para la buena marcha de la Asociación, por convocatoria realizada por el Líder del Equipo de Trabajo, a iniciativa propia o de sus Miembros, con una antelación mínima de 48 horas a su celebración.
-2. No podrá adoptarse acuerdo alguno que no figure en el orden del día, salvo que, estando presentes la totalidad de los Miembros del Equipo de Trabajo, lo acuerden por unanimidad.
 3. Las reuniones quedarán válidamente constituidas cuando asistan la mitad más uno de sus Miembros, incluyendo en esa proporción el Líder del Equipo de Trabajo.
 4. Los Miembros del Equipo de Trabajo tienen la obligación de asistir a todas las reuniones que se convoquen salvo que, por causas justificadas, puedan excusar su asistencia.
 5. Para que los acuerdos de la reunión sean válidos deberán ser tomados por mayoría de votos de los asistentes y deberán ser aprobados por la Junta Directiva. En caso de empate, el voto del Líder será de calidad.
@@ -77,8 +76,10 @@ Los requisitos para darse de alta como Miembro de la Asociación son:
 
 ## Artículo 11.- El Líder.
 
-1. El Líder es un Miembro de Número mayor de edad elegido por la Junta Directiva. Para ello se deberá abrir un plazo de candidaturas mínimo de 15 días.
-2. El Líder cesará por renuncia expresa o por acuerdo de la Junta Directiva. La duración máxima de mandato será de 2 años, pudiendo ser reelegido indefinidamente por la Junta Directiva. Tras el cese, se procederá a la elección de un nuevo Líder y mientras, otro Miembro cubrirá su puesto o, en su defecto, la Junta Directiva.
+1. El Líder es un Miembro de Número mayor de edad elegido por la Junta Directiva.
+   1. En el caso en el que un Equipo de Trabajo no tenga Líder designado, la Junta Directiva hará las veces de Líder.
+   2. En el caso en el que un Equipo de Trabajo no tenga Líder designado, La Junta Directiva podrá delegar en cualesquiera Miembros del Equipo las facultades y obligaciones del Líder del Equipo que esta considere oportuno.
+2. El Líder cesará por renuncia expresa o por acuerdo de la Junta Directiva.
 3. El Líder tiene las siguientes facultades:
    1. Representar a su Equipo de Trabajo ante el resto de órganos de la Asociación.
    2. Dirigir internamente su Equipo de Trabajo, sin perjuicio a las posibles órdenes de la Asamblea General y la Junta Directiva.
@@ -122,8 +123,8 @@ Se entiende como Voluntario de la Asociación a cualquier Miembro de la misma qu
 
 ## Artículo 16.- Comunicación.
 
-1. Los Voluntarios de la Asociación tendrán un correo electrónico corporativo de la asociación con el dominio speedcubingspain.org, el cual deberán utilizar para comunicarse con otros Voluntarios o Miembros de la Asociación y, de ser el caso, con terceros a la hora de realizar actividades relacionadas con la Asociación.
-2. El uso del correo electrónico corporativo quedará descrito en la [Política de Uso del Correo Electrónico de la AES](aes:cuentas).
+1. Los Voluntarios de la Asociación tendrán una Cuenta de *Google Workspace* de la asociación, la cual les dará acceso tanto a las múltiples herramientas de *Google Workspace* de la asociación como a ciertas herramientas externas.
+2. El uso de la Cuenta de *Google Workspace* y de las herramientas a las que da acceso quedará descrito en la [Política de Cuentas de Google Workspace de la AES](aes:cuentas).
 
 # CAPÍTULO V
 
@@ -139,7 +140,7 @@ La Asociación es la responsable de que los actos de sus órganos sigan la norma
 
 ## Artículo 19.- Asociados.
 
-Cada Asociado es el responsable de su propio comportamiento dentro o fuera de la Asociación o un evento de la misma.
+Cada Asociado es responsable de su propio comportamiento dentro o fuera de la Asociación o un evento de la misma.
 
 # CAPÍTULO VI
 

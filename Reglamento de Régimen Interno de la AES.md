@@ -124,7 +124,7 @@ Se entiende como Voluntario de la Asociación a cualquier Miembro de la misma qu
 ## Artículo 16.- Comunicación.
 
 1. Los Voluntarios de la Asociación tendrán una Cuenta de *Google Workspace* de la asociación, la cual les dará acceso tanto a las múltiples herramientas de *Google Workspace* de la asociación como a ciertas herramientas externas.
-2. El uso de la Cuenta de *Google Workspace* y de las herramientas a las que da acceso quedará descrito en la [Política de Cuentas de Google Workspace de la AES](aes:correo).
+2. El uso de la Cuenta de *Google Workspace* y de las herramientas a las que da acceso quedará descrito en la [Política de Cuentas de Google Workspace de la AES](aes:cuentas).
 
 # CAPÍTULO V
 

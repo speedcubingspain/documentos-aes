@@ -20,6 +20,7 @@
 3. Servicio de Tesorería.
    1. El servicio consistirá en la gestión económica de las inscripciones del evento mediante la cuenta de Stripe de la Asociación.
    2. De ser necesario, el servicio incluirá la tramitación de la Cuota de la WCA.
+   3. Una vez cubiertos todos los gastos y reembolsos del evento, el saldo sobrante permanecerá en la Asociación. Solo de forma excepcional podrá destinarse a otro fin, previa aprobación expresa de la Junta Directiva, que deberá obtenerse antes de contratar el Servicio de Tesorería.
 4. Seguro de Responsabilidad Civil.
    1. Un evento podrá solicitar el uso del Seguro de Responsabilidad Civil de la Asociación, cuya póliza se puede consultar poniéndose en contacto con la Junta Directiva a través de [junta@speedcubingspain.org](mailto:junta@speedcubingspain.org).
 5. El evento podrá solicitar la colaboración de la Asociación de maneras no dispuestas en este artículo, cuyas condiciones serán impuestas por la Junta Directiva o el Equipo de Trabajo en el que delegue.
